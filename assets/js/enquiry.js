@@ -818,6 +818,8 @@
   };
 
   function serviceLegalCurrency() {
+    // Printing is a production service, not a statutory filing review.
+    if (window.location.pathname.split("/").pop() === "moa-aoa-printing.html") return;
     if (document.querySelector("[data-ip-legal-currency]") || document.body.classList.contains("ip-legal-layer-ready")) return;
     const categoryElement = document.querySelector(".ip-hero .ip-eyebrow");
     const sectionHost = document.querySelector(".ip-source-note") || document.querySelector(".ip-faq") || document.querySelector("main");
