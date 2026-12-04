@@ -47,6 +47,7 @@ async function scenario(file, outcome='acknowledged') {
     ['trademark-watch-service-cost.html', 'Trademark Watch Service', 1],
     ['online-ca-services.html', 'Online CA Services', 2],
     ['fssai-registration.html', 'FSSAI Registration', 5],
+    ['ai-business-automation.html', 'AI-Assisted Compliance Automation', 2],
     ['compliance-handover-checklist.html', 'General enquiry', 2]
   ]) {
     const html=readFileSync(path.join(root,file),'utf8');
@@ -54,6 +55,22 @@ async function scenario(file, outcome='acknowledged') {
     assert.equal(ctas.length,expectedCount,file+' CTA coverage');
     window.location.pathname='/'+file;
     window.location.href=window.location.origin+window.location.pathname;
+    if(file==='ai-business-automation.html') {
+      assert(!html.includes('.ip-nav{display:none}'));
+      assert(html.includes('aria-label="Primary navigation"'));
+      assert(html.includes('id="questionnaire"'));
+      assert(html.includes('id="products"'));
+      for(const [tag] of ctas) {
+        const attrs=Object.fromEntries([...tag.matchAll(/([\w-]+)="([^"]*)"/g)].map(m=>[m[1],m[2]]));
+        const before=events.length;
+        listeners[0]({button:0,target:{closest:()=>({
+          getAttribute:n=>attrs[n]||null,hasAttribute:n=>n==='data-enquiry-cta'
+        })},preventDefault(){throw Error('Questionnaire shortcuts must preserve native navigation')}});
+        assert.equal(events.length,before+1);
+        assert.equal(events.at(-1)[1],'enquiry_cta_click');
+        assert.equal(events.at(-1)[2].service_name,'AI-Assisted Compliance Automation');
+      }
+    }
     if(file==='fssai-registration.html') {
       assert.equal((html.match(/src="assets\/js\/analytics.js/g)||[]).length,1);
       assert(!html.includes('assets/js/enquiry.js'));
