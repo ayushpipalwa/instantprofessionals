@@ -3,7 +3,7 @@
   if (typeof document === "undefined") return;
 
   function normalise(value) {
-    return String(value || "").toLocaleLowerCase("en-IN").replace(/\s+/g, " ").trim();
+    return String(value || "").toLocaleLowerCase("en-IN").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
   }
 
   function initialiseDirectory() {
@@ -15,12 +15,14 @@
 
     function filter() {
       const query = normalise(input.value);
+      const terms = query.split(" ").filter(Boolean);
       let visibleCount = 0;
 
       groups.forEach(function (group) {
         let groupCount = 0;
         group.querySelectorAll("[data-service-link]").forEach(function (link) {
-          const matches = !query || normalise(link.textContent + " " + (link.dataset.keywords || "")).includes(query);
+          const searchable = normalise(link.textContent + " " + (link.dataset.keywords || ""));
+          const matches = terms.every(function (term) { return searchable.includes(term); });
           link.hidden = !matches;
           if (matches) {
             visibleCount += 1;

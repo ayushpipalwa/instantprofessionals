@@ -36,12 +36,20 @@ for (const [query, href] of [
   ['  SOCIAL MEDIA  ', 'digital-marketing.html'],
   ['brand identity', 'logo-design.html'],
   ['logo', 'logo-design.html'],
-  ['books reconciliation', 'accounting-bookkeeping.html']
+  ['books reconciliation', 'accounting-bookkeeping.html'],
+  ['income tax', 'income-tax-return-filing.html'],
+  ['filing income tax', 'income-tax-return-filing.html'],
+  ['TDS — lower NRI', 'nri-property-sale-lower-tds.html'],
+  ['cash-flow CFO', 'virtual-cfo.html']
 ]) {
   input.value = query; filter();
   assert(links.some(l => l.href === href && !l.hidden), query + ' must find ' + href);
   assert.equal(empty.hidden, true);
 }
+input.value = 'gst patent'; filter();
+assert.equal(status.textContent, '0 services', 'All terms must match the same service');
+input.value = '---'; filter();
+assert(links.every(l => !l.hidden), 'Punctuation-only input resets the list');
 input.value = 'no-such-service-qa'; filter();
 assert.equal(status.textContent, '0 services');
 assert.equal(empty.hidden, false);
