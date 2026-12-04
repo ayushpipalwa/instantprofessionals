@@ -294,7 +294,7 @@ for(const hostname of ['www.instantprofessionals.in','localhost']) {
     assert(items.some(x=>x.includes('DSC validity')));
     assert(!items.some(x=>/constitutional|financial statements/i.test(x)));
     assert.equal(window.testFunctions.calculationType('CORPORATE & SECRETARIAL',file),'');
-    assert(html.includes('enquiry.js?v=20261126-din-readiness'));
+    assert(html.includes('enquiry.js?v=20261205-din-arrival'));
     for(const id of ['pricing','service-preparation','enquiry-title']) assert(html.includes('id="'+id+'"'));
     for(const price of ['₹2,700','₹3,200','₹4,200']) assert(html.includes(price));
     assert(html.includes('not a promise that MCA will allot a DIN within 24 hours'));
