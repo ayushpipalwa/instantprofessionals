@@ -219,8 +219,27 @@
     }
   }
 
+  function trackOnlineCaArrival() {
+    if (!["instantprofessionals.in", "www.instantprofessionals.in"].includes(window.location.hostname) ||
+        !["/", "/index.html"].includes(window.location.pathname) || typeof window.gtag !== "function") return;
+    try {
+      const key = "ip.onlineCaEnquiryArrival";
+      const stored = window.sessionStorage.getItem(key);
+      window.sessionStorage.removeItem(key);
+      const age = Date.now() - Number(stored);
+      if (window.location.hash !== "#contact" || !stored || !Number.isFinite(age) || age < 0 || age > 30000) return;
+      track("enquiry_cta_click", {
+        service_name: "Online CA Services",
+        page_location: window.location.origin + "/online-ca-services.html"
+      });
+    } catch (_) {
+      // Storage restrictions must not block contact-form initialisation.
+    }
+  }
+
   function initialise() {
     trackHandoverArrival();
+    trackOnlineCaArrival();
     bindAnalyticsLinks();
     document.querySelectorAll(".ip-enquiry-form").forEach(function (form) {
       form.addEventListener("submit", function (event) {
