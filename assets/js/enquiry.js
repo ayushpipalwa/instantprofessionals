@@ -90,6 +90,25 @@
     }
   }
 
+  function trackLlpNameEnquiryArrival() {
+    if (!["instantprofessionals.in", "www.instantprofessionals.in"].includes(window.location.hostname) ||
+        window.location.pathname !== "/llp-name-change.html" || window.location.hash !== "#enquiry-title" ||
+        typeof window.gtag !== "function") return;
+    try {
+      const key = "ip.llpNameEnquiryArrival";
+      const stored = window.sessionStorage.getItem(key);
+      window.sessionStorage.removeItem(key); // Consume before sending, including expired values.
+      const age = Date.now() - Number(stored);
+      if (!stored || !Number.isFinite(age) || age < 0 || age > 30000) return;
+      trackAnalyticsEvent("enquiry_cta_click", {
+        service_name: "LLP Name Change",
+        page_location: window.location.origin + "/llp-name-change-procedure.html"
+      });
+    } catch (_) {
+      // Restricted storage must never block the enquiry form.
+    }
+  }
+
   function analyticsService(values) {
     return [values.service || "General enquiry", values.package].filter(Boolean).join(" — ").slice(0, 120);
   }
@@ -163,6 +182,7 @@
   loadGoogleAnalytics();
   trackRocEnquiryArrival();
   trackDinEnquiryArrival();
+  trackLlpNameEnquiryArrival();
 
   const SERVICE_FAQS = {
     "appointment-of-auditor.html": [

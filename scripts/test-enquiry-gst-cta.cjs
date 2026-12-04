@@ -305,7 +305,7 @@ for(const hostname of ['www.instantprofessionals.in','localhost']) {
     assert(items.some(x=>x.includes('RUN-LLP')));
     assert(items.some(x=>x.includes('GST/Udyam')));
     assert(!items.some(x=>/Company CIN|directors/.test(x)));
-    assert(html.includes('enquiry.js?v=20261126-llp-name-readiness'));
+    assert(html.includes('enquiry.js?v=20261205-llp-arrival'));
     for(const id of ['pricing','service-preparation','enquiry-title']) assert(html.includes('id="'+id+'"'));
     for(const price of ['₹4,500','₹8,500']) assert(html.includes(price));
   }
