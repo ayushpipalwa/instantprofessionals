@@ -64,6 +64,16 @@
       setStatus(form, "Provide an email address or mobile number so we can respond.", "error");
       return false;
     }
+    if (phoneValue) {
+      const digits = phoneValue.replace(/[\s().-]/g, "");
+      if (!/^\+?\d{7,15}$/.test(digits)) {
+        phone.setCustomValidity("Enter a valid phone number with 7 to 15 digits.");
+        phone.focus();
+        form.reportValidity();
+        setStatus(form, "Enter a valid phone number with 7 to 15 digits.", "error");
+        return false;
+      }
+    }
     if (values.preferredContact === "Email" && !emailValue) {
       email.setCustomValidity("Enter an email address or change the preferred contact method.");
       email.focus();
