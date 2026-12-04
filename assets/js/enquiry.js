@@ -924,6 +924,7 @@
   }
 
   function calculationType(category, filename) {
+    if (filename === "trademark-registration.html") return "";
     if (filename === "din-surrender.html") return "";
     if (filename === "change-din-particulars.html") return "";
     if (filename === "dissolution-of-firm.html") return "";
@@ -985,6 +986,13 @@
   }
 
   function readinessItems(category, filename) {
+    if (filename === "trademark-registration.html") return [
+      "Proposed applicant, entity type and ownership details",
+      "Exact word mark or clear logo representation",
+      "Goods/services description and proposed classes",
+      "Proposed-use status or records supporting claimed use",
+      "Earlier applications, notices and applicant-category evidence"
+    ];
     if (filename === "din-surrender.html") return [
       "DIN/DPIN status and other known DIN records",
       "Reason for surrender and relevant dates",
