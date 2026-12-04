@@ -317,7 +317,7 @@ for(const hostname of ['www.instantprofessionals.in','localhost']) {
     assert(!items.some(x=>/invention|expiry|registration certificate/i.test(x)));
     assert.equal(window.testFunctions.calculationType('INTELLECTUAL PROPERTY',file),'');
     assert.equal(window.testFunctions.calculationType('INTELLECTUAL PROPERTY','trademark-renewal.html'),'trademark');
-    assert(html.includes('enquiry.js?v=20261126-watch-readiness'));
+    assert(html.includes('enquiry.js?v=20261205-watch-arrival'));
     for(const id of ['pricing','service-preparation','enquiry-title']) assert(html.includes('id="'+id+'"'));
     assert(html.includes('₹2,300'));
   }
