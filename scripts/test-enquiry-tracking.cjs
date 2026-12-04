@@ -46,12 +46,33 @@ async function scenario(file, outcome='acknowledged') {
     ['llp-name-change-procedure.html', 'LLP Name Change', 1],
     ['trademark-watch-service-cost.html', 'Trademark Watch Service', 1],
     ['online-ca-services.html', 'Online CA Services', 2],
+    ['fssai-registration.html', 'FSSAI Registration', 5],
     ['compliance-handover-checklist.html', 'General enquiry', 2]
   ]) {
     const html=readFileSync(path.join(root,file),'utf8');
     const ctas=[...html.matchAll(/<a\b[^>]*\bdata-enquiry-cta\b[^>]*>/g)];
     assert.equal(ctas.length,expectedCount,file+' CTA coverage');
     window.location.pathname='/'+file;
+    window.location.href=window.location.origin+window.location.pathname;
+    if(file==='fssai-registration.html') {
+      assert.equal((html.match(/src="assets\/js\/analytics.js/g)||[]).length,1);
+      assert(!html.includes('assets/js/enquiry.js'));
+      const localLinks=[...html.matchAll(/<a\b[^>]*href="#([^"]+)"[^>]*>/g)];
+      for(const [tag,id] of localLinks) {
+        assert(html.includes('id="'+id+'"'), 'Missing FSSAI target: '+id);
+        if(id==='fssai-enquiry') assert(tag.includes('data-enquiry-cta'));
+      }
+      for(const [tag] of ctas) {
+        const attrs=Object.fromEntries([...tag.matchAll(/([\w-]+)="([^"]*)"/g)].map(m=>[m[1],m[2]]));
+        const before=events.length;
+        listeners[0]({button:0,target:{closest:()=>({
+          getAttribute:n=>attrs[n]||null,hasAttribute:n=>n==='data-enquiry-cta'
+        })},preventDefault(){throw Error('FSSAI anchors must preserve native navigation')}});
+        assert.equal(events.length,before+1);
+        assert.equal(events.at(-1)[1],'enquiry_cta_click');
+        assert.equal(events.at(-1)[2].service_name,'FSSAI Registration');
+      }
+    }
     for (const [tag] of ctas) {
       const attrs=Object.fromEntries([...tag.matchAll(/([\w-]+)="([^"]*)"/g)].map(m=>[m[1],m[2]]));
       const link={getAttribute:n=>attrs[n]||null,hasAttribute:n=>n==='data-enquiry-cta'};
