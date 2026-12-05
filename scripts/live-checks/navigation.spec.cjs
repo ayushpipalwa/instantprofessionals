@@ -225,3 +225,36 @@ test('legacy sitemap delegates to the complete primary sitemap',async({page})=>{
   expect(data.urls.length).toBe(new Set(data.urls).size);
   expect(data.urls.every(url=>url.startsWith(origin+'/')&&!url.endsWith('.xml'))).toBe(true);
 });
+
+for(const [filename,service] of [
+  ['tds-returns.html','TDS Return Filing'],
+  ['tds-return-revision.html','TDS Return Revision'],
+  ['pf-returns.html','PF Returns and Compliance'],
+  ['esi-returns.html','ESI Returns and Compliance']
+]){
+  test(filename+' loads compact icons and preserves both enquiries',async({page})=>{
+    const requests=[];page.on('request',r=>requests.push(r.url()));
+    await page.goto(origin+'/'+filename);
+    await page.evaluate(()=>document.fonts.ready);
+    const icons=await page.locator('[class*="bi-"]').evaluateAll(elements=>elements.map(el=>{
+      const style=getComputedStyle(el,'::before');
+      return {content:style.content,font:style.fontFamily};
+    }));
+    expect(icons.length).toBeGreaterThan(0);
+    expect(icons.every(i=>i.content!=='none'&&i.content!=='normal'&&i.font.includes('bootstrap-icons'))).toBe(true);
+    expect(requests.some(url=>url.includes('bootstrap-icons-services.woff2'))).toBe(true);
+    expect(requests.some(url=>/bootstrap-icons\\.woff2?([?]|$)/.test(url))).toBe(false);
+    await noOverflow(page);
+    const ctas=page.locator('a[data-enquiry-cta]');
+    await expect(ctas).toHaveCount(2);
+    for(const index of [0,1]){
+      if(index)await page.reload();
+      await ctas.nth(index).click();
+      await sectionVisible(page,'enquiry-title');
+      await expect.poll(()=>events(page)).toContainEqual({name:'enquiry_cta_click',service});
+      const captured=await events(page);
+      expect(captured.filter(e=>e.name==='enquiry_cta_click')).toEqual([{name:'enquiry_cta_click',service}]);
+      expect(captured.some(e=>['generate_lead','enquiry_submit_attempt'].includes(e.name))).toBe(false);
+    }
+  });
+}
