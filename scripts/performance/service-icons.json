@@ -18,7 +18,10 @@
     "digital-signature-certificate.html",
     "iec-registration.html",
     "udyam-registration.html",
-    "copyright-application.html"
+    "copyright-application.html",
+    "patent-registration.html",
+    "appointment-of-auditor.html",
+    "commencement-of-business.html"
   ],
   "scripts": [
     "assets/js/enquiry.js"

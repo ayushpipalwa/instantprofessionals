@@ -238,7 +238,10 @@ for(const [filename,service] of [
   ['digital-signature-certificate.html','Digital Signature Certificate'],
   ['iec-registration.html','IEC Registration'],
   ['udyam-registration.html','Udyam MSME Registration'],
-  ['copyright-application.html','Copyright Application']
+  ['copyright-application.html','Copyright Application'],
+  ['patent-registration.html','Patent Application Support'],
+  ['appointment-of-auditor.html','Appointment of Auditor'],
+  ['commencement-of-business.html','Commencement of Business Filing']
 ]){
   test(filename+' loads compact icons and preserves both enquiries',async({page})=>{
     const requests=[];page.on('request',r=>requests.push(r.url()));
@@ -251,7 +254,7 @@ for(const [filename,service] of [
     expect(icons.length).toBeGreaterThan(0);
     expect(icons.every(i=>i.content!=='none'&&i.content!=='normal'&&i.font.includes('bootstrap-icons'))).toBe(true);
     expect(requests.some(url=>url.includes('bootstrap-icons-services.woff2'))).toBe(true);
-    expect(requests.some(url=>/bootstrap-icons\\.woff2?([?]|$)/.test(url))).toBe(false);
+    expect(requests.some(url=>/bootstrap-icons\.woff2?([?]|$)/.test(url))).toBe(false);
     await noOverflow(page);
     const ctas=page.locator('a[data-enquiry-cta]');
     await expect(ctas).toHaveCount(2);
