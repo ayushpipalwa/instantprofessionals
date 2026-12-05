@@ -1,0 +1,10 @@
+const {readFileSync,writeFileSync}=require('node:fs');
+const {execFileSync}=require('node:child_process');
+const {createHash}=require('node:crypto');
+const {join}=require('node:path');
+const root=join(__dirname,'..');
+const files=['index.html','online-ca-services.html','services.html','assets/js/analytics.js','assets/js/enquiry-home.js','assets/js/enquiry.js','assets/css/homepage.min.css','assets/css/service-page-v3.css'];
+const sha=execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim();
+const hashes=Object.fromEntries(files.map(file=>[file,createHash('sha256').update(readFileSync(join(root,'_site',file))).digest('hex')]));
+writeFileSync(join(root,'_site','release.json'),JSON.stringify({sha,files:hashes})+'\n');
+console.log('Release manifest written for '+sha);
