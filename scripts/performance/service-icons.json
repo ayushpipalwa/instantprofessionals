@@ -10,7 +10,11 @@
     "tds-returns.html",
     "tds-return-revision.html",
     "pf-returns.html",
-    "esi-returns.html"
+    "esi-returns.html",
+    "llp-annual-filing.html",
+    "opc-annual-filing.html",
+    "epf-registration.html",
+    "esic-registration.html"
   ],
   "scripts": [
     "assets/js/enquiry.js"
