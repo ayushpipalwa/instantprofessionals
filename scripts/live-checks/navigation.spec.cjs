@@ -234,7 +234,11 @@ for(const [filename,service] of [
   ['llp-annual-filing.html','LLP Annual Filing'],
   ['opc-annual-filing.html','OPC Annual Filing'],
   ['epf-registration.html','EPF Registration'],
-  ['esic-registration.html','ESIC Registration']
+  ['esic-registration.html','ESIC Registration'],
+  ['digital-signature-certificate.html','Digital Signature Certificate'],
+  ['iec-registration.html','IEC Registration'],
+  ['udyam-registration.html','Udyam MSME Registration'],
+  ['copyright-application.html','Copyright Application']
 ]){
   test(filename+' loads compact icons and preserves both enquiries',async({page})=>{
     const requests=[];page.on('request',r=>requests.push(r.url()));
