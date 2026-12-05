@@ -156,6 +156,18 @@ test('missing nested pages retain 404 status and offer working recovery routes',
   const logo=page.getByRole('img',{name:'Instant Professionals logo',exact:true});
   expect(await logo.evaluate(el=>el.complete&&el.naturalWidth>0)).toBe(true);
   expect(await page.evaluate(()=>Array.from(document.styleSheets).some(s=>s.href&&s.href.includes('/assets/css/service-page-v3.css')))).toBe(true);
+  await page.evaluate(()=>document.fonts.ready);
+  const contact=page.getByRole('link',{name:'Contact Instant Professionals on WhatsApp',exact:true});
+  await expect(contact).toBeVisible();
+  expect((await contact.getAttribute('href')).startsWith('https://wa.me/918209785294')).toBe(true);
+  for(const selector of ['.ip-whatsapp .bi-whatsapp','.ip-nav-toggle .bi-list']){
+    const icon=page.locator(selector);
+    expect(await icon.evaluate(el=>{
+      const style=getComputedStyle(el,'::before');
+      return style.content!=='none' && style.content!=='normal' &&
+        style.fontFamily.includes('bootstrap-icons') && document.fonts.check('16px bootstrap-icons');
+    })).toBe(true);
+  }
   await noOverflow(page);
   await page.getByRole('link',{name:'Browse all services',exact:true}).click();
   await expect(page).toHaveURL(origin+'/services.html');
