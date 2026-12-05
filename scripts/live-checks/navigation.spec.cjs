@@ -17,7 +17,10 @@ test.beforeEach(async({context})=>{
       const filename=path.resolve(root,'.'+decodeURIComponent(url.pathname==='/'?'/index.html':url.pathname));
       if(!filename.startsWith(root+path.sep))return route.fulfill({status:403,body:''});
       try{return await route.fulfill({status:200,contentType:types[path.extname(filename)]||'application/octet-stream',body:await readFile(filename)});}
-      catch{return route.fulfill({status:404,body:'Missing candidate file'});}
+      catch{
+        if(request.isNavigationRequest())return route.fulfill({status:404,contentType:'text/html',body:await readFile(path.join(root,'404.html'))});
+        return route.fulfill({status:404,body:'Missing candidate file'});
+      }
     }
     return route.continue();
   });
@@ -142,3 +145,47 @@ for(const [filename,service,destination] of [
     expect(captured.some(e=>['generate_lead','enquiry_submit_attempt'].includes(e.name))).toBe(false);
   });
 }
+
+test('missing nested pages retain 404 status and offer working recovery routes',async({page})=>{
+  const missing=origin+'/qa-missing-page-check/nested-not-found.html';
+  const response=await page.goto(missing);
+  expect(response.status()).toBe(404);
+  await expect(page.getByRole('heading',{name:'Page not found',exact:true})).toBeVisible();
+  expect(await page.locator('meta[name="robots"]').getAttribute('content')).toContain('noindex');
+  await expect(page.locator('meta[http-equiv="refresh"]')).toHaveCount(0);
+  const logo=page.getByRole('img',{name:'Instant Professionals logo',exact:true});
+  expect(await logo.evaluate(el=>el.complete&&el.naturalWidth>0)).toBe(true);
+  expect(await page.evaluate(()=>Array.from(document.styleSheets).some(s=>s.href&&s.href.includes('/assets/css/service-page-v3.css')))).toBe(true);
+  await noOverflow(page);
+  await page.getByRole('link',{name:'Browse all services',exact:true}).click();
+  await expect(page).toHaveURL(origin+'/services.html');
+  await page.getByRole('searchbox').fill('GST');
+  await expect(page.locator('a[data-service-link][href="gst-registration.html"]')).toBeVisible();
+  await page.getByRole('link',{name:'Ask us to identify it',exact:true}).click();
+  await expect(page).toHaveURL(origin+'/index.html#contact');
+  await sectionVisible(page,'contact');
+  await expect.poll(()=>events(page)).toContainEqual({name:'enquiry_cta_click',service:'General enquiry'});
+  expect((await events(page)).some(e=>['generate_lead','enquiry_submit_attempt'].includes(e.name))).toBe(false);
+  await page.goto(missing);
+  await page.getByRole('link',{name:'Return to the homepage',exact:true}).click();
+  await expect(page).toHaveURL(origin+'/index.html');
+});
+test('missing-page recovery works without JavaScript',async({browser})=>{
+  const context=await browser.newContext({javaScriptEnabled:false});
+  const page=await context.newPage();
+  // Candidate files are routed by the standard test context; production verifies
+  // the real server fallback. Use the staged page only in the candidate run.
+  if(process.env.SITE_DIR){
+    await page.route(origin+'/**',async route=>{
+      const u=new URL(route.request().url()),root=path.resolve(process.env.SITE_DIR);
+      const file=path.join(root,u.pathname==='/'?'index.html':u.pathname);
+      try{return route.fulfill({status:200,contentType:types[path.extname(file)]||'application/octet-stream',body:await readFile(file)});}
+      catch{return route.fulfill({status:404,contentType:'text/html',body:await readFile(path.join(root,'404.html'))});}
+    });
+  }
+  await page.goto(origin+'/qa-missing-page-check/no-script.html');
+  await page.getByRole('link',{name:'Browse all services',exact:true}).click();
+  await expect(page).toHaveURL(origin+'/services.html');
+  await expect(page.locator('a[data-service-link][href="gst-registration.html"]')).toBeVisible();
+  await context.close();
+});
