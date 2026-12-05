@@ -6,8 +6,17 @@
     "company-annual-filing.html",
     "mca-name-reservation-search-approval.html",
     "trademark-registration.html",
-    "roc-search-report.html"
+    "roc-search-report.html",
+    "tds-returns.html",
+    "tds-return-revision.html",
+    "pf-returns.html",
+    "esi-returns.html"
   ],
-  "scripts": ["assets/js/enquiry.js"],
-  "aliases": {"building-check": "building", "buildings": "building"}
+  "scripts": [
+    "assets/js/enquiry.js"
+  ],
+  "aliases": {
+    "building-check": "building",
+    "buildings": "building"
+  }
 }
