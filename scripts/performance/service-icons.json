@@ -24,7 +24,10 @@
     "commencement-of-business.html",
     "add-a-director.html",
     "change-registered-office.html",
-    "director-resignation-removal.html"
+    "director-resignation-removal.html",
+    "change-din-particulars.html",
+    "din-surrender.html",
+    "increase-authorised-capital.html"
   ],
   "scripts": [
     "assets/js/enquiry.js"
