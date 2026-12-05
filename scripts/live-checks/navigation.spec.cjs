@@ -241,7 +241,10 @@ for(const [filename,service] of [
   ['copyright-application.html','Copyright Application'],
   ['patent-registration.html','Patent Application Support'],
   ['appointment-of-auditor.html','Appointment of Auditor'],
-  ['commencement-of-business.html','Commencement of Business Filing']
+  ['commencement-of-business.html','Commencement of Business Filing'],
+  ['add-a-director.html','Add a Director'],
+  ['change-registered-office.html','Change of Registered Office'],
+  ['director-resignation-removal.html','Director Resignation or Removal']
 ]){
   test(filename+' loads compact icons and preserves both enquiries',async({page})=>{
     const requests=[];page.on('request',r=>requests.push(r.url()));
