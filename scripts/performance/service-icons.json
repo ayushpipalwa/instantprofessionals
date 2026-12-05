@@ -14,7 +14,11 @@
     "llp-annual-filing.html",
     "opc-annual-filing.html",
     "epf-registration.html",
-    "esic-registration.html"
+    "esic-registration.html",
+    "digital-signature-certificate.html",
+    "iec-registration.html",
+    "udyam-registration.html",
+    "copyright-application.html"
   ],
   "scripts": [
     "assets/js/enquiry.js"
