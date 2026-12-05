@@ -230,7 +230,11 @@ for(const [filename,service] of [
   ['tds-returns.html','TDS Return Filing'],
   ['tds-return-revision.html','TDS Return Revision'],
   ['pf-returns.html','PF Returns and Compliance'],
-  ['esi-returns.html','ESI Returns and Compliance']
+  ['esi-returns.html','ESI Returns and Compliance'],
+  ['llp-annual-filing.html','LLP Annual Filing'],
+  ['opc-annual-filing.html','OPC Annual Filing'],
+  ['epf-registration.html','EPF Registration'],
+  ['esic-registration.html','ESIC Registration']
 ]){
   test(filename+' loads compact icons and preserves both enquiries',async({page})=>{
     const requests=[];page.on('request',r=>requests.push(r.url()));
