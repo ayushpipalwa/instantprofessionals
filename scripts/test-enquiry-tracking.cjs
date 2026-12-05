@@ -139,7 +139,7 @@ async function scenario(file, outcome='acknowledged') {
   for (const stored of [String(Date.now()), String(Date.now()-60000), String(Date.now()+60000), 'invalid', null]) {
     let value=stored; const received=[];
     const w={location:{hostname:'www.instantprofessionals.in',origin:'https://www.instantprofessionals.in',pathname:'/index.html',hash:'#contact'},
-      gtag:(...args)=>received.push(args),sessionStorage:{getItem:()=>value,removeItem:()=>{value=null}},
+      gtag:(...args)=>received.push(args),sessionStorage:{getItem:key=>key==='ip.handoverEnquiryArrival'?value:null,removeItem:key=>{if(key==='ip.handoverEnquiryArrival')value=null}},
       addEventListener(){}};
     const d={readyState:'complete',addEventListener(){},querySelectorAll:()=>[]};
     const home=readFileSync(path.join(root,'assets/js/enquiry-home.js'),'utf8');
