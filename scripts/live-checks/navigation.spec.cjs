@@ -82,7 +82,8 @@ test('all four directory enquiries retain General enquiry attribution',async({pa
   for(const name of ['Start an enquiry','Ask us to identify it','Describe the situation','Request a scope review']){
     await page.goto(origin+'/services.html');
     const link=page.getByRole('link',{name,exact:false});
-    if(!await link.isVisible())await page.getByRole('button',{name:'Menu',exact:true}).click();
+    if(name==='Describe the situation')await page.getByRole('searchbox').fill('no-matching-service-qa');
+    if(name==='Start an enquiry'&&!await link.isVisible())await page.getByRole('button',{name:'Menu',exact:true}).click();
     await link.click();
     await expect(page).toHaveURL(origin+'/index.html#contact');
     await sectionVisible(page,'contact');
