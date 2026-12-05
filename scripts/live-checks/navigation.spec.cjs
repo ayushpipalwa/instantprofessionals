@@ -3,7 +3,7 @@ const {readFile}=require('node:fs/promises');
 const path=require('node:path');
 const origin='https://www.instantprofessionals.in';
 const landing=origin+'/online-ca-services.html';
-const types={'.html':'text/html','.css':'text/css','.js':'application/javascript','.json':'application/json','.svg':'image/svg+xml','.png':'image/png','.jpg':'image/jpeg','.webp':'image/webp','.woff2':'font/woff2','.woff':'font/woff','.ttf':'font/ttf','.ico':'image/x-icon'};
+const types={'.xml':'application/xml','.html':'text/html','.css':'text/css','.js':'application/javascript','.json':'application/json','.svg':'image/svg+xml','.png':'image/png','.jpg':'image/jpeg','.webp':'image/webp','.woff2':'font/woff2','.woff':'font/woff','.ttf':'font/ttf','.ico':'image/x-icon'};
 test.beforeEach(async({context})=>{
   // Keep production hostname for real tracking guards. CI must never submit
   // forms or send synthetic page views/clicks into the production GA4 property.
@@ -200,4 +200,28 @@ test('missing-page recovery works without JavaScript',async({browser})=>{
   await expect(page).toHaveURL(origin+'/services.html');
   await expect(page.locator('a[data-service-link][href="gst-registration.html"]')).toBeVisible();
   await context.close();
+});
+
+test('legacy sitemap delegates to the complete primary sitemap',async({page})=>{
+  const response=await page.goto(origin+'/seo-sitemap.xml');
+  expect(response.status()).toBe(200);
+  const xml=await response.text();
+  const pointer=await page.evaluate(text=>{
+    const doc=new DOMParser().parseFromString(text,'application/xml');
+    return {root:doc.documentElement.localName,namespace:doc.documentElement.namespaceURI,
+      urls:Array.from(doc.getElementsByTagName('loc')).map(e=>e.textContent),
+      dates:doc.getElementsByTagName('lastmod').length};
+  },xml);
+  expect(pointer).toEqual({root:'sitemapindex',namespace:'http://www.sitemaps.org/schemas/sitemap/0.9',urls:[origin+'/sitemap.xml'],dates:0});
+  const primary=await page.goto(pointer.urls[0]);
+  expect(primary.status()).toBe(200);
+  const data=await page.evaluate(text=>{
+    const doc=new DOMParser().parseFromString(text,'application/xml');
+    return {root:doc.documentElement.localName,urls:Array.from(doc.getElementsByTagName('loc')).map(e=>e.textContent)};
+  },await primary.text());
+  expect(data.root).toBe('urlset');
+  expect(data.urls).toContain(origin+'/');
+  expect(data.urls).toContain(origin+'/services.html');
+  expect(data.urls.length).toBe(new Set(data.urls).size);
+  expect(data.urls.every(url=>url.startsWith(origin+'/')&&!url.endsWith('.xml'))).toBe(true);
 });

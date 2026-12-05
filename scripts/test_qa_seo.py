@@ -1,7 +1,7 @@
 """Regression coverage for broken navigation and missing page resources."""
 import unittest
 
-from qa_seo import Page, reference_errors
+from qa_seo import Page, reference_errors, sitemap_errors, SITE
 
 
 class ReferenceTests(unittest.TestCase):
@@ -60,6 +60,46 @@ class ReferenceTests(unittest.TestCase):
         del files["assets/style.css"]
         self.assertEqual(self.check(source, files), [
             "guide.html: missing internal asset target: assets/style.css?v=1"])
+
+
+class SitemapTests(unittest.TestCase):
+    legacy = ('<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+              '<sitemap><loc>' + SITE + 'sitemap.xml</loc></sitemap></sitemapindex>')
+
+    def check(self, entries, legacy=None):
+        files = {
+            "sitemap.xml": '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + entries + '</urlset>',
+            "seo-sitemap.xml": self.legacy if legacy is None else legacy,
+        }
+        return sitemap_errors(files.__getitem__, {SITE, SITE + "guide.html"})[0]
+
+    def entry(self, path):
+        return '<url><loc>' + SITE + path + '</loc></url>'
+
+    def test_complete_primary_and_legacy_pointer(self):
+        self.assertEqual(self.check(self.entry("") + self.entry("guide.html")), [])
+
+    def test_legacy_cannot_mask_missing_primary_page(self):
+        legacy = ('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
+                  self.entry("guide.html") + '</urlset>')
+        errors = self.check(self.entry(""), legacy)
+        self.assertIn("Missing from sitemap.xml: " + SITE + "guide.html", errors)
+        self.assertTrue(any("expected one sitemap index entry" in e for e in errors))
+
+    def test_duplicate_noncanonical_and_invalid_location(self):
+        errors = self.check(self.entry("") * 2 + self.entry("Guide.html") + '<url/>')
+        self.assertTrue(any("duplicate URLs" in e for e in errors))
+        self.assertTrue(any("not a canonical" in e for e in errors))
+        self.assertTrue(any("exactly one nonempty loc" in e for e in errors))
+
+    def test_legacy_rejects_self_external_and_duplicate_pointers(self):
+        entries = self.entry("") + self.entry("guide.html")
+        for bad in [self.legacy.replace("sitemap.xml", "seo-sitemap.xml"),
+                    self.legacy.replace(SITE, "https://example.com/"),
+                    self.legacy.replace("</sitemapindex>", "<sitemap><loc>" + SITE + "sitemap.xml</loc></sitemap></sitemapindex>"),
+                    "<broken>"]:
+            with self.subTest(legacy=bad):
+                self.assertTrue(self.check(entries, bad))
 
 
 if __name__ == "__main__":
