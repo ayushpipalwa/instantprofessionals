@@ -96,3 +96,49 @@ test('all four directory enquiries retain General enquiry attribution',async({pa
     expect((await events(page)).some(e=>['enquiry_cta_click','generate_lead'].includes(e.name))).toBe(false);
   }
 });
+
+const breadcrumbPages=['services.html','din-application-documents-process.html','llp-name-change-procedure.html','trademark-watch-service-cost.html'];
+test('directory and guide breadcrumbs match structured data and canonical URLs',async({page})=>{
+  for(const filename of breadcrumbPages){
+    await page.goto(origin+'/'+filename);
+    const trail=page.getByRole('navigation',{name:'Breadcrumb',exact:true});
+    await expect(trail).toBeVisible();
+    const data=await page.evaluate(()=>{
+      const graphs=Array.from(document.querySelectorAll('script[type="application/ld+json"]')).flatMap(el=>{
+        const d=JSON.parse(el.textContent);return d['@graph']||[d];
+      });
+      const trail=document.querySelector('nav[aria-label="Breadcrumb"]');
+      return {
+        schemas:graphs.filter(d=>d['@type']==='BreadcrumbList'),
+        links:Array.from(trail.querySelectorAll('a')).map(a=>({name:a.textContent.trim(),item:new URL(a.href).pathname==='/index.html'?a.origin+'/':a.href})),
+        current:trail.querySelector('[aria-current="page"]').textContent.trim(),
+        canonical:document.querySelector('link[rel="canonical"]').href
+      };
+    });
+    expect(data.schemas).toHaveLength(1);
+    const items=data.schemas[0].itemListElement;
+    expect(items.map(i=>i.position)).toEqual(items.map((_,i)=>i+1));
+    expect(items.slice(0,-1).map(({name,item})=>({name,item}))).toEqual(data.links);
+    expect(items.at(-1).name).toBe(data.current);
+    expect(items.at(-1).item).toBe(data.canonical);
+    await noOverflow(page);
+    await trail.getByRole('link',{name:'Instant Professionals',exact:true}).click();
+    await expect(page).toHaveURL(origin+'/index.html');
+  }
+});
+for(const [filename,service,destination] of [
+  ['din-application-documents-process.html','DIN Application','din-application.html'],
+  ['llp-name-change-procedure.html','LLP Name Change','llp-name-change.html'],
+  ['trademark-watch-service-cost.html','Trademark Watch Service','trademark-watch-service.html']
+]){
+  test(filename+' retains enquiry tracking after breadcrumb changes',async({page})=>{
+    await page.goto(origin+'/'+filename);
+    await page.getByRole('link',{name:'Discuss '+service,exact:true}).click();
+    await expect(page).toHaveURL(origin+'/'+destination+'#enquiry-title');
+    await sectionVisible(page,'enquiry-title');
+    await expect.poll(()=>events(page)).toContainEqual({name:'enquiry_cta_click',service});
+    const captured=await events(page);
+    expect(captured.filter(e=>e.name==='enquiry_cta_click')).toEqual([{name:'enquiry_cta_click',service}]);
+    expect(captured.some(e=>['generate_lead','enquiry_submit_attempt'].includes(e.name))).toBe(false);
+  });
+}
