@@ -21,7 +21,10 @@
     "copyright-application.html",
     "patent-registration.html",
     "appointment-of-auditor.html",
-    "commencement-of-business.html"
+    "commencement-of-business.html",
+    "add-a-director.html",
+    "change-registered-office.html",
+    "director-resignation-removal.html"
   ],
   "scripts": [
     "assets/js/enquiry.js"
