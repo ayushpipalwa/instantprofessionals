@@ -109,6 +109,48 @@ def reference_errors(pages, paths, read):
     return errors
 
 
+def sitemap_errors(read, expected):
+    """Require complete primary coverage and a single legacy index pointer."""
+    errors, locations = [], set()
+    namespace = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
+    try:
+        tree = ET.fromstring(read("sitemap.xml"))
+        if tree.tag != namespace + "urlset":
+            errors.append("sitemap.xml: expected a sitemap urlset")
+        order = {"loc": 0, "lastmod": 1, "changefreq": 2, "priority": 3}
+        urls = []
+        for entry in tree:
+            ranks = [order.get(child.tag.rsplit("}", 1)[-1], 99) for child in entry]
+            if ranks != sorted(ranks):
+                errors.append("sitemap.xml: sitemap children must follow loc/lastmod/changefreq/priority order")
+            locs = entry.findall(namespace + "loc")
+            if entry.tag != namespace + "url" or len(locs) != 1 or not locs[0].text:
+                errors.append("sitemap.xml: each url must have exactly one nonempty loc")
+                continue
+            urls.append(locs[0].text)
+        if len(urls) != len(set(urls)):
+            errors.append("sitemap.xml: duplicate URLs")
+        for url in urls:
+            if url not in expected:
+                errors.append(f"sitemap.xml: URL is not a canonical indexable root page: {url}")
+        locations.update(urls)
+    except (ET.ParseError, OSError) as exc:
+        errors.append(f"sitemap.xml: {exc}")
+    for url in sorted(set(expected) - locations):
+        errors.append(f"Missing from sitemap.xml: {url}")
+    try:
+        tree = ET.fromstring(read("seo-sitemap.xml"))
+        # Preserve the old submitted URL without maintaining duplicate page dates.
+        if (tree.tag != namespace + "sitemapindex" or len(tree) != 1 or
+                tree[0].tag != namespace + "sitemap" or len(tree[0]) != 1 or
+                tree[0][0].tag != namespace + "loc" or
+                tree[0][0].text != SITE + "sitemap.xml"):
+            errors.append("seo-sitemap.xml: expected one sitemap index entry pointing to sitemap.xml")
+    except (ET.ParseError, OSError) as exc:
+        errors.append(f"seo-sitemap.xml: {exc}")
+    return errors, locations
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--git-index", action="store_true")
@@ -162,33 +204,15 @@ def main():
             if count > 1:
                 errors.append(f"Duplicate {attr}: {value}")
 
-    locations = set()
-    for name in ("sitemap.xml", "seo-sitemap.xml"):
-        try:
-            tree = ET.fromstring(read(name))
-            order = {"loc": 0, "lastmod": 1, "changefreq": 2, "priority": 3}
-            for entry in tree:
-                ranks = [order.get(child.tag.rsplit("}", 1)[-1], 99) for child in entry]
-                if ranks != sorted(ranks):
-                    errors.append(f"{name}: sitemap children must follow loc/lastmod/changefreq/priority order")
-            urls = [e.text for e in tree.iter() if e.tag.endswith("}loc")]
-            if len(urls) != len(set(urls)):
-                errors.append(f"{name}: duplicate URLs")
-            for url in urls:
-                if url not in expected:
-                    errors.append(f"{name}: URL is not a canonical indexable root page: {url}")
-            locations.update(urls)
-        except (ET.ParseError, OSError) as exc:
-            errors.append(f"{name}: {exc}")
-    for url in sorted(set(expected) - locations):
-        errors.append(f"Missing from sitemaps: {url}")
+    sitemap_issues, locations = sitemap_errors(read, expected)
+    errors.extend(sitemap_issues)
     robots = read("robots.txt")
-    # sitemap.xml is the complete index. seo-sitemap.xml is a legacy partial
-    # duplicate and must not be advertised again from robots.txt.
+    # sitemap.xml is the complete URL list. The legacy index is retained for
+    # old submissions; robots.txt advertises only the primary sitemap.
     if f"Sitemap: {SITE}sitemap.xml" not in robots:
         errors.append("robots.txt: missing sitemap.xml declaration")
     if "seo-sitemap.xml" in robots:
-        errors.append("robots.txt: seo-sitemap.xml duplicates sitemap.xml and must not be listed")
+        errors.append("robots.txt: advertise only the primary sitemap.xml")
     inbound = Counter()
     errors.extend(reference_errors(indexable, paths, read))
     for name, page in indexable.items():
