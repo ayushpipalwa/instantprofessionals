@@ -77,3 +77,21 @@ test('fresh homepage enquiry scrolls and keeps General enquiry semantics',async(
   expect((await events(page)).some(e=>['generate_lead','enquiry_submit_attempt'].includes(e.name))).toBe(false);
   await noOverflow(page);
 });
+
+test('all four directory enquiries retain General enquiry attribution',async({page})=>{
+  for(const name of ['Start an enquiry','Ask us to identify it','Describe the situation','Request a scope review']){
+    await page.goto(origin+'/services.html');
+    const link=page.getByRole('link',{name,exact:false});
+    if(!await link.isVisible())await page.getByRole('button',{name:'Menu',exact:true}).click();
+    await link.click();
+    await expect(page).toHaveURL(origin+'/index.html#contact');
+    await sectionVisible(page,'contact');
+    await expect.poll(()=>events(page)).toContainEqual({name:'enquiry_cta_click',service:'General enquiry'});
+    const captured=await events(page);
+    expect(captured.filter(e=>e.name==='enquiry_cta_click')).toEqual([{name:'enquiry_cta_click',service:'General enquiry'}]);
+    expect(captured.some(e=>['generate_lead','enquiry_submit_attempt'].includes(e.name))).toBe(false);
+    expect(await page.evaluate(()=>Array.from(window.dataLayer||[]).find(e=>e[1]==='enquiry_cta_click')[2].page_location)).toBe(origin+'/services.html');
+    await page.reload();await sectionVisible(page,'contact');
+    expect((await events(page)).some(e=>['enquiry_cta_click','generate_lead'].includes(e.name))).toBe(false);
+  }
+});

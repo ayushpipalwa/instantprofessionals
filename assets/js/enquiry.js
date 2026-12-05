@@ -132,8 +132,43 @@
     return [values.service || "General enquiry", values.package].filter(Boolean).join(" — ").slice(0, 120);
   }
 
+  function trackDirectoryEnquiry(link, event) {
+    if (!["instantprofessionals.in", "www.instantprofessionals.in"].includes(window.location.hostname) ||
+        window.location.pathname !== "/services.html" || !link.hasAttribute("data-directory-arrival") ||
+        event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey ||
+        link.hasAttribute("download") || (link.getAttribute("target") && link.getAttribute("target") !== "_self")) return false;
+    const destination = new URL(link.getAttribute("href"), window.location.href);
+    if (destination.origin !== window.location.origin || destination.pathname !== "/index.html" || destination.hash !== "#contact") return false;
+    try {
+      // Only a timestamp crosses navigation; the homepage consumes it once.
+      window.sessionStorage.setItem("ip.directoryEnquiryArrival", String(Date.now()));
+      return true;
+    } catch (_) {
+      // Keep restricted-storage visits usable while giving GA time to send.
+      event.preventDefault();
+      let navigated = false;
+      const proceed = function () {
+        if (navigated) return;
+        navigated = true;
+        window.location.assign(destination.href);
+      };
+      window.setTimeout(proceed, 800);
+      try {
+        trackAnalyticsEvent("enquiry_cta_click", {
+          service_name: "General enquiry",
+          page_location: window.location.origin + "/services.html",
+          transport_type: "beacon",
+          event_callback: proceed,
+          event_timeout: 700
+        });
+      } catch (_) { proceed(); }
+      return true;
+    }
+  }
+
   function bindAnalyticsLinks() {
     document.addEventListener("click", function (event) {
+      if (event.defaultPrevented) return;
       const link = event.target.closest("a[href]");
       if (!link) return;
       const href = String(link.getAttribute("href") || "");
@@ -148,6 +183,7 @@
           page_location: window.location.origin + window.location.pathname
         });
       } else if (link.hasAttribute("data-enquiry-cta")) {
+        if (trackDirectoryEnquiry(link, event)) return;
         trackAnalyticsEvent("enquiry_cta_click", {
           service_name: link.getAttribute("data-service") || "General enquiry",
           page_location: window.location.origin + window.location.pathname
