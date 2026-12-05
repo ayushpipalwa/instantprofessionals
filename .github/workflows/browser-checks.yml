@@ -1,0 +1,36 @@
+name: Responsive enquiry browser checks
+on:
+  pull_request:
+  push:
+    branches: [master]
+permissions:
+  contents: read
+jobs:
+  browser-checks:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Stage candidate
+        run: |
+          python3 scripts/build_pages.py
+          node scripts/write-release.cjs
+          node --test scripts/test-release.cjs
+      - name: Install browser checks
+        run: |
+          npm install --prefix scripts/live-checks --ignore-scripts --omit=optional --package-lock=false
+          cd scripts/live-checks
+          npx playwright install --with-deps chromium
+      - name: Test staged candidate at production hostname
+        env:
+          SITE_DIR: ../../_site
+        run: npm test --prefix scripts/live-checks
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: candidate-browser-results
+          path: scripts/live-checks/test-results
+          retention-days: 7

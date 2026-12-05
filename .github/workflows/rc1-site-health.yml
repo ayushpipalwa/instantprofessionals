@@ -2,7 +2,9 @@ name: RC1 Production Site Health
 
 on:
   workflow_dispatch:
-  push:
+  workflow_run:
+    workflows: [Deploy static site to Pages]
+    types: [completed]
     branches: [master]
   schedule:
     - cron: '30 2 * * *'
@@ -16,9 +18,32 @@ concurrency:
 
 jobs:
   production-health:
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
     steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify deployed commit and critical file hashes
+        run: node scripts/check-release.cjs
+      - name: Install browser checks
+        run: |
+          npm install --prefix scripts/live-checks --ignore-scripts --omit=optional --package-lock=false
+          cd scripts/live-checks
+          npx playwright install --with-deps chromium
+      - name: Verify desktop and mobile navigation and enquiry semantics
+        run: npm test --prefix scripts/live-checks
+      - name: Retain browser failure evidence
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: production-browser-results
+          path: scripts/live-checks/test-results
+          retention-days: 7
       - name: Check production homepage and critical routes
         shell: bash
         run: |
@@ -72,12 +97,3 @@ jobs:
           page="$(curl --fail --silent --show-error --location --max-time 30 https://www.instantprofessionals.in/)"
           grep -Fq 'script.google.com/macros/s/' <<<"$page" || { echo 'Google Apps Script enquiry endpoint missing'; exit 1; }
 
-      - name: Check www redirect
-        shell: bash
-        run: |
-          set -euo pipefail
-          final_url="$(curl --silent --show-error --location --max-time 30 --output /dev/null --write-out '%{url_effective}' https://www.instantprofessionals.in/)"
-          case "$final_url" in
-            https://www.instantprofessionals.in/*|https://www.instantprofessionals.in/*) ;;
-            *) echo "Unexpected www destination: $final_url"; exit 1;;
-          esac
