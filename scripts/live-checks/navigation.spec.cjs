@@ -275,3 +275,41 @@ for(const [filename,service] of [
     }
   });
 }
+
+test('ROC service and format guide preserve scope, shortcuts and enquiry attribution',async({page})=>{
+  const errors=[];page.on('pageerror',e=>errors.push(e.message));
+  const service=origin+'/roc-search-report.html',guide=origin+'/roc-search-report-fees-format.html';
+  await page.goto(service);
+  await expect(page).toHaveTitle('ROC Search Report & MCA Charge Search | Instant Professionals');
+  await expect(page.locator('h1')).toHaveText('ROC Search Report and MCA Company Records');
+  for(const [name,id] of [['Compare fees and included work','pricing'],['Prepare your search records','search-checklist'],['Define a charge search','charge-review']]){
+    await page.getByRole('link',{name,exact:true}).click();await sectionVisible(page,id);
+  }
+  await expect(page.locator('.ip-price-head strong')).toHaveText(['₹2,700','₹5,200']);
+  for(const value of ['Focused — ₹2,700','Extended — ₹5,200']){
+    await page.locator('[data-package="'+value+'"]').click();
+    await expect(page.locator('#enquiry-package')).toHaveValue(value);
+  }
+  for(const url of [service,guide]){
+    await page.goto(url);await noOverflow(page);
+    expect(await page.locator('link[rel="canonical"]').getAttribute('href')).toBe(url);
+    await expect(page.locator('a[data-enquiry-cta]')).toHaveCount(2);
+    for(const index of [0,1]){
+      await page.goto(url);
+      await page.locator('a[data-enquiry-cta]').nth(index).click();
+      await sectionVisible(page,'enquiry-title');
+      await expect.poll(()=>events(page)).toContainEqual({name:'enquiry_cta_click',service:'ROC Search Report'});
+      expect((await events(page)).filter(e=>e.name==='enquiry_cta_click')).toEqual([{name:'enquiry_cta_click',service:'ROC Search Report'}]);
+      expect((await events(page)).some(e=>['generate_lead','enquiry_submit_attempt'].includes(e.name))).toBe(false);
+    }
+  }
+  await page.goto(guide);
+  for(const [name,id] of [['View the report format','sample-format'],['Compare fees','fees'],['Charge-search checklist','charge-search'],['Prepare your records','report-preparation']]){
+    await page.getByRole('link',{name,exact:true}).click();await sectionVisible(page,id);
+  }
+  await page.getByRole('link',{name:'Review the ROC report service and agree an MCA charge-search scope',exact:true}).click();
+  await expect(page).toHaveURL(service+'#charge-review');await sectionVisible(page,'charge-review');
+  await page.getByRole('link',{name:'free illustrative report format',exact:true}).click();
+  await expect(page).toHaveURL(guide+'#sample-format');await sectionVisible(page,'sample-format');
+  await noOverflow(page);expect(errors).toEqual([]);
+});
