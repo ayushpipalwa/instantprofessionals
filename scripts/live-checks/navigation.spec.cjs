@@ -335,3 +335,23 @@ test('FSSAI registration shortcuts and five enquiries preserve attribution',asyn
   }
   await noOverflow(page);
 });
+
+test('TAN form guidance, packages and enquiry attribution',async({page})=>{
+  await page.goto(origin+'/tan-application.html');
+  await noOverflow(page);
+  for(const id of ['tan-forms','service-preparation','pricing']){
+    await page.locator('.ip-hero a[href="#'+id+'"]').click();
+    await sectionVisible(page,id);
+  }
+  await expect(page.locator('#pricing .ip-price-head strong')).toHaveText(['₹700','₹2,200','₹6,700']);
+  const links=page.locator('a[data-enquiry-cta]');
+  await expect(links).toHaveCount(2);
+  for(const link of await links.all()){
+    await page.reload();
+    await link.click();
+    await sectionVisible(page,'enquiry-title');
+    await expect.poll(async()=> (await events(page)).filter(e=>e.name==='enquiry_cta_click')).toEqual([{name:'enquiry_cta_click',service:'TAN Application'}]);
+    expect((await events(page)).some(e=>['generate_lead','enquiry_submit_attempt'].includes(e.name))).toBe(false);
+  }
+  await noOverflow(page);
+});
