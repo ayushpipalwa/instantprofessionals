@@ -313,3 +313,25 @@ test('ROC service and format guide preserve scope, shortcuts and enquiry attribu
   await expect(page).toHaveURL(guide+'#sample-format');await sectionVisible(page,'sample-format');
   await noOverflow(page);expect(errors).toEqual([]);
 });
+
+test('FSSAI registration shortcuts and five enquiries preserve attribution',async({page})=>{
+  const url=origin+'/fssai-registration.html';
+  await page.goto(url);
+  await noOverflow(page);
+  await expect(page.locator('h1')).toContainText('FoSCoS');
+  await expect(page.locator('.ip-lead a')).toHaveAttribute('href','https://foscos.fssai.gov.in/');
+  for(const id of ['application-process','consultation-checklist','service-preparation','professional-fees','service-questions']){
+    await page.locator('nav[aria-label="On this page"] a[href="#'+id+'"]').click();
+    await sectionVisible(page,id);
+  }
+  const links=page.locator('a[data-enquiry-cta]');
+  await expect(links).toHaveCount(5);
+  for(let i=0;i<5;i++){
+    await page.reload();
+    await links.nth(i).click();
+    await sectionVisible(page,'fssai-enquiry');
+    await expect.poll(async()=> (await events(page)).filter(e=>e.name==='enquiry_cta_click')).toEqual([{name:'enquiry_cta_click',service:'FSSAI Registration'}]);
+    expect((await events(page)).some(e=>['generate_lead','enquiry_submit_attempt'].includes(e.name))).toBe(false);
+  }
+  await noOverflow(page);
+});
