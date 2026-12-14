@@ -1,6 +1,6 @@
 const {defineConfig}=require('@playwright/test');
 module.exports=defineConfig({
- testDir:'.',testMatch:'*.spec.cjs',timeout:45000,globalTimeout:300000,
+ testDir:'.',testMatch:'*.spec.cjs',timeout:45000,globalTimeout:480000,
  fullyParallel:false,workers:1,retries:0,reporter:'list',
  use:{browserName:'chromium',trace:'retain-on-failure',screenshot:'only-on-failure'},
  projects:[

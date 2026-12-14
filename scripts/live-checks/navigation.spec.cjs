@@ -321,7 +321,7 @@ test('FSSAI registration shortcuts and five enquiries preserve attribution',asyn
   await expect(page.locator('h1')).toContainText('FoSCoS');
   await expect(page.locator('.ip-lead a')).toHaveAttribute('href','https://foscos.fssai.gov.in/');
   for(const id of ['application-process','consultation-checklist','service-preparation','professional-fees','service-questions']){
-    await page.locator('.ip-hero a[href="#'+id+'"]').click();
+    await page.locator('nav[aria-label="On this page"] a[href="#'+id+'"]').click();
     await sectionVisible(page,id);
   }
   const links=page.locator('a[data-enquiry-cta]');
