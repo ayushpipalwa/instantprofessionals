@@ -1,4 +1,4 @@
-import { fail, decrypt, uniqueParams, paise } from './core.mjs';
+import { fail, decrypt, uniqueParams, paise, verifiedAmounts } from './core.mjs';
 import { transaction, refreshQuote } from './postgres.mjs';
 import { nativeApi, quickInvoiceRequest, invoiceLinkResult } from './native-api.mjs';
 import { bridgeSignature } from './bridge-auth.mjs';
@@ -51,13 +51,13 @@ export function nativeLinkOperations(invoiceDb, cfg, db, statusApi, env=process.
     if(!link || member.invoice_ref_no!==link.invoice_id) fail(409,'Payment is not bound to an IPREPORT invoice.');
     const data=await statusApi(orderId,tracking);
     if(typeof data.reference_no==='number' && !Number.isSafeInteger(data.reference_no)) fail(409,'Payment reference requires review.');
-    if(data.order_no!==orderId || String(data.reference_no)!==tracking || data.order_currncy!=='INR' ||
-       paise(data.order_amt)!==Number(link.amount)) fail(409,'Provider payment does not match the invoice.');
+    if(data.order_no!==orderId || String(data.reference_no)!==tracking || data.order_currncy!=='INR') fail(409,'Provider payment does not match the invoice.');
+    verifiedAmounts(data,Number(link.amount));
     if(['Refunded','Chargeback','System refund','Auto-Reversed','Fraud'].includes(data.order_status)) {
       await db.query("UPDATE ip_payments.invoice_links SET state='review' WHERE invoice_id=$1",[link.invoice_id]); return;
     }
     if(data.order_status!=='Shipped') return;
-    if(paise(data.order_capt_amt)!==Number(link.amount)) fail(409,'Captured amount needs invoice reconciliation.');
+    verifiedAmounts(data,Number(link.amount),true);
     const date=String(data.order_date_time||'').slice(0,10);
     if(!/^\d{4}-\d{2}-\d{2}$/.test(date)) fail(409,'Provider payment date requires review.');
     await transaction(db,async c=>{
@@ -75,11 +75,12 @@ export function nativeLinkOperations(invoiceDb, cfg, db, statusApi, env=process.
     await verifyPayment(body.order_id,body.tracking_id);
     await flushReceipts();
   }
-  async function flushReceipts() {
+  async function flushReceipts({quoteId}={}) {
+    if(quoteId!==undefined && !/^ip_[a-f0-9]{24}$/.test(quoteId)) fail(400,'Invalid receipt reconciliation scope.');
     const endpoint=env.IPREPORT_RECEIPT_ENDPOINT, secret=env.PAYMENT_BRIDGE_SECRET;
     if(endpoint!=='https://instantadvice.in/api/payments/verified-receipt' || !secret || secret.length<32)
       fail(503,'Automatic invoice receipt delivery is not configured.');
-    const rows=(await db.query(`SELECT r.*,l.invoice_number,l.actor_id FROM ip_payments.invoice_link_receipts r JOIN ip_payments.invoice_links l ON l.invoice_id=r.invoice_id WHERE r.account=$1 AND r.posted_at IS NULL AND l.state='paid' ORDER BY r.created_at LIMIT 100`,[cfg.account])).rows;
+    const rows=quoteId ? [] : (await db.query(`SELECT r.*,l.invoice_number,l.actor_id FROM ip_payments.invoice_link_receipts r JOIN ip_payments.invoice_links l ON l.invoice_id=r.invoice_id WHERE r.account=$1 AND r.posted_at IS NULL AND l.state='paid' ORDER BY r.created_at LIMIT 100`,[cfg.account])).rows;
     let posted=0;
     for(const r of rows) {
       const payload=JSON.stringify({invoiceId:r.invoice_id,invoiceNumber:r.invoice_number,amountPaise:Number(r.amount),
@@ -94,13 +95,13 @@ export function nativeLinkOperations(invoiceDb, cfg, db, statusApi, env=process.
     }
     const legacy=(await db.query(`SELECT r.*,q.invoice_id,q.invoice_number,q.state FROM ip_payments.receipts r
       JOIN ip_payments.quotes q ON q.id=r.quote_id WHERE r.account=$1 AND r.posted_at IS NULL
-      AND q.invoice_id IS NOT NULL AND q.state='paid' ORDER BY r.captured_at LIMIT 100`,[cfg.account])).rows;
+      AND q.invoice_id IS NOT NULL AND q.state='paid' ${quoteId?'AND q.id=$2':''} ORDER BY r.captured_at LIMIT 100`,quoteId?[cfg.account,quoteId]:[cfg.account])).rows;
     let legacyPosted=0;
     for(const r of legacy) {
       const data=await statusApi(r.quote_id,r.payment_id);
       if(typeof data.reference_no==='number' && !Number.isSafeInteger(data.reference_no)) fail(409,'Payment reference requires review.');
-      if(data.order_no!==r.quote_id || String(data.reference_no)!==r.payment_id || data.order_currncy!=='INR' ||
-         paise(data.order_amt)!==Number(r.amount) || data.order_status!=='Shipped' || paise(data.order_capt_amt)!==Number(r.amount)) continue;
+      if(data.order_no!==r.quote_id || String(data.reference_no)!==r.payment_id || data.order_currncy!=='INR' || data.order_status!=='Shipped') continue;
+      try { verifiedAmounts(data,Number(r.amount),true); } catch { continue; }
       const date=String(data.order_date_time||'').slice(0,10);
       if(!/^\d{4}-\d{2}-\d{2}$/.test(date)) continue;
       const payload=JSON.stringify({invoiceId:r.invoice_id,invoiceNumber:r.invoice_number,amountPaise:Number(r.amount),

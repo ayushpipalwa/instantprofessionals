@@ -78,7 +78,10 @@ test('forged, wrong-amount, wrong-currency and wrong-nonce returns cannot confir
   assert.equal((await s.notify({}, '/webhook', '0'.repeat(32))).code, 400);
   for (const changes of [{ amount: '1.00' }, { currency: 'USD' }, { merchant_param1: 'wrong' }, { order_id: 'other' }])
     assert.equal((await s.notify(changes)).code, 400);
-  assert.equal(s.lookups(), 0); assert.equal((await s.request('/quote')).body.status, 'pending');
+  // An amount-only mismatch needs independent status to distinguish a provider
+  // surcharge; it still cannot create a receipt or mark the quote paid.
+  assert.equal(s.lookups(), 1); assert.equal((await s.request('/quote')).body.status, 'pending');
+  assert.equal(s.db.prepare('SELECT COUNT(*) n FROM cca_receipts').get().n,0);
 });
 test('callback Success does not mean paid; API confirmation required, repeated notification can advance', async t => {
   const s = await setup(t); await s.request('/session');

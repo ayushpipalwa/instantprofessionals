@@ -93,6 +93,26 @@ export function paise(value) {
   const [whole, fraction = ''] = text.split('.');
   return Number(whole) * 100 + Number(fraction.padEnd(2, '0'));
 }
+// Use only the independently fetched provider status, never callback/browser fees.
+// The invoice receives its gross principal; the provider's surcharge is not income.
+export function verifiedAmounts(data, principal, captured=false) {
+  if(!Number.isSafeInteger(principal) || principal<=0) fail(409,'Invalid invoice amount.');
+  const total=paise(data.order_amt);
+  if(data.order_gross_amt!=null && paise(data.order_gross_amt)!==principal)
+    fail(409,'Provider gross amount does not match the invoice.');
+  if(data.order_discount!=null && paise(data.order_discount)!==0)
+    fail(409,'Discounted payment requires reconciliation.');
+  if(total!==principal) {
+    const fields=['order_gross_amt','order_fee_flat','order_fee_perc_value','order_tax'];
+    if(fields.some(key=>data[key]==null)) fail(409,'Provider surcharge details are incomplete.');
+    const surcharge=paise(data.order_fee_flat)+paise(data.order_fee_perc_value)+paise(data.order_tax);
+    if(total<=principal || surcharge<=0 || total!==principal+surcharge)
+      fail(409,'Provider surcharge does not reconcile.');
+  }
+  if(captured && paise(data.order_capt_amt)!==total)
+    fail(409,'Captured payment does not match the full provider total.');
+  return {principal,total,surcharge:total-principal};
+}
 export function beginCheckout(db, cfg, q) {
   if (q.expires <= Date.now()) fail(410, 'This quote has expired. Contact the team.');
   const fields = { merchant_id: cfg.merchantId, order_id: q.id, currency: 'INR', amount: rupees(q.amount),
@@ -133,11 +153,12 @@ export function recordStatus(db, q, data, reference) {
   if (typeof data.reference_no === 'number' && !Number.isSafeInteger(data.reference_no))
     fail(409, 'Payment reference requires reconciliation.');
   const tracking = String(data.reference_no || '');
-  if (data.order_no !== q.id || data.order_currncy !== 'INR' || paise(data.order_amt) !== q.amount ||
+  if (data.order_no !== q.id || data.order_currncy !== 'INR' ||
       !/^\d{1,25}$/.test(tracking) || (reference && tracking !== reference)) fail(409, 'Payment does not match the agreed quote.');
+  verifiedAmounts(data,q.amount);
   if (data.order_status === 'Shipped') {
     // A confirmed order can be partially captured; never receipt the full quote then.
-    if (paise(data.order_capt_amt) !== q.amount) fail(409, 'Captured payment does not match the agreed quote.');
+    verifiedAmounts(data,q.amount,true);
     // Only confirmed/captured orders count as paid; Successful can still await confirmation.
     db.prepare('INSERT OR IGNORE INTO cca_receipts VALUES (?, ?, ?, ?)').run(tracking, q.id, q.amount, Date.now());
     const receipt = db.prepare('SELECT * FROM cca_receipts WHERE payment_id = ?').get(tracking);
@@ -164,10 +185,12 @@ export async function acceptNotification(db, cfg, encrypted, api) {
   catch { fail(400, 'Payment message could not be verified.'); }
   const q = db.prepare('SELECT * FROM cca_quotes WHERE id = ? AND account = ?').get(body.order_id || '', cfg.account);
   if (!q || !q.initiated_at || body.merchant_param1 !== q.nonce || body.currency !== 'INR' ||
-      paise(body.amount) !== q.amount || !/^\d{1,25}$/.test(body.tracking_id || '')) fail(400, 'Payment message could not be verified.');
+      !/^\d{1,25}$/.test(body.tracking_id || '')) fail(400, 'Payment message could not be verified.');
   const digest = hash(encrypted.toLowerCase());
   // Recheck repeats: an identical callback may arrive before and after capture.
   const verified = await api(q.id, body.tracking_id);
+  const amounts=verifiedAmounts(verified,q.amount);
+  if(![amounts.principal,amounts.total].includes(paise(body.amount))) fail(400,'Payment message amount could not be verified.');
   transaction(db, () => {
     recordStatus(db, db.prepare('SELECT * FROM cca_quotes WHERE id = ?').get(q.id), verified, body.tracking_id);
     db.prepare('INSERT OR IGNORE INTO cca_events VALUES (?, ?)').run(digest, Date.now());
