@@ -355,3 +355,27 @@ test('TAN form guidance, packages and enquiry attribution',async({page})=>{
   }
   await noOverflow(page);
 });
+
+test('Company annual filing documents, package selection and three enquiries',async({page})=>{
+  await page.goto(origin+'/company-annual-filing.html');
+  await noOverflow(page);
+  for(const id of ['filing-documents','service-preparation','pricing']){
+    await page.locator('.ip-hero a[href="#'+id+'"]').click();
+    await sectionVisible(page,id);
+  }
+  await expect(page.locator('#pricing .ip-price-head strong')).toHaveText(['₹4,200','₹16,500','₹28,800']);
+  for(const value of ['Focused — ₹4,200','Plus — ₹16,500','Complete — ₹28,800']){
+    await page.locator('[data-package="'+value+'"]').click();
+    await expect(page.locator('#enquiry-package')).toHaveValue(value);
+  }
+  const links=page.locator('a[data-enquiry-cta]');
+  await expect(links).toHaveCount(3);
+  for(let i=0;i<3;i++){
+    await page.reload();
+    await links.nth(i).click();
+    await sectionVisible(page,'enquiry-title');
+    await expect.poll(async()=> (await events(page)).filter(e=>e.name==='enquiry_cta_click')).toEqual([{name:'enquiry_cta_click',service:'Company Annual Filing'}]);
+    expect((await events(page)).some(e=>['generate_lead','enquiry_submit_attempt'].includes(e.name))).toBe(false);
+  }
+  await noOverflow(page);
+});
