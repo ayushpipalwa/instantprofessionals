@@ -425,3 +425,44 @@ for (const [url, service] of [['/', 'General enquiry'], ['/din-application.html'
     await noOverflow(page);
   });
 }
+
+for (const [file, service, contact] of [
+  ['din-application.html', 'DIN Application', 'phone'],
+  ['private-limited-company-registration.html', 'Private Limited Company Registration', 'email'],
+  ['fssai-registration.html', 'FSSAI Registration', 'email']
+]) {
+  test(file + ' online and WhatsApp outcomes stay distinct', async ({page, isMobile}) => {
+    // Replace fetch inside this isolated tab. Context routing also blocks the real receiver.
+    await page.goto(origin + '/' + file);
+    const form = page.locator('form[data-direct]');
+    const press = button => isMobile ? button.tap() : button.click();
+    await page.evaluate(() => {
+      window.receipts = [];
+      window.fetch = async (url, options) => {
+        if (!String(url).startsWith('https://script.google.com/macros/s/')) throw Error('Unexpected URL');
+        window.receipts.push(options.body.get('service'));
+        return {ok:true,json:async()=>({success:true,enquiryId:'mock',duplicate:window.receipts.length>1})};
+      };
+      window.open = url => {window.draft = url.startsWith('https://wa.me/');};
+    });
+    await expect(form.locator('details')).not.toHaveAttribute('open','');
+    await form.locator('[name=name]').fill('QA Only');
+    await form.locator('[name=consent]').check();
+    const send = form.locator('[type=submit]');
+    await press(send);
+    expect(await page.evaluate(()=>window.receipts)).toEqual([]);
+    await form.locator('[name='+contact+']').fill(contact==='email'?'qa@example.invalid':'+12025550142');
+    await press(form.locator('[data-whatsapp-submit]'));
+    expect(await page.evaluate(()=>window.draft)).toBe(true);
+    const leads = async()=> (await events(page)).filter(e=>e.name==='generate_lead');
+    expect(await leads()).toEqual([]);
+    expect((await events(page)).filter(e=>e.name==='whatsapp_click')).toEqual([{name:'whatsapp_click',service}]);
+    await press(send);
+    await expect(form.locator('.ip-form-status')).toContainText('has been recorded');
+    expect(await leads()).toEqual([{name:'generate_lead',service}]);
+    await press(send);
+    expect(await page.evaluate(()=>window.receipts)).toEqual([service,service]);
+    expect(await leads()).toHaveLength(1);
+    await noOverflow(page);
+  });
+}

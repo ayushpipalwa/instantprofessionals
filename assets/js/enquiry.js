@@ -540,6 +540,8 @@
       });
       if (!existing) packageField.add(new Option(value, value));
       packageField.value = value;
+      const details = packageField.closest?.("details");
+      if (details) details.open = true;
     }
     form.scrollIntoView({ behavior: "smooth", block: "center" });
     window.setTimeout(function () {
@@ -694,6 +696,7 @@
     }
 
     const values = formValues(form);
+    if (form.getAttribute("data-direct") !== null && !validateOnlineContact(form, values)) return;
     const url = buildWhatsAppUrl(values);
     trackAnalyticsEvent("whatsapp_click", {
       link_url: "https://wa.me/" + WHATSAPP_NUMBER,
@@ -737,6 +740,9 @@
         });
       }
 
+      if (form.hasAttribute?.("data-direct")) {
+        form.querySelectorAll("button").forEach(function (button) { button.disabled = false; });
+      }
       const preferredContact = form.querySelector('[name="preferredContact"]');
       if (preferredContact) preferredContact.addEventListener("change", function () { clearConditionalValidity(form); });
       ["email", "phone"].forEach(function (name) {
@@ -1537,7 +1543,11 @@
       if (form) {
         if (form.getAttribute("aria-busy") === "true") return;
         const field = form.querySelector('[name="message"]');
-        if (field) field.value = message;
+        if (field) {
+          field.value = message;
+          const details = field.closest("details");
+          if (details) details.open = true;
+        }
         form.scrollIntoView({ behavior: "smooth", block: "start" });
         if (field) field.focus();
       } else {
@@ -1550,7 +1560,7 @@
   function initialise() {
     bindAnalyticsLinks();
     serviceLegalCurrency();
-    serviceAutomation();
+    if (window.location.pathname !== "/fssai-registration.html") serviceAutomation();
     bindNavigation();
     bindForms();
     bindPackageButtons();
