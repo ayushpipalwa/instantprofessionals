@@ -34,7 +34,13 @@
     "share-transfer-transmission.html",
     "llp-name-change.html",
     "llp-strike-off.html",
-    "company-strike-off.html"
+    "company-strike-off.html",
+    "gst-cancellation.html",
+    "gst-lut.html",
+    "gst-registration-amendment.html",
+    "tan-application.html",
+    "dir-3-kyc.html",
+    "trademark-objection-reply.html"
   ],
   "scripts": [
     "assets/js/enquiry.js"

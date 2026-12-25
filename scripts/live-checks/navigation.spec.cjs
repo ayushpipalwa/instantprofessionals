@@ -254,12 +254,27 @@ for(const [filename,service] of [
   ['share-transfer-transmission.html','Share Transfer and Transmission'],
   ['llp-name-change.html','LLP Name Change'],
   ['llp-strike-off.html','LLP Strike Off'],
-  ['company-strike-off.html','Company Strike Off']
+  ['company-strike-off.html','Company Strike Off'],
+  ['gst-cancellation.html','GST Registration Cancellation'],
+  ['gst-lut.html','GST Letter of Undertaking (LUT)'],
+  ['gst-registration-amendment.html','GST Registration Amendment'],
+  ['tan-application.html','TAN Application'],
+  ['dir-3-kyc.html','DIR-3 KYC'],
+  ['trademark-objection-reply.html','Trademark Objection Reply']
 ]){
   test(filename+' loads compact icons and preserves both enquiries',async({page})=>{
     const requests=[];page.on('request',r=>requests.push(r.url()));
     await page.goto(origin+'/'+filename);
     await page.evaluate(()=>document.fonts.ready);
+    if (filename==='gst-registration-amendment.html'||filename==='gst-lut.html'){
+      const description=await page.locator('meta[name="description"]').getAttribute('content');
+      for(const price of filename==='gst-lut.html'?['₹2,600']:['₹700','₹1,900']){
+        expect(description).toContain(price);
+        await expect(page.locator('.ip-price-head strong',{hasText:price})).toHaveCount(1);
+      }
+    }
+    if(filename==='gst-cancellation.html')
+      await expect(page.getByText('GST registration amendment fees and documents',{exact:true})).toHaveAttribute('href','gst-registration-amendment.html');
     const icons=await page.locator('[class*="bi-"]').evaluateAll(elements=>elements.map(el=>{
       const style=getComputedStyle(el,'::before');
       return {content:style.content,font:style.fontFamily};
