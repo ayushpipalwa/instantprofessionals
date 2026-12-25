@@ -27,7 +27,14 @@
     "director-resignation-removal.html",
     "change-din-particulars.html",
     "din-surrender.html",
-    "increase-authorised-capital.html"
+    "increase-authorised-capital.html",
+    "din-application.html",
+    "moa-aoa-amendment.html",
+    "company-name-change.html",
+    "share-transfer-transmission.html",
+    "llp-name-change.html",
+    "llp-strike-off.html",
+    "company-strike-off.html"
   ],
   "scripts": [
     "assets/js/enquiry.js"
