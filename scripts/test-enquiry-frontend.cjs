@@ -99,7 +99,14 @@ for (const kind of ['home', 'service', 'ai']) {
       assert.equal(instance.fields.name.value, 'QA TEST local only');
       assert.equal(instance.form.getAttribute('aria-busy'), 'false');
       assert.equal(instance.events.filter(event => event[1] === 'generate_lead').length, 0);
+      if (kind !== 'ai') {
+        const errors = instance.events.filter(event => event[1] === 'enquiry_submit_error');
+        assert.equal(errors.length, 1);
+        assert.equal(errors[0][2].error_type, scenario === 'timeout' ? 'timeout' : 'unconfirmed');
+        assert.doesNotMatch(JSON.stringify(errors), /@|Private QA|12025550142/);
+      }
       const retry = instance.submit(); respond(instance.requests[1], { success: true, duplicate: true }); await retry;
+      if (kind !== 'ai') assert.equal(instance.events.filter(event => event[1] === 'enquiry_submit_duplicate').length, 1);
       assert.match(instance.status.textContent, /has been recorded/);
       assert.equal(instance.events.filter(event => event[1] === 'generate_lead').length, 0, 'duplicate acknowledgement must not count a new lead');
     }
