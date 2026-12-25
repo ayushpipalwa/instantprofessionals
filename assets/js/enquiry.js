@@ -175,7 +175,7 @@
 
       if (/^(?:https?:\/\/)?(?:api\.)?wa\.me\//i.test(href) || /whatsapp\.com/i.test(href)) {
         trackAnalyticsEvent("whatsapp_click", {
-          service_name: link.getAttribute("data-service") || document.querySelector(".ip-enquiry-form")?.getAttribute("data-service") || "General enquiry",
+          service_name: document.querySelector?.(".ip-enquiry-form")?.getAttribute("data-service") || "General enquiry",
           link_url: link.href.split(/[?#]/)[0],
           page_location: window.location.origin + window.location.pathname
         });

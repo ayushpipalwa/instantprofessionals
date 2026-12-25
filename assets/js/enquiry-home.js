@@ -189,7 +189,7 @@
       if (!link) return;
       const href = String(link.getAttribute("href") || "");
       if (/^(?:https?:\/\/)?(?:api\.)?wa\.me\//i.test(href) || /whatsapp\.com/i.test(href)) {
-        track("whatsapp_click", { service_name: link.getAttribute("data-service") || "General enquiry",
+        track("whatsapp_click", { service_name: "General enquiry",
           link_url: link.href.split(/[?#]/)[0], page_location: window.location.origin + window.location.pathname });
       } else if (/^tel:/i.test(href)) {
         track("phone_click", { page_location: window.location.origin + window.location.pathname });
