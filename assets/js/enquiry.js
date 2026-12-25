@@ -175,6 +175,7 @@
 
       if (/^(?:https?:\/\/)?(?:api\.)?wa\.me\//i.test(href) || /whatsapp\.com/i.test(href)) {
         trackAnalyticsEvent("whatsapp_click", {
+          service_name: document.querySelector?.(".ip-enquiry-form")?.getAttribute("data-service") || "General enquiry",
           link_url: link.href.split(/[?#]/)[0],
           page_location: window.location.origin + window.location.pathname
         });
@@ -665,7 +666,8 @@
       if (!result || result.success !== true || (!result.enquiryId && result.duplicate !== true)) {
         throw new Error("Enquiry was not acknowledged.");
       }
-      if (!result.duplicate) trackAnalyticsEvent("generate_lead", {
+      if (result.duplicate) trackAnalyticsEvent("enquiry_submit_duplicate", { lead_method: "website_form", service_name: analyticsService(values), page_location: window.location.origin + window.location.pathname });
+      else trackAnalyticsEvent("generate_lead", {
         lead_method: "website_form",
         service_name: analyticsService(values),
         page_location: window.location.origin + window.location.pathname
@@ -673,6 +675,7 @@
       clearConditionalValidity(form);
       setStatus(form, "Thank you. Your enquiry has been recorded and our team will contact you shortly.", "success");
     } catch (error) {
+      trackAnalyticsEvent("enquiry_submit_error", { lead_method: "website_form", service_name: analyticsService(values), page_location: window.location.origin + window.location.pathname, error_type: controller.signal.aborted ? "timeout" : "unconfirmed" });
       setStatus(form, "We could not confirm your enquiry was recorded. Your details are still here; please try again or continue on WhatsApp.", "error");
     } finally {
       window.clearTimeout(timeout);
@@ -705,6 +708,17 @@
 
   function bindForms() {
     document.querySelectorAll(".ip-enquiry-form").forEach(function (form) {
+      const context = {
+        service_name: form.getAttribute("data-service") || "General enquiry",
+        page_location: window.location.origin + window.location.pathname
+      };
+      form.addEventListener("input", function () {
+        trackAnalyticsEvent("enquiry_form_start", context);
+      }, { once: true });
+      // Native validation can block submit and report several fields in one pass.
+      form.addEventListener("invalid", function () {
+        trackAnalyticsEvent("enquiry_form_invalid", context);
+      }, { capture: true, once: true });
       form.addEventListener("submit", function (event) {
         event.preventDefault();
         const endpoint = form.getAttribute("data-sheet-endpoint") || "";

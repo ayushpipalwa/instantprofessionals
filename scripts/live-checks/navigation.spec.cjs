@@ -404,3 +404,24 @@ test('DIN timing, preparation, prices and enquiry tracking',async({page})=>{
   }
   await noOverflow(page);
 });
+
+for (const [url, service] of [['/', 'General enquiry'], ['/din-application.html', 'DIN Application']]) {
+  test(url + ' separates form engagement and direct WhatsApp from leads', async ({page, isMobile}) => {
+    await page.goto(origin + url);
+    const form = page.locator('.ip-enquiry-form').first();
+    await form.locator('[name="name"]').fill('QA');
+    await form.locator('[name="name"]').fill('');
+    await form.evaluate(el => { el.checkValidity(); el.checkValidity(); });
+    // Cancel only after the document tracking handler. Never launch WhatsApp.
+    await page.evaluate(() => window.addEventListener('click', e => e.preventDefault(), {once:true}));
+    const link = page.locator('a[href^="https://wa.me/"]:visible').last();
+    if (isMobile) await link.tap();
+    else await link.click();
+    const tracked = await events(page);
+    for (const name of ['enquiry_form_start','enquiry_form_invalid','whatsapp_click']) {
+      expect(tracked.filter(e => e.name === name)).toEqual([{name,service}]);
+    }
+    expect(tracked.filter(e => ['generate_lead','enquiry_submit_attempt','enquiry_handoff'].includes(e.name))).toEqual([]);
+    await noOverflow(page);
+  });
+}

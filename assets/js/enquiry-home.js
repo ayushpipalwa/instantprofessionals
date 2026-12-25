@@ -148,7 +148,8 @@
       if (!result || result.success !== true || (!result.enquiryId && result.duplicate !== true)) {
         throw new Error("Enquiry was not acknowledged.");
       }
-      if (!result.duplicate) track("generate_lead", {
+      if (result.duplicate) track("enquiry_submit_duplicate", { lead_method: "website_form", service_name: serviceName(values), page_location: window.location.origin + window.location.pathname });
+      else track("generate_lead", {
         lead_method: "website_form",
         service_name: serviceName(values),
         page_location: window.location.origin + window.location.pathname
@@ -156,6 +157,7 @@
       clearContactValidity(form);
       setStatus(form, "Thank you. Your enquiry has been recorded and our team will contact you shortly.", "success");
     } catch (error) {
+      track("enquiry_submit_error", { lead_method: "website_form", service_name: serviceName(values), page_location: window.location.origin + window.location.pathname, error_type: controller.signal.aborted ? "timeout" : "unconfirmed" });
       setStatus(form, "We could not confirm your enquiry was recorded. Your details are still here; please try again or continue on WhatsApp.", "error");
     } finally {
       window.clearTimeout(timeout);
@@ -187,7 +189,8 @@
       if (!link) return;
       const href = String(link.getAttribute("href") || "");
       if (/^(?:https?:\/\/)?(?:api\.)?wa\.me\//i.test(href) || /whatsapp\.com/i.test(href)) {
-        track("whatsapp_click", { link_url: link.href.split(/[?#]/)[0], page_location: window.location.origin + window.location.pathname });
+        track("whatsapp_click", { service_name: "General enquiry",
+          link_url: link.href.split(/[?#]/)[0], page_location: window.location.origin + window.location.pathname });
       } else if (/^tel:/i.test(href)) {
         track("phone_click", { page_location: window.location.origin + window.location.pathname });
       } else if (link.hasAttribute("data-enquiry-cta")) {
@@ -261,6 +264,17 @@
     trackOnlineCaArrival();
     bindAnalyticsLinks();
     document.querySelectorAll(".ip-enquiry-form").forEach(function (form) {
+      const context = {
+        service_name: "General enquiry",
+        page_location: window.location.origin + window.location.pathname
+      };
+      form.addEventListener("input", function () {
+        track("enquiry_form_start", context);
+      }, { once: true });
+      // Native validation can block submit and report several fields in one pass.
+      form.addEventListener("invalid", function () {
+        track("enquiry_form_invalid", context);
+      }, { capture: true, once: true });
       form.addEventListener("submit", function (event) {
         event.preventDefault();
         submitOnline(form);

@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Stage only public web assets. Backend code, secrets and databases are never published."""
 from pathlib import Path
+import hashlib
+import re
 import shutil
 from html import escape
 
@@ -52,12 +54,24 @@ def build():
     if OUT.exists():
         raise SystemExit('Use a clean _site directory before building.')
     OUT.mkdir()
+    # Keep existing page-specific versions while expiring cached form scripts.
+    revisions = {name: hashlib.sha256((ROOT / 'assets/js' / name).read_bytes()).hexdigest()[:12]
+                 for name in ('enquiry.js', 'enquiry-home.js')}
+    scripts = re.compile(rb"""(src=["'](?:[^"']*/)?assets/js/(enquiry(?:-home)?\.js)(\?[^"']*)?)(?=["'])""")
+
+    def version(match):
+        separator = b'&amp;' if match[3] else b'?'
+        return match[1] + separator + b'rev=' + revisions[match[2].decode()].encode()
+
     for source in ROOT.rglob('*'):
         relative = source.relative_to(ROOT)
         if source.is_file() and not source.is_symlink() and public(relative):
             target = OUT / relative
             target.parent.mkdir(parents=True, exist_ok=True)
-            shutil.copyfile(source, target)
+            if source.suffix == '.html':
+                target.write_bytes(scripts.sub(version, source.read_bytes()))
+            else:
+                shutil.copyfile(source, target)
     write_legacy_routes()
     assert (OUT / 'index.html').exists()
     assert (OUT / 'payments' / 'index.html').exists()
