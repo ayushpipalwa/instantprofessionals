@@ -247,7 +247,14 @@ for(const [filename,service] of [
   ['director-resignation-removal.html','Director Resignation or Removal'],
   ['change-din-particulars.html','Change in DIN Particulars'],
   ['din-surrender.html','DIN Surrender'],
-  ['increase-authorised-capital.html','Increase Authorised Share Capital']
+  ['increase-authorised-capital.html','Increase Authorised Share Capital'],
+  ['din-application.html','DIN Application'],
+  ['moa-aoa-amendment.html','MOA and AOA Amendment'],
+  ['company-name-change.html','Company Name Change'],
+  ['share-transfer-transmission.html','Share Transfer and Transmission'],
+  ['llp-name-change.html','LLP Name Change'],
+  ['llp-strike-off.html','LLP Strike Off'],
+  ['company-strike-off.html','Company Strike Off']
 ]){
   test(filename+' loads compact icons and preserves both enquiries',async({page})=>{
     const requests=[];page.on('request',r=>requests.push(r.url()));
