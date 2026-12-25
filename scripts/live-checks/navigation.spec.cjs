@@ -379,3 +379,28 @@ test('Company annual filing documents, package selection and three enquiries',as
   }
   await noOverflow(page);
 });
+
+test('DIN timing, preparation, prices and enquiry tracking',async({page})=>{
+  await page.goto(origin+'/din-application.html');
+  await noOverflow(page);
+  for(const id of ['din-timing','service-preparation','pricing']){
+    await page.locator('.ip-hero a[href="#'+id+'"]').click();
+    await sectionVisible(page,id);
+  }
+  await expect(page.locator('#din-timing')).toContainText('Service Request Number');
+  await expect(page.locator('#pricing .ip-price-head strong')).toHaveText(['₹2,700','₹3,200','₹4,200']);
+  for(const value of ['Focused — ₹2,700','Plus — ₹3,200','Complete — ₹4,200']){
+    await page.locator('[data-package="'+value+'"]').click();
+    await expect(page.locator('#enquiry-package')).toHaveValue(value);
+  }
+  const links=page.locator('a[data-enquiry-cta]');
+  await expect(links).toHaveCount(2);
+  for(let i=0;i<2;i++){
+    await page.reload();
+    await links.nth(i).click();
+    await sectionVisible(page,'enquiry-title');
+    await expect.poll(async()=> (await events(page)).filter(e=>e.name==='enquiry_cta_click')).toEqual([{name:'enquiry_cta_click',service:'DIN Application'}]);
+    expect((await events(page)).some(e=>['generate_lead','enquiry_submit_attempt'].includes(e.name))).toBe(false);
+  }
+  await noOverflow(page);
+});
