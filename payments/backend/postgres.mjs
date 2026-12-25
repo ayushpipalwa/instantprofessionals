@@ -1,6 +1,6 @@
 import pg from 'pg';
 import { randomBytes, randomInt } from 'node:crypto';
-import { config, fail, hash, encrypt, decrypt, uniqueParams, rupees, paise } from './core.mjs';
+import { config, fail, hash, encrypt, decrypt, uniqueParams, rupees, paise, verifiedAmounts } from './core.mjs';
 import { resolve } from 'node:path';
 
 export function postgresConfig(env = process.env) {
@@ -75,11 +75,12 @@ async function recordStatus(client, cfg, id, data, reference) {
   if (typeof data.reference_no === 'number' && !Number.isSafeInteger(data.reference_no))
     fail(409, 'Payment reference requires reconciliation.');
   const tracking = String(data.reference_no || '');
-  if (data.order_no !== q.id || data.order_currncy !== 'INR' || paise(data.order_amt) !== q.amount ||
+  if (data.order_no !== q.id || data.order_currncy !== 'INR' ||
       !/^\d{1,25}$/.test(tracking) || (reference && reference !== tracking)) fail(409, 'Payment does not match the agreed quote.');
+  verifiedAmounts(data,q.amount);
   if (data.order_status === 'Shipped') {
     // A confirmed order can be partially captured; never receipt the full quote then.
-    if (paise(data.order_capt_amt) !== q.amount) fail(409, 'Captured payment does not match the agreed quote.');
+    verifiedAmounts(data,q.amount,true);
     await client.query(`INSERT INTO ip_payments.receipts (account,payment_id,quote_id,amount,captured_at)
       VALUES ($1,$2,$3,$4,$5) ON CONFLICT (account,payment_id) DO NOTHING`, [cfg.account,tracking,q.id,q.amount,Date.now()]);
     const receipt = (await client.query('SELECT quote_id FROM ip_payments.receipts WHERE account=$1 AND payment_id=$2', [cfg.account,tracking])).rows[0];
@@ -103,8 +104,10 @@ export async function acceptNotification(db, cfg, encrypted, api) {
   const body = uniqueParams(decrypt(encrypted,cfg.workingKey));
   const q = quote((await db.query('SELECT * FROM ip_payments.quotes WHERE id=$1 AND account=$2',[body.order_id || '',cfg.account])).rows[0]);
   if (!q || !q.initiated_at || body.merchant_param1 !== q.nonce || body.currency !== 'INR' ||
-      paise(body.amount) !== q.amount || !/^\d{1,25}$/.test(body.tracking_id || '')) fail(400, 'Payment message could not be verified.');
+      !/^\d{1,25}$/.test(body.tracking_id || '')) fail(400, 'Payment message could not be verified.');
   const data = await api(q.id,body.tracking_id);
+  const amounts=verifiedAmounts(data,q.amount);
+  if(![amounts.principal,amounts.total].includes(paise(body.amount))) fail(400,'Payment message amount could not be verified.');
   await transaction(db, async client => {
     await recordStatus(client,cfg,q.id,data,body.tracking_id);
     await client.query('INSERT INTO ip_payments.events (digest) VALUES ($1) ON CONFLICT DO NOTHING',[hash(encrypted.toLowerCase())]);
