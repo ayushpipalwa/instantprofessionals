@@ -28,8 +28,8 @@ async function main(){
   if(lastError)throw lastError;
   for(const [file,expected] of Object.entries(manifest.files)){
     assert(!file.includes('..')&&!file.startsWith('/'),'Invalid manifest path');
-    const sourceHash=createHash('sha256').update(readFileSync(join(root,file))).digest('hex');
-    assert.equal(expected,sourceHash,'Manifest differs from checked-out source: '+file);
+    const sourceHash=createHash('sha256').update(readFileSync(join(root,'_site',file))).digest('hex');
+    assert.equal(expected,sourceHash,'Manifest differs from independently rebuilt site: '+file);
     const response=await fetch(base+'/'+file+'?release='+sha,{signal:AbortSignal.timeout(20000),cache:'no-store'});
     assert(response.ok,'Missing live file: '+file);
     assert.equal(createHash('sha256').update(Buffer.from(await response.arrayBuffer())).digest('hex'),expected,'Stale or different live file: '+file);

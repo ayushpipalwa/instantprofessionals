@@ -28,6 +28,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Rebuild public files from the checked-out commit including script revisions
+        run: python3 scripts/build_pages.py
       - name: Verify deployed commit and critical file hashes
         run: node scripts/check-release.cjs
       - name: Install browser checks
