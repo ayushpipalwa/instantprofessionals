@@ -40,7 +40,14 @@
     "gst-registration-amendment.html",
     "tan-application.html",
     "dir-3-kyc.html",
-    "trademark-objection-reply.html"
+    "trademark-objection-reply.html",
+    "trademark-renewal.html",
+    "trademark-opposition.html",
+    "trademark-rectification.html",
+    "trademark-assignment.html",
+    "trademark-watch-service.html",
+    "trademark-withdrawal.html",
+    "international-trademark-registration.html"
   ],
   "scripts": [
     "assets/js/enquiry.js"

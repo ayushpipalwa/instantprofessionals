@@ -260,7 +260,14 @@ for(const [filename,service] of [
   ['gst-registration-amendment.html','GST Registration Amendment'],
   ['tan-application.html','TAN Application'],
   ['dir-3-kyc.html','DIR-3 KYC'],
-  ['trademark-objection-reply.html','Trademark Objection Reply']
+  ['trademark-objection-reply.html','Trademark Objection Reply'],
+  ['trademark-renewal.html','Trademark Renewal'],
+  ['trademark-opposition.html','Trademark Opposition'],
+  ['trademark-rectification.html','Trademark Rectification'],
+  ['trademark-assignment.html','Trademark Assignment'],
+  ['trademark-watch-service.html','Trademark Watch Service'],
+  ['trademark-withdrawal.html','Trademark Withdrawal'],
+  ['international-trademark-registration.html','International Trademark Registration']
 ]){
   test(filename+' loads compact icons and preserves both enquiries',async({page})=>{
     const requests=[];page.on('request',r=>requests.push(r.url()));
@@ -275,6 +282,15 @@ for(const [filename,service] of [
     }
     if(filename==='gst-cancellation.html')
       await expect(page.getByText('GST registration amendment fees and documents',{exact:true})).toHaveAttribute('href','gst-registration-amendment.html');
+    if(filename.includes('trademark') && filename!=='trademark-objection-reply.html'){
+      const fee=await page.locator('.ip-price-head strong').first().innerText();
+      expect(fee).toMatch(/^₹[\d,]+$/);
+      for(const selector of ['meta[name="description"]','meta[property="og:description"]','meta[name="twitter:description"]']){
+        expect(await page.locator(selector).getAttribute('content')).toContain(fee);
+      }
+      if(filename==='trademark-watch-service.html')
+        await expect(page.getByText('trademark opposition fees by stage',{exact:true})).toHaveAttribute('href','trademark-opposition.html');
+    }
     const icons=await page.locator('[class*="bi-"]').evaluateAll(elements=>elements.map(el=>{
       const style=getComputedStyle(el,'::before');
       return {content:style.content,font:style.fontFamily};
