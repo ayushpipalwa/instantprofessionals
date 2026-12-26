@@ -504,3 +504,32 @@ for (const [file, service, contact] of [
     await noOverflow(page);
   });
 }
+
+test('homepage keeps the draft after a failed receipt and confirms one explicit retry',async({page,isMobile})=>{
+  await page.goto(origin+'/');
+  const form=page.locator('.ip-home-form');
+  await page.evaluate(()=>{
+    window.mockAttempts=0;
+    window.fetch=async(url,opts)=>{
+      if(!String(url).startsWith('https://script.google.com/macros/s/') || opts.body.get('consent')!=='Yes' || opts.body.get('website')) throw Error('Unexpected form');
+      window.mockAttempts++;
+      return {ok:true,json:async()=>window.mockAttempts===1?{success:false,message:'PRIVATE'}:{success:true,enquiryId:'IP-MOCK'}};
+    };
+  });
+  await form.locator('[name=name]').fill('Browser QA');
+  await form.locator('[name=email]').fill('qa@example.invalid');
+  await form.locator('[name=phone]').fill('+12025550142');
+  await form.locator('[name=preferredContact]').selectOption('Email');
+  await form.locator('[name=consent]').check();
+  const button=form.locator('button[type=submit]');
+  const submit=()=>isMobile?button.tap():button.click();
+  await submit();
+  await expect(form.locator('.ip-form-status')).toContainText('rejected');
+  await expect(form.locator('[name=email]')).toHaveValue('qa@example.invalid');
+  expect((await events(page)).filter(e=>e.name==='generate_lead')).toHaveLength(0);
+  await submit();
+  await expect(form.locator('.ip-form-status')).toContainText('has been recorded');
+  expect(await page.evaluate(()=>window.mockAttempts)).toBe(2);
+  expect((await events(page)).filter(e=>e.name==='generate_lead')).toHaveLength(1);
+  await noOverflow(page);
+});
