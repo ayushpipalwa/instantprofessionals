@@ -15,7 +15,7 @@
 
   function formValues(form) {
     const data = new FormData(form);
-    // Ignore browser autofill in the invisible spam trap, never a scripted value.
+    // Ignore browser autofill in the spam trap, never a scripted value.
     const trap = form.querySelector('[name="website"]');
     if (trap && trap.matches && window.CSS?.supports?.("selector(:autofill)") && trap.matches(":autofill")) {
       data.set("website", "");
