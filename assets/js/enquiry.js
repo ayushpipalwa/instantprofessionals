@@ -673,7 +673,8 @@
         signal: controller.signal
       });
       failure = response.ok ? "invalid_response" : "http";
-      const result = response.ok && await response.json();
+      if (!response.ok) throw new Error("Enquiry HTTP failure");
+      const result = await response.json();
       failure = result && result.success === false ? "rejected" : "missing_receipt";
       if (!result || result.success !== true || (!result.enquiryId && result.duplicate !== true)) {
         throw new Error("Enquiry was not acknowledged.");
