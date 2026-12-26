@@ -4,7 +4,9 @@
   const WHATSAPP_NUMBER = "918209785294";
 
   function track(name, parameters) {
-    if (["instantprofessionals.in", "www.instantprofessionals.in"].includes(window.location.hostname) && typeof window.gtag === "function") window.gtag("event", name, parameters || {});
+    if (["instantprofessionals.in", "www.instantprofessionals.in"].includes(window.location.hostname) && typeof window.gtag === "function") {
+      try { window.gtag("event", name, parameters || {}); } catch (_) { /* Analytics must never block a submission or its receipt. */ }
+    }
   }
 
   function serviceName(values) {
@@ -13,6 +15,11 @@
 
   function formValues(form) {
     const data = new FormData(form);
+    // Ignore browser autofill in the spam trap, never a scripted value.
+    const trap = form.querySelector('[name="website"]');
+    if (trap && trap.matches && window.CSS?.supports?.("selector(:autofill)") && trap.matches(":autofill")) {
+      data.set("website", "");
+    }
     return {
       service: data.get("service") || form.getAttribute("data-service") || "General enquiry",
       package: data.get("package"),
@@ -141,10 +148,14 @@
     setStatus(form, "Submitting your enquiry securely…", "progress");
     track("enquiry_submit_attempt", { lead_method: "website_form", service_name: serviceName(values), page_location: window.location.origin + window.location.pathname });
     const controller = new AbortController();
-    const timeout = window.setTimeout(function () { controller.abort(); }, 20000);
+    const timeout = window.setTimeout(function () { controller.abort(); }, 45000);
+    let failure = "network";
     try {
       const response = await fetch(endpoint, { method: "POST", mode: "cors", body: sheetPayload(values), keepalive: true, signal: controller.signal });
-      const result = response.ok && await response.json();
+      failure = response.ok ? "invalid_response" : "http";
+      if (!response.ok) throw new Error("Enquiry HTTP failure");
+      const result = await response.json();
+      failure = result && result.success === false ? "rejected" : "missing_receipt";
       if (!result || result.success !== true || (!result.enquiryId && result.duplicate !== true)) {
         throw new Error("Enquiry was not acknowledged.");
       }
@@ -157,8 +168,12 @@
       clearContactValidity(form);
       setStatus(form, "Thank you. Your enquiry has been recorded and our team will contact you shortly.", "success");
     } catch (error) {
-      track("enquiry_submit_error", { lead_method: "website_form", service_name: serviceName(values), page_location: window.location.origin + window.location.pathname, error_type: controller.signal.aborted ? "timeout" : "unconfirmed" });
-      setStatus(form, "We could not confirm your enquiry was recorded. Your details are still here; please try again or continue on WhatsApp.", "error");
+      track("enquiry_submit_error", { lead_method: "website_form", service_name: serviceName(values), page_location: window.location.origin + window.location.pathname, error_type: controller.signal.aborted ? "timeout" : failure });
+      const reason = controller.signal.aborted ? "The reply took too long." :
+        failure === "network" ? "The connection was interrupted." :
+        failure === "rejected" ? "The enquiry service rejected the request." :
+        "The enquiry service did not return a receipt.";
+      setStatus(form, reason + " We could not confirm your enquiry was recorded. Your details are still here. Retry or continue on WhatsApp.", "error");
     } finally {
       window.clearTimeout(timeout);
       setSubmitting(form, false);

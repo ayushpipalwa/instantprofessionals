@@ -102,7 +102,7 @@ for (const kind of ['home', 'service', 'ai']) {
       if (kind !== 'ai') {
         const errors = instance.events.filter(event => event[1] === 'enquiry_submit_error');
         assert.equal(errors.length, 1);
-        assert.equal(errors[0][2].error_type, scenario === 'timeout' ? 'timeout' : 'unconfirmed');
+        assert.equal(errors[0][2].error_type, ({reject:'rejected',http:'http',json:'invalid_response',network:'network',timeout:'timeout',unacknowledged:'missing_receipt'})[scenario]);
         assert.doesNotMatch(JSON.stringify(errors), /@|Private QA|12025550142/);
       }
       const retry = instance.submit(); respond(instance.requests[1], { success: true, duplicate: true }); await retry;
@@ -155,5 +155,34 @@ for (const kind of ['home', 'service', 'ai']) {
     await pending;
     assert.match(instance.status.textContent, /has been recorded/);
     assert.equal(instance.events.length, 0);
+  });
+}
+
+for (const kind of ['home','service']) {
+  test(kind + ': Analytics exceptions cannot block a save or turn a receipt into an error', async () => {
+    const instance = app(kind);
+    instance.window.gtag = () => { throw Error('Tracker unavailable'); };
+    const pending = instance.submit();
+    assert.equal(instance.requests.length, 1);
+    respond(instance.requests[0], {success:true,enquiryId:'IP-MOCK'});
+    await pending;
+    assert.match(instance.status.textContent, /has been recorded/);
+    assert.equal(instance.form.getAttribute('aria-busy'), 'false');
+  });
+}
+
+for (const kind of ['home','service']) {
+  test(kind + ': only browser-autofilled trap values are ignored', async () => {
+    for(const autofilled of [true,false]){
+      const instance=app(kind);
+      instance.fields.website.value='filled';
+      instance.window.CSS={supports:()=>true};
+      instance.fields.website.matches=selector=>selector===':autofill' && autofilled;
+      const pending=instance.submit();
+      assert.equal(instance.requests[0].options.body.get('website'),autofilled?'':'filled');
+      respond(instance.requests[0],{success:true});
+      await pending;
+      assert.equal(instance.events.filter(e=>e[1]==='generate_lead').length,0);
+    }
   });
 }
