@@ -62,13 +62,13 @@
     const emailValue = String(values.email || "").trim();
     const phoneValue = String(values.phone || "").trim();
 
-    if (!emailValue && !phoneValue) {
-      if (email) {
-        email.setCustomValidity("Provide an email address or mobile number.");
-        email.focus();
+    if (!phoneValue) {
+      if (phone) {
+        phone.setCustomValidity("Provide a mobile / WhatsApp number.");
+        phone.focus();
       }
       form.reportValidity();
-      setStatus(form, "Provide an email address or mobile number so we can respond.", "error");
+      setStatus(form, "Provide a mobile / WhatsApp number so we can respond.", "error");
       return false;
     }
     if (phoneValue) {
