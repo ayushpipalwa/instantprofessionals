@@ -45,5 +45,5 @@ for(const modifier of ['ctrlKey','metaKey','shiftKey','altKey']){
  s.events[0][2].event_callback();s.timers[0]();assert.deepEqual(s.navigations,[origin+'/index.html#contact']);
 }
 assert(html.includes('enquiry.js?v=20261205-directory-arrival'));
-assert(readFileSync(path.join(root,'index.html'),'utf8').includes('enquiry-home.js?v=20261205-directory-arrival'));
+assert(readFileSync(path.join(root,'index.html'),'utf8').includes('enquiry-home.js?v=20261227-roc-banner'));
 console.log('PASS: all four directory enquiries, single arrival, privacy, expiry, preview isolation, modifiers, storage fallback and cache versions');

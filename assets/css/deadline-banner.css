@@ -1,0 +1,107 @@
+/* FY 2025-26 ROC deadline banner. Remove this file and the matching HTML after 31 Jan 2027. */
+.ip-deadline-banner {
+  position: relative;
+  z-index: 20;
+  background: #0b2341;
+  color: #fff;
+  border-bottom: 3px solid #c9a227;
+}
+.ip-deadline-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 18px 28px;
+  align-items: center;
+  width: min(1140px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 16px 0 18px;
+}
+.ip-deadline-kicker {
+  margin: 0 0 6px;
+  color: #f0d48a;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+.ip-deadline-banner h2 {
+  margin: 0 0 8px;
+  color: #fff;
+  font-size: clamp(1.05rem, 2.2vw, 1.35rem);
+  line-height: 1.3;
+  font-weight: 800;
+}
+.ip-deadline-banner p {
+  margin: 0;
+  color: rgba(255, 255, 255, .86);
+  font-size: 14px;
+  line-height: 1.55;
+  max-width: 760px;
+}
+.ip-deadline-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: flex-end;
+}
+.ip-deadline-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 800;
+  text-decoration: none !important;
+  white-space: nowrap;
+}
+.ip-deadline-btn-primary {
+  background: #176b35;
+  color: #fff !important;
+}
+.ip-deadline-btn-primary:hover {
+  background: #1f8444;
+  color: #fff !important;
+}
+.ip-deadline-btn-ghost {
+  border: 1px solid rgba(255, 255, 255, .35);
+  color: #fff !important;
+  background: transparent;
+}
+.ip-deadline-btn-ghost:hover {
+  background: rgba(255, 255, 255, .08);
+  color: #fff !important;
+}
+
+/* Homepage header is fixed, so keep the banner below it. */
+body:has(#header.fixed-top) .ip-deadline-banner {
+  margin-top: 78px;
+}
+body:has(.ip-deadline-banner) .ip-os-home {
+  padding-top: 28px;
+}
+
+@media (max-width: 767px) {
+  .ip-deadline-inner {
+    grid-template-columns: 1fr;
+    width: calc(100% - 28px);
+    padding: 14px 0 16px;
+  }
+  .ip-deadline-actions {
+    justify-content: stretch;
+  }
+  .ip-deadline-btn {
+    flex: 1 1 100%;
+    white-space: normal;
+    text-align: center;
+  }
+  body:has(.ip-deadline-banner) .ip-os-home {
+    padding-top: 1.1rem;
+  }
+}
+
+@media (max-width: 575px) {
+  body:has(#header.fixed-top) .ip-deadline-banner {
+    margin-top: 68px;
+  }
+}

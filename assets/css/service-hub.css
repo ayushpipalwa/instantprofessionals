@@ -17,7 +17,12 @@
 .ip-service-top span{font-family:Poppins,sans-serif;color:#8b98a5;font-size:10px;font-weight:900;letter-spacing:.14em}
 .ip-service-top>i{display:grid;place-items:center;width:48px;height:48px;border-radius:15px 4px 15px 4px;background:#edf5f0;color:#3f8f4d;font-size:21px}
 .ip-service-card h3{margin:0 0 12px;color:var(--ip-navy);font-family:Poppins,sans-serif;font-size:21px;line-height:1.25;font-weight:800;letter-spacing:-.025em}
-.ip-service-card>p{margin:0 0 22px;color:#6b7886;font-size:13px;line-height:1.7}
+.ip-service-card h3 a,.ip-service-card h3 a:hover,.ip-service-card h3 a:focus{color:var(--ip-navy)!important;text-decoration:none!important}
+.ip-service-card h3 a:hover,.ip-service-card h3 a:focus{color:#176b35!important}
+.ip-service-price{display:flex;flex-direction:column;gap:2px;margin:0 0 14px;padding:10px 12px;border:1px solid #d7e6db;border-radius:10px;background:#f3f8f4}
+.ip-service-price strong{color:#176b35;font-family:Poppins,sans-serif;font-size:14px;font-weight:800;line-height:1.3}
+.ip-service-price span{color:#5d6d7b;font-size:11px;line-height:1.45}
+.ip-service-card>p:not(.ip-service-price){margin:0 0 22px;color:#6b7886;font-size:13px;line-height:1.7}
 .ip-service-links{display:flex;flex-direction:column;border-top:1px solid #e6ece9;margin-top:auto}
 .ip-service-links a{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px solid #e6ece9;color:#43576a!important;font-size:12px;font-weight:700;text-decoration:none!important;transition:color .2s ease,padding-left .2s ease}
 .ip-service-links a i{color:#8ba095;font-size:12px;transition:transform .2s ease}
