@@ -28,6 +28,7 @@ jobs:
         run: |
           python -m unittest discover -s scripts -p 'test_qa_seo.py'
           python scripts/qa_seo.py
+          node scripts/test-phase2-guides.cjs
       - name: Validate reviewed prices and enquiry selections
         run: python scripts/qa_pricing.py
       - name: Stage public site
