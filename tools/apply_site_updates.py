@@ -97,7 +97,7 @@ def prefix_for(path: Path) -> str:
 
 def logo_picture(prefix: str, src_prefix: str, large: bool, alt: str, extras: str) -> str:
     stem = "logo-192" if large else "logo-64"
-    width, height = (192, 175) if large else (64, 58)
+    width, height = (192, 192) if large else (64, 64)
     base = f"{src_prefix}assets/img/{stem}"
     return (
         f'<picture><source srcset="{base}.webp" type="image/webp">'
@@ -572,20 +572,20 @@ def patch_index(text: str) -> str:
 def patch_main_js(text: str) -> str:
     text = text.replace(
         'const BRAND_LOGO="assets/img/instant-professionals-ip-logo-20261122.png";',
-        'const BRAND_LOGO="assets/img/logo-64.png";',
+        'const BRAND_LOGO="assets/img/logo-64.png?v=20261228-logo";',
     )
     text = text.replace(
         'const LIFECYCLE_LOGO=BRAND_LOGO;',
-        'const LIFECYCLE_LOGO="assets/img/logo-192.png";',
+        'const LIFECYCLE_LOGO="assets/img/logo-192.png?v=20261228-logo";',
     )
     text = text.replace(
         """    logo.width=68;
     logo.height=68;""",
         """    logo.width=64;
-    logo.height=58;""",
+    logo.height=64;""",
     )
     text = text.replace('href="#team">Meet our professionals', 'href="#about">Meet our professionals')
-    text = text.replace('width="64" height="64" decoding="async" alt="Instant Professionals"', 'width="64" height="58" decoding="async" alt="Instant Professionals"')
+    text = text.replace('width="64" height="64" decoding="async" alt="Instant Professionals"', 'width="64" height="64" decoding="async" alt="Instant Professionals"')
     old = '''    {no:"01",icon:"bi-building",title:"Business & Tax Registrations",desc:"Set up the registrations your business needs to start, trade and remain compliant.",primary:"gst-registration.html",links:[["GST Registration","gst-registration.html"],["MSME Registration","udyam-registration.html"],["IEC Registration","iec-registration.html"]]},
     {no:"02",icon:"bi-receipt",title:"GST & Indirect Tax",desc:"Recurring GST compliance, returns and special filings supported by practical indirect-tax guidance.",primary:"gst-returns.html",links:[["GST Returns","gst-returns.html"],["GST LUT","gst-lut.html"],["GST Cancellation","gst-cancellation.html"]]},
     {no:"03",icon:"bi-calculator",title:"Income Tax & TDS",desc:"Return filing and tax compliance for individuals, professionals and businesses throughout the year.",primary:"income-tax-return-filing.html",links:[["Income Tax Returns","income-tax-return-filing.html"],["TDS Returns","tds-returns.html"],["TDS Revision","tds-return-revision.html"]]},
@@ -717,7 +717,7 @@ def render_page(page: dict) -> str:
   <meta property="og:title" content="{html.escape(title)}">
   <meta property="og:description" content="{html.escape(desc, quote=True)}">
   <meta property="og:url" content="https://www.instantprofessionals.in/{page['file']}">
-  <meta property="og:image" content="https://www.instantprofessionals.in/assets/img/banners/{banner}-1200x630.jpg">
+  <meta property="og:image" content="https://www.instantprofessionals.in/assets/img/banners/{banner}-1200x630.jpg?v=20261228-logo">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:type" content="image/jpeg">
@@ -725,11 +725,11 @@ def render_page(page: dict) -> str:
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{html.escape(title)}">
   <meta name="twitter:description" content="{html.escape(desc, quote=True)}">
-  <meta name="twitter:image" content="https://www.instantprofessionals.in/assets/img/banners/{banner}-1200x630.jpg">
+  <meta name="twitter:image" content="https://www.instantprofessionals.in/assets/img/banners/{banner}-1200x630.jpg?v=20261228-logo">
   <meta name="twitter:image:alt" content="{html.escape(page['banner_alt'], quote=True)}">
   <meta name="theme-color" content="#071d3d">
-  <link rel="icon" href="assets/img/favicon/favicon.ico">
-  <link rel="apple-touch-icon" href="assets/img/favicon/apple-touch-icon.png">
+  <link rel="icon" href="assets/img/favicon/favicon.ico?v=20261228-logo">
+  <link rel="apple-touch-icon" href="assets/img/favicon/apple-touch-icon.png?v=20261228-logo">
   <link rel="stylesheet" href="assets/css/service-icons.css?v=20260930-1">
   <link rel="stylesheet" href="assets/css/service-page-v3.css?v=20261123-incorporation">
   <script type="application/ld+json">{schema}</script>
@@ -740,8 +740,8 @@ def render_page(page: dict) -> str:
   <div class="ip-container ip-header-inner">
     <a class="ip-brand" href="index.html" aria-label="Instant Professionals home">
       <picture>
-        <source srcset="assets/img/logo-64.webp" type="image/webp">
-        <img src="assets/img/logo-64.png" width="64" height="58" alt="Instant Professionals logo" decoding="async">
+        <source srcset="assets/img/logo-64.webp?v=20261228-logo" type="image/webp">
+        <img src="assets/img/logo-64.png?v=20261228-logo" width="64" height="64" alt="Instant Professionals logo" decoding="async">
       </picture>
       <span>Instant Professionals<small>COMPLIANCE • TAX • ADVISORY</small></span>
     </a>
@@ -767,8 +767,8 @@ def render_page(page: dict) -> str:
 </header>
 <main id="main-content">
   <picture>
-    <source srcset="assets/img/banners/{banner}-1600x500.webp" type="image/webp">
-    <img class="ip-page-banner" src="assets/img/banners/{banner}-1600x500.jpg" width="1600" height="500" alt="{html.escape(page['banner_alt'], quote=True)}">
+    <source srcset="assets/img/banners/{banner}-1600x500.webp?v=20261228-logo" type="image/webp">
+    <img class="ip-page-banner" src="assets/img/banners/{banner}-1600x500.jpg?v=20261228-logo" width="1600" height="500" alt="{html.escape(page['banner_alt'], quote=True)}">
   </picture>
   <nav class="ip-breadcrumb ip-container" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">›</span><a href="services.html">Services</a><span aria-hidden="true">›</span><span aria-current="page">{html.escape(page['crumb'])}</span></nav>
   <section class="ip-hero"><div class="ip-container ip-hero-grid"><div>

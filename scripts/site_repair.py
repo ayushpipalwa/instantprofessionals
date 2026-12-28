@@ -30,12 +30,12 @@ GOOGLE_TAG = f"""<!-- Google tag (gtag.js) -->
   gtag('js', new Date());
   gtag('config', '{GA_MEASUREMENT_ID}');
 </script>"""
-FAVICON_LINKS = """<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon/favicon-192x192.png">
-  <link rel="icon" type="image/png" sizes="48x48" href="/assets/img/favicon/favicon-48x48.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon/favicon-32x32.png">
-  <link rel="shortcut icon" href="/favicon.ico">
-  <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/favicon/apple-touch-icon.png">
-  <link rel="manifest" href="/assets/img/favicon/site.webmanifest">"""
+FAVICON_LINKS = """<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon/favicon-192x192.png?v=20261228-logo">
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/img/favicon/favicon-48x48.png?v=20261228-logo">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon/favicon-32x32.png?v=20261228-logo">
+  <link rel="shortcut icon" href="/favicon.ico?v=20261228-logo">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/favicon/apple-touch-icon.png?v=20261228-logo">
+  <link rel="manifest" href="/assets/img/favicon/site.webmanifest?v=20261228-logo">"""
 PRICE_FACTOR = 0.70
 
 
