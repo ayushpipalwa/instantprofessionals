@@ -47,10 +47,29 @@
     }
   }
 
+
+  function conversionParams(parameters) {
+    const next = Object.assign({}, parameters || {});
+    next.page_path = window.location.pathname;
+    if (next.service_name && !next.service) next.service = next.service_name;
+    return next;
+  }
+
+  function ctaContext(link) {
+    if (!link) return "link";
+    if (link.hasAttribute && link.hasAttribute("data-cta")) {
+      const explicit = link.getAttribute && link.getAttribute("data-cta");
+      if (explicit) return explicit;
+    }
+    if (link.classList && link.classList.contains("ip-whatsapp")) return "floating_button";
+    if (typeof link.closest === "function" && link.closest("footer")) return "footer";
+    return "link";
+  }
+
   function trackAnalyticsEvent(name, parameters) {
     if (!["instantprofessionals.in", "www.instantprofessionals.in"].includes(window.location.hostname) || typeof window.gtag !== "function") return;
     {
-      try { window.gtag("event", name, parameters || {}); } catch (_) { /* Analytics must never block a submission or its receipt. */ }
+      try { window.gtag("event", name, conversionParams(parameters)); } catch (_) { /* Analytics must never block a submission or its receipt. */ }
     }
   }
 
@@ -179,11 +198,13 @@
         trackAnalyticsEvent("whatsapp_click", {
           service_name: document.querySelector?.(".ip-enquiry-form")?.getAttribute("data-service") || "General enquiry",
           link_url: link.href.split(/[?#]/)[0],
-          page_location: window.location.origin + window.location.pathname
+          page_location: window.location.origin + window.location.pathname,
+          cta_context: ctaContext(link)
         });
       } else if (/^tel:/i.test(href)) {
         trackAnalyticsEvent("phone_click", {
-          page_location: window.location.origin + window.location.pathname
+          page_location: window.location.origin + window.location.pathname,
+          cta_context: ctaContext(link)
         });
       } else if (link.hasAttribute("data-enquiry-cta")) {
         if (trackDirectoryEnquiry(link, event)) return;

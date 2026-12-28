@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / '_site'
 PUBLIC_EXTENSIONS = {'.html', '.css', '.js', '.json', '.xml', '.txt', '.ico', '.png', '.jpg',
                      '.jpeg', '.webp', '.svg', '.gif', '.woff', '.woff2', '.ttf', '.eot', '.map', '.pdf', '.webmanifest'}
-PUBLIC_DIRS = {'assets', 'payments', 'pay', 'ai', 'forms', 'seo'}
+PUBLIC_DIRS = {'assets', 'payments', 'pay', 'ai', 'forms', 'seo', 'guides'}
 
 # Legacy addresses observed in GA4. Keep these out of the sitemap; their
 # destinations are the existing canonical pages. GitHub Pages has no redirect config.

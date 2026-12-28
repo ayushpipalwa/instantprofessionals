@@ -21,7 +21,10 @@
       if (!name) return;
       const parameters = {
         service_name: link.getAttribute("data-service") || document.title,
-        page_location: window.location.origin + window.location.pathname
+        service: link.getAttribute("data-service") || document.title,
+        page_location: window.location.origin + window.location.pathname,
+        page_path: window.location.pathname,
+        cta_context: (link.hasAttribute && link.hasAttribute("data-cta") && link.getAttribute("data-cta")) || (link.classList && link.classList.contains("ip-whatsapp") ? "floating_button" : (typeof link.closest === "function" && link.closest("footer") ? "footer" : "link"))
       };
       const destination = new URL(href, window.location.href);
       const target = link.getAttribute("target");

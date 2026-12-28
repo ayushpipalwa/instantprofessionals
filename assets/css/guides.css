@@ -1,0 +1,30 @@
+/* Guides hub and article layout. Uses the existing green / navy / white system. */
+.ip-guide-hero h1 { max-width: 18ch; }
+.ip-guide-meta { margin: 0 0 18px; color: var(--ip-muted); font-size: 14px; }
+.ip-guide-body { max-width: 860px; }
+.ip-guide-body h2 { margin-top: 2rem; color: var(--ip-navy); }
+.ip-guide-body h3 { color: var(--ip-navy); }
+.ip-guide-body p, .ip-guide-body li { color: var(--ip-muted); }
+.ip-guide-table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 18px 0 8px; border: 1px solid var(--ip-line); border-radius: 12px; background: #fff; }
+.ip-guide-table { width: 100%; min-width: 640px; border-collapse: collapse; }
+.ip-guide-table th, .ip-guide-table td { padding: 12px 14px; border-bottom: 1px solid var(--ip-line); text-align: left; vertical-align: top; font-size: 14px; }
+.ip-guide-table th { color: #fff; background: var(--ip-navy); font-weight: 750; }
+.ip-guide-table td { color: var(--ip-ink); }
+.ip-guide-table tr:last-child td { border-bottom: 0; }
+.ip-guide-actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 22px 0; }
+.ip-guide-actions .ip-primary-button { min-height: 46px; }
+.ip-guide-secondary { display: inline-flex; min-height: 46px; align-items: center; justify-content: center; padding: 12px 18px; border: 1px solid var(--ip-green); border-radius: 9px; color: var(--ip-green-dark); background: #fff; text-decoration: none; font-weight: 800; }
+.ip-guide-secondary:hover { color: #fff; background: var(--ip-green); }
+.ip-guide-card-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.ip-guide-card { display: flex; flex-direction: column; gap: 10px; padding: 24px; border: 1px solid var(--ip-line); border-radius: 16px; background: #fff; box-shadow: 0 10px 28px rgba(7,29,61,.055); }
+.ip-guide-card h2, .ip-guide-card h3 { margin: 0; color: var(--ip-navy); font-size: 22px; }
+.ip-guide-card p { margin: 0; color: var(--ip-muted); }
+.ip-guide-card a { font-weight: 750; }
+@media (max-width: 767px) {
+  .ip-guide-hero h1 { max-width: none; }
+  .ip-guide-card-grid { grid-template-columns: 1fr; }
+  .ip-guide-actions { display: grid; }
+  .ip-guide-actions .ip-primary-button, .ip-guide-secondary { width: 100%; }
+  .ip-guide-table-wrap { margin-bottom: 76px; }
+  main#main-content { padding-bottom: 24px; }
+}
