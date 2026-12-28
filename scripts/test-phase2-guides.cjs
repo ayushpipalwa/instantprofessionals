@@ -39,7 +39,6 @@ const pages = [
   'guides/february-2027-compliance-calendar.html',
   'guides/march-2027-year-end-compliance-checklist.html',
   'guides/annual-compliance-retainer-fy-2027-28.html',
-  'gst-registration-noida.html',
   'company-registration-noida.html'
 ];
 for (const page of pages) {
@@ -53,19 +52,23 @@ assert.match(readFileSync(path.join(root, 'guides/january-2027-compliance-calend
 assert.match(readFileSync(path.join(root, 'guides/february-2027-compliance-calendar.html'), 'utf8'), /ip-lead-magnet-form/);
 assert.match(readFileSync(path.join(root, 'guides/february-2027-compliance-calendar.html'), 'utf8'), /compliance-calendar-lead\.js/);
 assert.match(readFileSync(path.join(root, 'guides/february-2027-compliance-calendar.html'), 'utf8'), /Form 131/);
+assert.match(readFileSync(path.join(root, 'guides/february-2027-compliance-calendar.html'), 'utf8'), /PMT-06/);
+assert.doesNotMatch(readFileSync(path.join(root, 'guides/february-2027-compliance-calendar.html'), 'utf8'), /22 or 24 February 2027/);
 assert.match(readFileSync(path.join(root, 'guides/march-2027-year-end-compliance-checklist.html'), 'utf8'), /15 March 2027/);
 assert.match(readFileSync(path.join(root, 'guides/annual-compliance-retainer-fy-2027-28.html'), 'utf8'), /₹4,200/);
 assert.doesNotMatch(readFileSync(path.join(root, 'guides/annual-compliance-retainer-fy-2027-28.html'), 'utf8'), /retainer (fee|price) of ₹|₹[0-9,]+ retainer/i);
-assert.match(readFileSync(path.join(root, 'gst-registration-noida.html'), 'utf8'), /₹2,500/);
+assert.match(readFileSync(path.join(root, 'gst-registration.html'), 'utf8'), /All-India GST Registration/);
+assert.match(readFileSync(path.join(root, 'gst-registration.html'), 'utf8'), /₹2,500/);
+assert.match(readFileSync(path.join(root, 'gst-registration.html'), 'utf8'), /States and Union Territories/);
+assert.doesNotMatch(readFileSync(path.join(root, 'gst-registration.html'), 'utf8'), /gst-registration-noida\.html/);
+assert.doesNotMatch(readFileSync(path.join(root, 'gst-registration.html'), 'utf8'), /Greater Noida West and Noida/);
 assert.match(readFileSync(path.join(root, 'company-registration-noida.html'), 'utf8'), /₹9,999/);
-assert.doesNotMatch(readFileSync(path.join(root, 'gst-registration-noida.html'), 'utf8'), /Google rating|testimonial|Sector \d+/i);
 assert.doesNotMatch(readFileSync(path.join(root, 'company-registration-noida.html'), 'utf8'), /Google rating|testimonial|Sector \d+/i);
 assert.match(readFileSync(path.join(root, 'guides/index.html'), 'utf8'), /february-2027-compliance-calendar\.html/);
 assert.match(readFileSync(path.join(root, 'guides/index.html'), 'utf8'), /march-2027-year-end-compliance-checklist\.html/);
 assert.match(readFileSync(path.join(root, 'guides/index.html'), 'utf8'), /annual-compliance-retainer-fy-2027-28\.html/);
-assert.match(readFileSync(path.join(root, 'guides/index.html'), 'utf8'), /gst-registration-noida\.html/);
+assert.doesNotMatch(readFileSync(path.join(root, 'guides/index.html'), 'utf8'), /gst-registration-noida\.html/);
 assert.match(readFileSync(path.join(root, 'guides/index.html'), 'utf8'), /company-registration-noida\.html/);
-assert.match(readFileSync(path.join(root, 'gst-registration.html'), 'utf8'), /gst-registration-noida\.html/);
 assert.match(readFileSync(path.join(root, 'private-limited-company-registration.html'), 'utf8'), /company-registration-noida\.html/);
 assert.match(readFileSync(path.join(root, 'guides/fssai-turnover-limits-licence-categories.html'), 'utf8'), /fssai-category-checker/);
 assert.match(readFileSync(path.join(root, 'guides/private-limited-vs-llp-vs-opc-2027.html'), 'utf8'), /₹9,999/);
