@@ -5,7 +5,10 @@
 
   function track(name, parameters) {
     if (["instantprofessionals.in", "www.instantprofessionals.in"].includes(window.location.hostname) && typeof window.gtag === "function") {
-      try { window.gtag("event", name, parameters || {}); } catch (_) { /* Analytics must never block a submission or its receipt. */ }
+      const next = Object.assign({}, parameters || {});
+      next.page_path = window.location.pathname;
+      if (next.service_name && !next.service) next.service = next.service_name;
+      try { window.gtag("event", name, next); } catch (_) { /* Analytics must never block a submission or its receipt. */ }
     }
   }
 
@@ -205,9 +208,10 @@
       const href = String(link.getAttribute("href") || "");
       if (/^(?:https?:\/\/)?(?:api\.)?wa\.me\//i.test(href) || /whatsapp\.com/i.test(href)) {
         track("whatsapp_click", { service_name: "General enquiry",
-          link_url: link.href.split(/[?#]/)[0], page_location: window.location.origin + window.location.pathname });
+          link_url: link.href.split(/[?#]/)[0], page_location: window.location.origin + window.location.pathname,
+          cta_context: ((link.hasAttribute && link.hasAttribute("data-cta") && link.getAttribute("data-cta")) || (link.classList && link.classList.contains("ip-whatsapp") ? "floating_button" : (typeof link.closest === "function" && link.closest("footer") ? "footer" : "link"))) });
       } else if (/^tel:/i.test(href)) {
-        track("phone_click", { page_location: window.location.origin + window.location.pathname });
+        track("phone_click", { page_location: window.location.origin + window.location.pathname, cta_context: (typeof link.closest === "function" && link.closest("footer") ? "footer" : "link") });
       } else if (link.hasAttribute("data-enquiry-cta")) {
         track("enquiry_cta_click", {
           service_name: link.getAttribute("data-service") || "General enquiry",

@@ -164,11 +164,19 @@ def main():
         return (ROOT / path).read_text(encoding="utf-8-sig")
 
     errors, warnings = [], []
-    pages = {p: Page(read(p)) for p in sorted(paths) if p.endswith(".html") and "/" not in p}
+    pages = {p: Page(read(p)) for p in sorted(paths) if p.endswith(".html") and ("/" not in p or p.startswith("guides/"))}
     indexable = {p: page for p, page in pages.items() if "noindex" not in page.robots and not page.refresh}
-    expected = {urljoin(SITE, "" if p == "index.html" else p): p for p in indexable}
+
+    def public_path(name):
+        if name == "index.html":
+            return ""
+        if name == "guides/index.html":
+            return "guides/"
+        return name
+
+    expected = {urljoin(SITE, public_path(p)): p for p in indexable}
     for name, page in indexable.items():
-        canonical = urljoin(SITE, "" if name == "index.html" else name)
+        canonical = urljoin(SITE, public_path(name))
         if page.canonicals != [canonical]:
             errors.append(f"{name}: expected one self canonical ({canonical})")
         if len(page.titles) != 1 or not page.titles[0]:
