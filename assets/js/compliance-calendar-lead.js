@@ -2,9 +2,9 @@
   "use strict";
 
   var ENDPOINT = "https://script.google.com/macros/s/AKfycbz4w4cEHShwikt7X_1cC5vA0dWllEUhcS7uG3T1Qmal4ReE47myRe9BpbK_2Q5lDPg/exec";
-  var SERVICE = "Q1 2027 Compliance Calendar PDF";
-  var PDF_PATH = "../assets/downloads/Instant-Professionals-Q1-2027-Compliance-Calendar.pdf";
-  var PDF_NAME = "Instant-Professionals-Q1-2027-Compliance-Calendar.pdf";
+  var DEFAULT_SERVICE = "Q1 2027 Compliance Calendar PDF";
+  var DEFAULT_PDF_PATH = "../assets/downloads/Instant-Professionals-Q1-2027-Compliance-Calendar.pdf";
+  var DEFAULT_PDF_NAME = "Instant-Professionals-Q1-2027-Compliance-Calendar.pdf";
   var TIMEOUT_MS = 8000;
 
   function track(name, parameters) {
@@ -34,38 +34,55 @@
     return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(value || "").trim());
   }
 
-  function pdfUrl() {
-    return new URL(PDF_PATH, window.location.href).href;
+  function magnetRoot(form) {
+    return form.closest(".ip-lead-magnet") || form.parentNode;
+  }
+
+  function config(form) {
+    return {
+      service: form.getAttribute("data-service") || DEFAULT_SERVICE,
+      pdfPath: form.getAttribute("data-pdf-path") || DEFAULT_PDF_PATH,
+      pdfName: form.getAttribute("data-pdf-name") || DEFAULT_PDF_NAME
+    };
+  }
+
+  function pdfUrl(form) {
+    return new URL(config(form).pdfPath, window.location.href).href;
   }
 
   function unlock(form) {
-    var panel = form.parentNode.querySelector("[data-calendar-unlock]");
-    var link = form.parentNode.querySelector("[data-calendar-download]");
+    var root = magnetRoot(form);
+    var panel = root.querySelector("[data-calendar-unlock]");
+    var link = root.querySelector("[data-calendar-download]");
+    var settings = config(form);
     if (panel) panel.hidden = false;
     if (link) {
       link.hidden = false;
-      link.setAttribute("href", pdfUrl());
+      link.setAttribute("href", pdfUrl(form));
+      link.setAttribute("download", settings.pdfName);
     }
-    triggerDownload();
+    triggerDownload(form);
   }
 
-  function triggerDownload() {
+  function triggerDownload(form) {
+    var settings = config(form);
     var anchor = document.createElement("a");
-    anchor.href = pdfUrl();
-    anchor.download = PDF_NAME;
+    anchor.href = pdfUrl(form);
+    anchor.download = settings.pdfName;
     anchor.rel = "noopener";
     document.body.appendChild(anchor);
     anchor.click();
     anchor.remove();
   }
 
-  function payload(values) {
+  function payload(form, values) {
+    var settings = config(form);
     var data = new FormData();
     data.set("name", values.name);
     data.set("email", values.email);
     data.set("phone", values.phone);
     data.set("preferredContact", values.preferredContact);
-    data.set("service", SERVICE);
+    data.set("service", settings.service);
     data.set("message", values.message);
     data.set("consent", "Yes");
     data.set("sourcePage", window.location.href);
@@ -77,12 +94,13 @@
     var data = new FormData(form);
     var phone = String(data.get("phone") || "").trim();
     var email = String(data.get("email") || "").trim();
+    var settings = config(form);
     return {
       name: String(data.get("name") || "").trim(),
       phone: phone,
       email: email,
       preferredContact: phone ? "WhatsApp" : "Email",
-      message: "Lead magnet download: " + SERVICE + ". Source: " + window.location.pathname,
+      message: "Lead magnet download: " + settings.service + ". Source: " + window.location.pathname,
       website: String(data.get("website") || "").trim(),
       consent: Boolean(data.get("consent"))
     };
@@ -110,7 +128,7 @@
       return false;
     }
     if (!values.consent) {
-      setStatus(form, "Please confirm consent so we can share the calendar and contact you about it.", "error");
+      setStatus(form, "Please confirm consent so we can share this download and contact you about it.", "error");
       form.querySelector('[name="consent"]').focus();
       return false;
     }
@@ -127,12 +145,13 @@
       return;
     }
 
+    var settings = config(form);
     form.setAttribute("aria-busy", "true");
     unlock(form);
     setStatus(form, "Your download has started. If it did not, use the download link below.", "progress");
     track("enquiry_submit_attempt", {
       lead_method: "website_form",
-      service_name: SERVICE,
+      service_name: settings.service,
       page_location: window.location.origin + window.location.pathname
     });
 
@@ -142,7 +161,7 @@
       var response = await fetch(form.getAttribute("data-sheet-endpoint") || ENDPOINT, {
         method: "POST",
         mode: "cors",
-        body: payload(values),
+        body: payload(form, values),
         keepalive: true,
         signal: controller.signal
       });
@@ -154,24 +173,24 @@
       if (result.duplicate) {
         track("enquiry_submit_duplicate", {
           lead_method: "website_form",
-          service_name: SERVICE,
+          service_name: settings.service,
           page_location: window.location.origin + window.location.pathname
         });
       } else {
         track("generate_lead", {
           lead_method: "website_form",
-          service_name: SERVICE,
+          service_name: settings.service,
           page_location: window.location.origin + window.location.pathname
         });
       }
-      setStatus(form, "Thank you. The calendar download is ready, and your request has been recorded.", "success");
+      setStatus(form, "Thank you. The download is ready, and your request has been recorded.", "success");
     } catch (_) {
       track("enquiry_submit_error", {
         lead_method: "website_form",
-        service_name: SERVICE,
+        service_name: settings.service,
         page_location: window.location.origin + window.location.pathname
       });
-      setStatus(form, "The calendar is unlocked. The enquiry service was slow or offline, so please keep the download link below. You can also WhatsApp us if you want a filing checklist.", "success");
+      setStatus(form, "The file is unlocked. The enquiry service was slow or offline, so please keep the download link below. You can also WhatsApp us if you want help with the checklist.", "success");
     } finally {
       window.clearTimeout(timer);
       form.setAttribute("aria-busy", "false");
