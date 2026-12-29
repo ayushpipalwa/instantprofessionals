@@ -1,0 +1,62 @@
+/* MCA Fee Calculator. Brand colours only, plus neutral greys. */
+.mca-calc {
+  --mca-navy: #071B3F;
+  --mca-green: #25A448;
+  --mca-white: #FFFFFF;
+  --mca-grey: #5C6770;
+  --mca-line: #D5DCE3;
+  --mca-surface: #F4F6F8;
+  color: var(--mca-navy);
+}
+.mca-calc h1, .mca-calc h2, .mca-calc h3 { color: var(--mca-navy); }
+.mca-calc-panel {
+  margin: 24px 0;
+  padding: 24px;
+  border: 1px solid var(--mca-line);
+  border-radius: 16px;
+  background: var(--mca-white);
+}
+.mca-calc form { display: grid; gap: 14px; }
+.mca-calc label, .mca-calc legend { display: block; font-weight: 700; color: var(--mca-navy); }
+.mca-calc input, .mca-calc select {
+  width: 100%;
+  min-height: 46px;
+  margin-top: 6px;
+  padding: 10px 12px;
+  border: 1px solid var(--mca-line);
+  border-radius: 9px;
+  background: var(--mca-white);
+  color: var(--mca-navy);
+}
+.mca-calc input:focus, .mca-calc select:focus, .mca-calc button:focus, .mca-calc a:focus {
+  outline: 3px solid #25A448;
+  outline-offset: 2px;
+}
+.mca-check { display: flex; gap: 10px; align-items: flex-start; font-weight: 500; }
+.mca-check input { width: auto; min-height: 0; margin-top: 4px; }
+.mca-calc .ip-primary-button, .mca-calc-submit {
+  background: #25A448;
+  color: #FFFFFF;
+  border: 0;
+}
+.mca-result {
+  margin-top: 18px;
+  padding: 18px;
+  border-radius: 12px;
+  background: #071B3F;
+  color: #FFFFFF;
+}
+.mca-result h2, .mca-result p, .mca-result dt, .mca-result dd { color: #FFFFFF; }
+.mca-result-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 12px 0; }
+.mca-result dt { font-size: 13px; opacity: .85; }
+.mca-result dd { margin: 2px 0 0; font-size: 1.25rem; font-weight: 800; }
+.mca-note, .mca-disclaimer { color: #5C6770; }
+.mca-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+.mca-actions a { display: inline-flex; min-height: 46px; align-items: center; padding: 10px 16px; border-radius: 9px; text-decoration: none; font-weight: 800; }
+.mca-actions .mca-primary { background: #25A448; color: #FFFFFF; }
+.mca-actions .mca-secondary { background: #FFFFFF; color: #071B3F; border: 1px solid #071B3F; }
+@media (max-width: 700px) {
+  .mca-calc-panel { padding: 16px; }
+  .mca-result-grid { grid-template-columns: 1fr; }
+  .mca-actions { display: grid; }
+}
