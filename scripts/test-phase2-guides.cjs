@@ -36,6 +36,13 @@ assert.match(readFileSync(path.join(root, 'company-annual-filing.html'), 'utf8')
 assert.match(readFileSync(path.join(root, 'company-annual-filing.html'), 'utf8'), /ip-lead-magnet-form/);
 assert.match(readFileSync(path.join(root, 'guides/index.html'), 'utf8'), /Instant-Professionals-All-India-GST-Registration-Checklist\.pdf/);
 assert.match(readFileSync(path.join(root, 'guides/index.html'), 'utf8'), /Instant-Professionals-ROC-Annual-Filing-Checklist\.pdf/);
+assert.match(readFileSync(path.join(root, 'guides/index.html'), 'utf8'), /Instant-Professionals-Company-LLP-Registration-Questionnaire\.pdf/);
+assert.match(readFileSync(path.join(root, 'private-limited-company-registration.html'), 'utf8'), /Instant-Professionals-Company-LLP-Registration-Questionnaire\.pdf/);
+assert.match(readFileSync(path.join(root, 'llp-registration.html'), 'utf8'), /Instant-Professionals-Company-LLP-Registration-Questionnaire\.pdf/);
+assert.match(readFileSync(path.join(root, 'opc-registration.html'), 'utf8'), /Instant-Professionals-Company-LLP-Registration-Questionnaire\.pdf/);
+assert.match(readFileSync(path.join(root, 'company-registration-noida.html'), 'utf8'), /Instant-Professionals-Company-LLP-Registration-Questionnaire\.pdf/);
+assert.match(readFileSync(path.join(root, 'private-limited-company-registration.html'), 'utf8'), /data-questionnaire-download/);
+assert.doesNotMatch(readFileSync(path.join(root, 'private-limited-company-registration.html'), 'utf8'), /company-llp-questionnaire-download[\s\S]*ip-lead-magnet-form/);
 
 const pages = [
   'guides/new-tds-forms-income-tax-act-2025.html',
