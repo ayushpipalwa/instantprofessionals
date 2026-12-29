@@ -52,7 +52,7 @@
 .mca-result dd { margin: 2px 0 0; font-size: 1.25rem; font-weight: 800; }
 .mca-note, .mca-disclaimer { color: #5C6770; }
 .mca-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
-.mca-actions a { display: inline-flex; min-height: 46px; align-items: center; padding: 10px 16px; border-radius: 9px; text-decoration: none; font-weight: 800; }
+.mca-actions a { display: inline-flex; min-height: 46px; align-items: center; justify-content: center; padding: 10px 16px; border-radius: 9px; text-decoration: none; font-weight: 800; text-align: center; }
 .mca-actions .mca-primary { background: #25A448; color: #FFFFFF; }
 .mca-actions .mca-secondary { background: #FFFFFF; color: #071B3F; border: 1px solid #071B3F; }
 @media (max-width: 700px) {

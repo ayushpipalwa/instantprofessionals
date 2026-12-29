@@ -431,10 +431,10 @@
 
       if (status) status.textContent = "";
       if (resultBox) resultBox.hidden = false;
-      setText("mca-normal-fee", result.normalFee);
-      setText("mca-delay-days", result.daysOfDelay);
-      setText("mca-additional-fee", result.additionalFee);
-      setText("mca-total-fee", result.totalFee === null ? "Not available" : result.totalFee);
+      setText("mca-normal-fee", money(result.normalFee));
+      setText("mca-delay-days", String(result.daysOfDelay));
+      setText("mca-additional-fee", money(result.additionalFee));
+      setText("mca-total-fee", result.totalFee === null ? "Not available" : money(result.totalFee));
       setText("mca-due-date", result.dueDate || "—");
       var explanation = doc.getElementById("mca-fee-explanation");
       if (explanation) explanation.textContent = result.explanation;
@@ -450,10 +450,13 @@
       return result;
     }
 
-    function setText(id, amount) {
+    function money(amount) {
+      return "Rs " + Number(amount).toLocaleString("en-IN");
+    }
+
+    function setText(id, text) {
       var node = doc.getElementById(id);
-      if (!node) return;
-      node.textContent = typeof amount === "number" ? "Rs " + amount.toLocaleString("en-IN") : String(amount);
+      if (node) node.textContent = text;
     }
 
     form.addEventListener("change", render);
