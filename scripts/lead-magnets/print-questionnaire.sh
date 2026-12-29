@@ -21,8 +21,8 @@ fi
 
 pdfinfo "$TMP"
 pages="$(pdfinfo "$TMP" | awk '/^Pages:/ { print $2 }')"
-if [[ "$pages" != "4" ]]; then
-  echo "Expected a 4-page questionnaire, got ${pages:-unknown}." >&2
+if [[ "$pages" != "3" ]]; then
+  echo "Expected a 3-page questionnaire, got ${pages:-unknown}." >&2
   exit 1
 fi
 
