@@ -108,4 +108,35 @@ const form8 = calc.calculate({
 assert.equal(form8.dueDate, '30/10/2026');
 assert.equal(form8.additionalFee, 0);
 
+assert.equal(calc.calculate({
+  entityType: 'with_share_capital',
+  form: 'AOC-4',
+  capital: '',
+  fy: '2025-26',
+  agmDate: '2026-09-30',
+  filingDate: '2026-12-20'
+}).ok, false);
+assert.equal(calc.calculate({
+  entityType: 'llp',
+  form: 'LLP Form 11',
+  contribution: '',
+  fy: '2025-26',
+  filingDate: '2026-05-30'
+}).ok, false);
+assert.equal(calc.calculate({
+  entityType: 'with_share_capital',
+  form: 'AOC-4',
+  capital: 100000,
+  agmDate: '2026-09-30',
+  filingDate: '2026-12-29'
+}).ok, false);
+assert.equal(calc.calculate({
+  entityType: 'with_share_capital',
+  form: 'CHG-1',
+  capital: 100000,
+  eventDate: '2026-01-01',
+  filingDate: '2026-03-15',
+  amountSecured: ''
+}).ok, false);
+
 console.log('PASS: MCA fee calculator slabs, annual-form relaxation and LLP delay');

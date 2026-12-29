@@ -58,10 +58,17 @@
     return new Date(Date.UTC(start + 1, 2, 31));
   }
 
+  function parseAmount(value) {
+    if (value === "" || value === null || value === undefined) return null;
+    var amount = Number(value);
+    if (!isFinite(amount) || amount < 0) return null;
+    return amount;
+  }
+
   function companyNormalFee(entityType, capital) {
     if (entityType === "without_share_capital") return 200;
-    var amount = Number(capital);
-    if (!isFinite(amount) || amount < 0) return null;
+    var amount = parseAmount(capital);
+    if (amount === null) return null;
     if (amount < 100000) return 200;
     if (amount < 500000) return 300;
     if (amount < 2500000) return 400;
@@ -70,8 +77,8 @@
   }
 
   function llpNormalFee(contribution) {
-    var amount = Number(contribution);
-    if (!isFinite(amount) || amount < 0) return null;
+    var amount = parseAmount(contribution);
+    if (amount === null) return null;
     if (amount <= 100000) return 50;
     if (amount <= 500000) return 100;
     if (amount <= 1000000) return 150;
@@ -189,6 +196,9 @@
     var filingDate = parseDate(input.filingDate);
     if (!entityType || !form) return fail("Select the entity type and the form.");
     if (!filingDate) return fail("Enter the filing date.");
+    if ((AOC4_FORMS[form] || MGT7_FORMS[form]) && !String(input.fy || "")) {
+      return fail("Select the financial year.");
+    }
 
     if (form === "DIR-3 KYC") {
       var purpose = String(input.kycPurpose || "kyc");
@@ -299,8 +309,8 @@
         chargeAdditional = multiple * normal;
         chargeNote = "Delay of " + delay + " day" + (delay === 1 ? "" : "s") + ": additional fee is " + multiple + " times the normal fee.";
         if (delay > 30) {
-          var secured = Number(input.amountSecured);
-          if (!isFinite(secured) || secured < 0) return fail("Enter the amount secured by the charge.");
+          var secured = parseAmount(input.amountSecured);
+          if (secured === null) return fail("Enter the amount secured by the charge.");
           var rate = smallOrOpc ? 0.00025 : 0.0005;
           var cap = smallOrOpc ? 100000 : 500000;
           var adValorem = Math.min(cap, Math.round(secured * rate));
