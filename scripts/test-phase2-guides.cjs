@@ -29,6 +29,13 @@ assert.match(lead, /generate_lead/);
 assert.match(lead, /Q1 2027 Compliance Calendar PDF/);
 assert.match(lead, /script\.google\.com\/macros\/s\//);
 assert.match(lead, /Instant-Professionals-Q1-2027-Compliance-Calendar\.pdf/);
+assert.match(lead, /data-pdf-path/);
+assert.match(readFileSync(path.join(root, 'gst-registration.html'), 'utf8'), /Instant-Professionals-All-India-GST-Registration-Checklist\.pdf/);
+assert.match(readFileSync(path.join(root, 'gst-registration.html'), 'utf8'), /ip-lead-magnet-form/);
+assert.match(readFileSync(path.join(root, 'company-annual-filing.html'), 'utf8'), /Instant-Professionals-ROC-Annual-Filing-Checklist\.pdf/);
+assert.match(readFileSync(path.join(root, 'company-annual-filing.html'), 'utf8'), /ip-lead-magnet-form/);
+assert.match(readFileSync(path.join(root, 'guides/index.html'), 'utf8'), /Instant-Professionals-All-India-GST-Registration-Checklist\.pdf/);
+assert.match(readFileSync(path.join(root, 'guides/index.html'), 'utf8'), /Instant-Professionals-ROC-Annual-Filing-Checklist\.pdf/);
 
 const pages = [
   'guides/new-tds-forms-income-tax-act-2025.html',
