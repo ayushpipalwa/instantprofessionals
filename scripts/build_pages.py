@@ -104,10 +104,12 @@ def build():
     OUT.mkdir()
     endpoint = re.search(r'data-sheet-endpoint="(https://script.google.com/macros/s/[\w-]+/exec)"',
                          (ROOT / 'index.html').read_text(encoding='utf-8'))[1]
+    # Inline before any handlers so there is no extra request or load race.
+    receipt = b"<script>" + (ROOT / "assets/js/lead-receipt.js").read_bytes() + b"</script>"
     # Keep existing page-specific versions while expiring cached form scripts.
     revisions = {name: hashlib.sha256((ROOT / 'assets/js' / name).read_bytes()).hexdigest()[:12]
-                 for name in ('enquiry.js', 'enquiry-home.js')}
-    scripts = re.compile(rb"""(src=["'](?:[^"']*/)?assets/js/(enquiry(?:-home)?\.js)(\?[^"']*)?)(?=["'])""")
+                 for name in ('enquiry.js', 'enquiry-home.js', 'compliance-calendar-lead.js')}
+    scripts = re.compile(rb"""(src=["'](?:[^"']*/)?assets/js/((?:enquiry(?:-home)?|compliance-calendar-lead)\.js)(\?[^"']*)?)(?=["'])""")
 
     def version(match):
         separator = b'&amp;' if match[3] else b'?'
@@ -122,6 +124,9 @@ def build():
                 content = source.read_bytes()
                 if b'ip-enquiry-form' in content or relative.name == 'fssai-registration.html':
                     content = website_enquiries(content.decode(), endpoint, relative.name).encode()
+                if b'data-sheet-endpoint=' in content or b'compliance-calendar-lead.js' in content or relative.name == 'ai-business-automation.html':
+                    assert b'</head>' in content, relative
+                    content = content.replace(b'</head>', receipt + b'</head>', 1)
                 target.write_bytes(scripts.sub(version, content))
             else:
                 shutil.copyfile(source, target)

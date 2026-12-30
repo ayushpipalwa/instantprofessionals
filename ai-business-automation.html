@@ -147,7 +147,7 @@
     automation:{title:'Business workflow automation',page:'ai-business-automation.html',service:'Website / workflow automation'},
     consultation:{title:'Professional consultation',page:'services.html',service:'Consultation required'}
   };
-  function track(name,params){if(['instantprofessionals.in','www.instantprofessionals.in'].includes(window.location.hostname)&&typeof window.gtag==='function')window.gtag('event',name,params||{});}
+  function track(name,params){if(['instantprofessionals.in','www.instantprofessionals.in'].includes(window.location.hostname)&&typeof window.gtag==='function')try{window.gtag('event',name,params||{});}catch(_){/* Analytics must not interrupt delivery. */}}
   function sheetPayload(data,route){
     const payload=new FormData();
     payload.set('name',String(data.name||'').trim());
@@ -176,13 +176,13 @@
     saveStatus.textContent='Recording your enquiry…';
     track('enquiry_submit_attempt',{lead_method:'ai_readiness_form',service_name:route.service,page_location:window.location.origin+window.location.pathname});
     const controller=new AbortController();
-    const timeout=window.setTimeout(function(){controller.abort();},20000);
+    const timeout=window.setTimeout(function(){controller.abort();},45000);
     try{
       const response=await fetch(sheetEndpoint,{method:'POST',mode:'cors',body:payload,keepalive:true,signal:controller.signal});
       const saved=response.ok&&await response.json();
       if(!saved||saved.success!==true||(!saved.enquiryId&&saved.duplicate!==true))throw new Error('Enquiry was not acknowledged.');
       saveStatus.textContent='Your enquiry has been recorded for professional follow-up.';
-      if(!saved.duplicate)track('generate_lead',{lead_method:'ai_readiness_form',service_name:route.service,page_location:window.location.origin+window.location.pathname});
+      if(window.ipClaimLead?.(saved,data))track('generate_lead',{lead_method:'ai_readiness_form',service_name:route.service,page_location:window.location.origin+window.location.pathname});
     }catch(error){
       saveStatus.textContent='Recommendation generated, but we could not confirm your enquiry was recorded. Your answers are still here; try again or continue on WhatsApp.';
       track('lead_capture_error',{service_name:route.service,page_location:window.location.origin+window.location.pathname});

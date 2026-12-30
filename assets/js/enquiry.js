@@ -589,7 +589,7 @@
       preferredContact: data.get("preferredContact") || "No preference",
       message: data.get("message"),
       consent: data.get("consent") ? "Yes" : "No",
-      sourcePage: window.location.href,
+      sourcePage: window.location.origin + window.location.pathname,
       website: data.get("website")
     };
   }
@@ -639,7 +639,7 @@
   }
 
   function buildSheetPayload(values) {
-    const payload = new FormData();
+    const payload = new URLSearchParams();
     payload.set("name", String(values.name || "").trim());
     payload.set("email", String(values.email || "").trim());
     payload.set("phone", String(values.phone || "").trim());
@@ -697,17 +697,19 @@
       if (!response.ok) throw new Error("Enquiry HTTP failure");
       const result = await response.json();
       failure = result && result.success === false ? "rejected" : "missing_receipt";
-      if (!result || result.success !== true || (!result.enquiryId && result.duplicate !== true)) {
+      if (!result || result.success !== true || ((typeof result.enquiryId !== "string" || !result.enquiryId.trim()) && result.duplicate !== true)) {
         throw new Error("Enquiry was not acknowledged.");
       }
       if (result.duplicate) trackAnalyticsEvent("enquiry_submit_duplicate", { lead_method: "website_form", service_name: analyticsService(values), page_location: window.location.origin + window.location.pathname });
-      else trackAnalyticsEvent("generate_lead", {
+      else if (window.ipClaimLead?.(result, values)) trackAnalyticsEvent("generate_lead", {
+        transport_type: "beacon",
         lead_method: "website_form",
         service_name: analyticsService(values),
         page_location: window.location.origin + window.location.pathname
       });
       clearConditionalValidity(form);
-      setStatus(form, "Thank you. Your enquiry has been recorded and our team will contact you shortly.", "success");
+      setStatus(form, "Thank you. Your enquiry has been recorded." +
+        (result.enquiryId ? " Reference: " + result.enquiryId : "") + " Our team will contact you shortly.", "success");
     } catch (error) {
       trackAnalyticsEvent("enquiry_submit_error", { lead_method: "website_form", service_name: analyticsService(values), page_location: window.location.origin + window.location.pathname, error_type: controller.signal.aborted ? "timeout" : failure });
       const reason = controller.signal.aborted ? "The reply took too long." :

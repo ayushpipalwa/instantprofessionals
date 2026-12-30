@@ -465,6 +465,7 @@ for (const [url, service] of [['/', 'General enquiry'], ['/din-application.html'
 }
 
 for (const [file, service, contact] of [
+  ['change-registered-office.html', 'Change of Registered Office', 'phone'],
   ['din-application.html', 'DIN Application', 'phone'],
   ['private-limited-company-registration.html', 'Private Limited Company Registration', 'email'],
   ['fssai-registration.html', 'FSSAI Registration', 'email']
@@ -484,12 +485,12 @@ for (const [file, service, contact] of [
       window.open = url => {window.draft = url.startsWith('https://wa.me/');};
     });
     await expect(form.locator('details')).not.toHaveAttribute('open','');
-    await form.locator('[name=name]').fill('QA Only');
+    await form.locator('[name=name]').fill('Sample Visitor');
     await form.locator('[name=consent]').check();
     const send = form.locator('[type=submit]');
     await press(send);
     expect(await page.evaluate(()=>window.receipts)).toEqual([]);
-    await form.locator('[name='+contact+']').fill(contact==='email'?'qa@example.invalid':'+12025550142');
+    await form.locator('[name='+contact+']').fill(contact==='email'?'visitor@example.com':'+12025550142');
     await press(form.locator('[data-whatsapp-submit]'));
     expect(await page.evaluate(()=>window.draft)).toBe(true);
     const leads = async()=> (await events(page)).filter(e=>e.name==='generate_lead');
@@ -516,8 +517,8 @@ test('homepage keeps the draft after a failed receipt and confirms one explicit 
       return {ok:true,json:async()=>window.mockAttempts===1?{success:false,message:'PRIVATE'}:{success:true,enquiryId:'IP-MOCK'}};
     };
   });
-  await form.locator('[name=name]').fill('Browser QA');
-  await form.locator('[name=email]').fill('qa@example.invalid');
+  await form.locator('[name=name]').fill('Sample Visitor');
+  await form.locator('[name=email]').fill('visitor@example.com');
   await form.locator('[name=phone]').fill('+12025550142');
   await form.locator('[name=preferredContact]').selectOption('Email');
   await form.locator('[name=consent]').check();
@@ -525,7 +526,7 @@ test('homepage keeps the draft after a failed receipt and confirms one explicit 
   const submit=()=>isMobile?button.tap():button.click();
   await submit();
   await expect(form.locator('.ip-form-status')).toContainText('rejected');
-  await expect(form.locator('[name=email]')).toHaveValue('qa@example.invalid');
+  await expect(form.locator('[name=email]')).toHaveValue('visitor@example.com');
   expect((await events(page)).filter(e=>e.name==='generate_lead')).toHaveLength(0);
   await submit();
   await expect(form.locator('.ip-form-status')).toContainText('has been recorded');

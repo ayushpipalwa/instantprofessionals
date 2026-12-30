@@ -12,6 +12,7 @@ async function scenario(file, outcome='acknowledged') {
   let code=readFileSync(path.join(root,'assets/js',file),'utf8');
   const i=code.lastIndexOf('})();');
   code=code.slice(0,i)+'window.testFunctions={submitOnline,continueOnWhatsApp};'+code.slice(i);
+  vm.runInNewContext(readFileSync(path.join(root,'assets/js/lead-receipt.js'),'utf8'),{window});
   vm.runInNewContext(code,{window,document,FormData,fetch:async()=>{if(outcome==='offline')throw Error('offline');return outcome==='opaque'?{type:'opaque'}:{ok:true,json:async()=>({success:true,enquiryId:'IP-QA-TRACKING'})}},AbortController,URLSearchParams,console});
   await window.testFunctions.submitOnline(form);
   assert(!reset,'Keep form values when receipt is unknown');

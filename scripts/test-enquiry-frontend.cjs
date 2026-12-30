@@ -8,7 +8,7 @@ function app(kind, hostname = 'www.instantprofessionals.in') {
   const events = [], requests = [], opens = [], timers = [];
   const status = { textContent: '', dataset: {} };
   const fields = Object.fromEntries(Object.entries({
-    name: 'QA TEST local only', email: 'qa@example.invalid', phone: '+12025550142',
+    name: 'Sample Visitor', email: 'visitor@example.com', phone: '+12025550142',
     preferredContact: 'No preference', service: 'Accounting', package: 'Bookkeeping',
     message: 'Private QA message', consent: 'Yes', website: ''
   }).map(([name, value]) => [name, {
@@ -58,7 +58,8 @@ function app(kind, hostname = 'www.instantprofessionals.in') {
     const bind = kind === 'home' ? 'initialise' : 'bindForms';
     source = source.replace(/\}\)\(\);\s*$/, `globalThis.qa={submitOnline,continueOnWhatsApp,bind:${bind}${kind === 'service' ? ',selectPackage' : ''}};})();`);
   }
-  const context = vm.createContext({ window, document, FormData: FormDataMock, fetch, AbortController, console });
+  const context = vm.createContext({ window, document, FormData: FormDataMock, URLSearchParams, fetch, AbortController, console });
+  vm.runInContext(readFileSync(join(__dirname, '../assets/js/lead-receipt.js'), 'utf8'), context);
   vm.runInContext(source, context);
   return {
     fields, form, status, events, requests, timers, opens, window,
@@ -77,7 +78,7 @@ for (const kind of ['home', 'service', 'ai']) {
     assert.equal(request.options.keepalive, true, 'navigation must not cancel a submitted lead');
     assert.equal(instance.form.getAttribute('aria-busy'), 'true');
     assert.ok(instance.form.querySelectorAll().every(field => field.disabled));
-    assert.equal(request.options.body.get('name'), 'QA TEST local only');
+    assert.equal(request.options.body.get('name'), 'Sample Visitor');
     assert.ok(request.options.body.get('service').includes('Accounting'));
     if (kind !== 'ai') assert.ok(request.options.body.get('service').includes('Bookkeeping'));
     respond(request, { success: true, enquiryId: 'IP-OFFLINE-QA' }); await pending;
@@ -96,7 +97,7 @@ for (const kind of ['home', 'service', 'ai']) {
       await pending;
       assert.match(instance.status.textContent, /could not confirm/);
       assert.equal(instance.form.resets, 0);
-      assert.equal(instance.fields.name.value, 'QA TEST local only');
+      assert.equal(instance.fields.name.value, 'Sample Visitor');
       assert.equal(instance.form.getAttribute('aria-busy'), 'false');
       assert.equal(instance.events.filter(event => event[1] === 'generate_lead').length, 0);
       if (kind !== 'ai') {
@@ -127,7 +128,7 @@ for (const kind of ['home', 'service']) {
     assert.match(instance.opens[0][0], /Accounting/);
     assert.match(instance.opens[0][0], /Bookkeeping/);
     assert.equal(instance.form.resets, 0);
-    assert.ok(!JSON.stringify(instance.events).includes('qa@example.invalid'));
+    assert.ok(!JSON.stringify(instance.events).includes('visitor@example.com'));
     assert.ok(!JSON.stringify(instance.events).includes('Private'));
     assert.equal(instance.events.filter(event => event[1] === 'generate_lead').length, 0);
   });
@@ -183,6 +184,18 @@ for (const kind of ['home','service']) {
       respond(instance.requests[0],{success:true});
       await pending;
       assert.equal(instance.events.filter(e=>e[1]==='generate_lead').length,0);
+    }
+  });
+}
+for (const kind of ['home','service','ai']) {
+  test(kind + ': QA and replayed receipts cannot inflate leads', async () => {
+    const appState = app(kind);
+    for (const [name,id,count] of [['QA — do not contact','IP-1',0],['Visitor','IP-2',1],['Visitor','IP-2',1],['Visitor','IP-3',2]]) {
+      appState.fields.name.value = name;
+      const pending = appState.submit();
+      respond(appState.requests.at(-1), {success:true,enquiryId:id});
+      await pending;
+      assert.equal(appState.events.filter(e=>e[1]==='generate_lead').length,count);
     }
   });
 }
