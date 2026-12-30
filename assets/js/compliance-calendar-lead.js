@@ -5,7 +5,7 @@
   var DEFAULT_SERVICE = "Q1 2027 Compliance Calendar PDF";
   var DEFAULT_PDF_PATH = "../assets/downloads/Instant-Professionals-Q1-2027-Compliance-Calendar.pdf";
   var DEFAULT_PDF_NAME = "Instant-Professionals-Q1-2027-Compliance-Calendar.pdf";
-  var TIMEOUT_MS = 8000;
+  var TIMEOUT_MS = 45000;
 
   function track(name, parameters) {
     if (!["instantprofessionals.in", "www.instantprofessionals.in"].includes(window.location.hostname) || typeof window.gtag !== "function") return;
@@ -176,7 +176,7 @@
           service_name: settings.service,
           page_location: window.location.origin + window.location.pathname
         });
-      } else {
+      } else if (window.ipClaimLead?.(result, values)) {
         track("generate_lead", {
           lead_method: "website_form",
           service_name: settings.service,
