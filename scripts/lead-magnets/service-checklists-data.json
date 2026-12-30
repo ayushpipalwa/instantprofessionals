@@ -1,0 +1,1409 @@
+{
+  "version": 1,
+  "notes": "Append Batch 2 and Batch 3 service objects to the services array, then re-run generate-service-checklists.mjs. Publish a starting fee only when that fee is already on the canonical service page.",
+  "services": [
+    {
+      "page": "fssai-registration.html",
+      "slug": "FSSAI-Registration",
+      "idPrefix": "fssai-checklist",
+      "shortName": "FSSAI Registration",
+      "headerLabel": "ALL-INDIA FSSAI / FOSCOS",
+      "kicker": "PAN-INDIA FOOD BUSINESS COMPLIANCE",
+      "title": "FSSAI Registration and Food Licence Checklist",
+      "positioning": "Instant Professionals supports FSSAI registration and food-licence applications across India. Applications are prepared for filing on the official FoSCoS portal.",
+      "whoNeeds": "Food-business operators use this list when planning a first application or reviewing an existing FSSAI registration or licence. The route depends on activity, turnover, capacity, premises and other eligibility criteria, not on the business name alone.",
+      "rules": [
+        "From 1 April 2026, the revised turnover bands on the service page are registration up to ₹1.5 crore, State Licence above ₹1.5 crore up to ₹50 crore, and Central Licence above ₹50 crore.",
+        "Confirm the applicable category and jurisdiction in FoSCoS. Activity exceptions can change the route even within a turnover band.",
+        "Licences and registrations have perpetual validity unless suspended, cancelled or surrendered. Applicable fees and food-safety duties continue.",
+        "A new application, a modification and a response to an authority query are different pieces of work.",
+        "Instant Professionals is an independent service provider. The competent authority processes and decides the application."
+      ],
+      "rulesNote": "Confirm the live FoSCoS category before collecting a licence-only document set. The registration checklist alone may be insufficient for a State or Central Licence.",
+      "documents": [
+        "Business name, entity type and contact details",
+        "Food activities and the products handled",
+        "Operating premises and locations, including separate preparation, storage or sale sites",
+        "Turnover and capacity information relevant to the activity",
+        "Photograph of the applicant",
+        "Government-issued photo ID",
+        "Proof of business address, if it differs from the address on the photo ID",
+        "Existing FSSAI registration, licence or application number, if any",
+        "FoSCoS document list for a State or Central Licence, where that route applies"
+      ],
+      "steps": [
+        "Describe the business: activities, products, premises and any existing FSSAI record.",
+        "Confirm the FoSCoS route and the work covered, then agree scope, professional fees and additional charges.",
+        "Assemble the documents for the selected category and check business details before submission.",
+        "Submit through the official FoSCoS portal and retain the application reference.",
+        "Track portal status and coordinate responses to authority queries within the agreed scope."
+      ],
+      "pitfalls": [
+        "Choosing a category from the business label instead of the actual activity, turnover, capacity and premises.",
+        "Using only the registration-certificate document list for a State or Central Licence.",
+        "Omitting address proof when the business address differs from the photo ID.",
+        "Filing a duplicate application while an existing record or query is still open.",
+        "Sending identity documents or confidential records through an unsecured enquiry channel."
+      ],
+      "fee": {
+        "starting": null,
+        "note": "This service page does not publish a starting professional fee. Scope and charges are confirmed in a written quote before work begins."
+      },
+      "cardTitle": "FSSAI Registration Document Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering FoSCoS category checks, registration documents and application steps. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the FSSAI registration checklist PDF",
+      "downloadLabel": "Download Instant Professionals FSSAI Registration Checklist PDF",
+      "glance": {
+        "applicability": "Food-business operators planning a first FoSCoS application or reviewing an existing FSSAI record.",
+        "portal": "Official FoSCoS portal: foscos.fssai.gov.in",
+        "form": "Basic Registration, State Licence or Central Licence, as confirmed in FoSCoS."
+      },
+      "documentNotes": [
+        "FoSCoS registration lists a photograph and government photo ID; add business-address proof if it differs from that ID. A State or Central Licence needs the FoSCoS list for that activity and premises."
+      ],
+      "doubleCheck": [
+        "Category matches activity, turnover, capacity and premises, not the business label alone.",
+        "Address proof is ready if the business address differs from the photo ID.",
+        "Any existing FSSAI number or open query is identified before a new application.",
+        "Identity papers will be shared only through an agreed secure channel."
+      ],
+      "nextSteps": [
+        "Retain the FoSCoS application reference.",
+        "Track portal status and respond to authority queries within the agreed scope.",
+        "Keep the issued registration or licence with the premises records.",
+        "Review modification needs separately if activities, premises or ownership later change."
+      ]
+    },
+    {
+      "page": "income-tax-return-filing.html",
+      "slug": "Income-Tax-Return-Filing",
+      "idPrefix": "itr-checklist",
+      "shortName": "Income Tax Return Filing",
+      "headerLabel": "ALL-INDIA ITR FILING",
+      "kicker": "PAN-INDIA INCOME TAX RETURN FILING",
+      "title": "Income Tax Return Filing Checklist",
+      "positioning": "Instant Professionals supports income-tax return filing across India, with form selection, income and tax-credit reconciliation, disclosure review and filing support.",
+      "whoNeeds": "Individuals and businesses use this list to prepare a return for the applicable period. The form depends on the taxpayer, income sources and year. One form does not fit every case.",
+      "rules": [
+        "Filing and verification are distinct steps. After filing, complete the applicable verification and keep the acknowledgement.",
+        "Compare AIS and Form 26AS with your own records. Reported information should be reviewed, not copied without checking.",
+        "Salary, rental income, investments, business or professional income, losses and foreign income can change the form and the review required.",
+        "The published packages cover one applicable filing year. Notices, revised work and tax payments are confirmed separately where outside the agreed scope.",
+        "Never send passwords or one-time codes through an enquiry form."
+      ],
+      "rulesNote": "Confirm the deadline and verification requirements for the taxpayer category and period before submission. The Income Tax e-Filing portal and applicable law prevail.",
+      "documents": [
+        "PAN, contact details and the financial year to be reviewed",
+        "Form 16, AIS and Form 26AS, where available, for reconciliation",
+        "Salary, bank-interest, rental, investment, business or foreign-income records that apply",
+        "Deduction evidence, tax-payment records and bank details",
+        "Earlier returns, where applicable",
+        "Property-sale, investment-transaction or overseas-asset records, if those items apply",
+        "Notice, earlier filing or correction details, if any"
+      ],
+      "steps": [
+        "Confirm the filing period, income sources and service scope.",
+        "Reconcile income, tax credits and supporting records, and discuss differences.",
+        "Review the prepared return and computation before authorising submission.",
+        "File on the Income Tax e-Filing portal.",
+        "Complete the applicable verification and retain the acknowledgement."
+      ],
+      "pitfalls": [
+        "Treating Form 16 as the complete return when other income sources exist.",
+        "Copying AIS figures without checking them against bank, broker or property records.",
+        "Selecting a salary package for a mixed-income, business or foreign-income return.",
+        "Filing without completing verification.",
+        "Sharing portal passwords or OTPs in an enquiry."
+      ],
+      "fee": {
+        "starting": "₹1,500",
+        "note": "Published Focused professional fee for one income-tax return for one salaried individual for one applicable filing year. Plus is ₹2,500 for one non-audit taxpayer. Complete is ₹4,400 for one audit taxpayer with turnover up to ₹2 crore; audit work and the audit report are excluded. Scope is confirmed upfront."
+      },
+      "cardTitle": "Income Tax Return Filing Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering ITR records, AIS and Form 26AS checks, filing steps and published package starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the ITR filing checklist PDF",
+      "downloadLabel": "Download Instant Professionals Income Tax Return Filing Checklist PDF",
+      "glance": {
+        "applicability": "Individuals and businesses preparing a return for the applicable period.",
+        "portal": "Income Tax e-Filing portal: incometax.gov.in",
+        "form": "The ITR form that matches the taxpayer, income sources and year."
+      },
+      "documentNotes": [
+        "Compare Form 16, AIS and Form 26AS with salary, bank, rental, investment, business or foreign-income records. Reported figures should be reviewed, not copied without checking.",
+        "Flag property sales, investment transactions, losses and overseas income or assets at the start. A salary package may not cover a mixed-income return."
+      ],
+      "doubleCheck": [
+        "The filing year and income sources match the selected package.",
+        "AIS and Form 26AS differences have been discussed.",
+        "The draft return and computation have been reviewed before authorisation.",
+        "Passwords and OTPs are not being sent through an enquiry form."
+      ],
+      "nextSteps": [
+        "File on the Income Tax e-Filing portal.",
+        "Complete the applicable verification.",
+        "Retain the acknowledgement and computation.",
+        "Treat notices, revised work and tax payments as separate scope where they fall outside the agreed package."
+      ]
+    },
+    {
+      "page": "trademark-registration.html",
+      "slug": "Trademark-Registration",
+      "idPrefix": "tm-checklist",
+      "shortName": "Trademark Registration",
+      "headerLabel": "ALL-INDIA TRADEMARK FILING",
+      "kicker": "PAN-INDIA TRADEMARK REGISTRATION",
+      "title": "Trademark Registration Checklist",
+      "positioning": "Instant Professionals supports trademark search, classification, application filing and prosecution support across India. The Trade Marks Registry determines registration.",
+      "whoNeeds": "The proposed owner of a word mark or logo uses this list before filing. A business name, product name and logo may present different filing choices. Identify the applicant before treating the contact person as the owner.",
+      "rules": [
+        "Trademark registration seeks protection for a mark in relation to specified goods or services.",
+        "A search helps identify potentially conflicting marks. It does not guarantee acceptance.",
+        "Filing an application is not the same as receiving registration. Processing time is not guaranteed.",
+        "Examination replies, hearings, opposition, watch support and renewal are distinct stages unless a package expressly includes them.",
+        "Government charges are additional unless a written quote includes them."
+      ],
+      "rulesNote": "Use the official IP India public search and filing guidance. Confirm how many marks and classes the quote covers.",
+      "documents": [
+        "Applicant name, entity type, address and ownership details",
+        "The exact word mark or a clear logo file",
+        "Description of the goods or services to be covered",
+        "Proposed-use details, or records supporting any claimed earlier use",
+        "Authorisation details for the person filing",
+        "Earlier applications, registration details or examination notices, if any",
+        "Applicant-category evidence, where a small-enterprise fee or package depends on it"
+      ],
+      "steps": [
+        "Review the mark, applicant and goods or services.",
+        "Identify the relevant classes and discuss search findings and filing scope.",
+        "Review application details before authorising filing.",
+        "File on the IP India portal and retain the acknowledgement.",
+        "Agree who will monitor later communications, examination and publication."
+      ],
+      "pitfalls": [
+        "Filing in the contact person's name when another person or entity owns the mark.",
+        "Assuming one application covers every brand element, logo variant or class.",
+        "Treating a search or filing as a guarantee of registration.",
+        "Leaving examination replies, opposition or monitoring unassigned after filing.",
+        "Selecting a small-enterprise package without evidence of that applicant category."
+      ],
+      "fee": {
+        "starting": "₹2,500",
+        "note": "Published Focused professional fee for one trademark application in one class for a small enterprise. Plus is ₹6,000 for one application in one class other than a small enterprise, with watch of that application. Complete is ₹6,500 for a small-enterprise filing plus Udyam assistance and watch. Government fees are extra. Scope is confirmed upfront."
+      },
+      "cardTitle": "Trademark Registration Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering applicant details, mark and class preparation, filing steps and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the trademark registration checklist PDF",
+      "downloadLabel": "Download Instant Professionals Trademark Registration Checklist PDF",
+      "glance": {
+        "applicability": "The proposed owner of a word mark or logo seeking protection for specified goods or services.",
+        "portal": "IP India public search and filing: ipindia.gov.in",
+        "form": "One trademark application for the agreed mark and class or classes."
+      },
+      "documentNotes": [
+        "Provide the exact word mark or a clear logo file, the proposed applicant and a description of the goods or services.",
+        "Share proposed-use details or records supporting any claimed earlier use, plus earlier applications or examination notices if any."
+      ],
+      "doubleCheck": [
+        "The applicant is the proposed owner, not merely the contact person.",
+        "The quote states how many marks and classes are covered.",
+        "Small-enterprise category evidence is ready if that package is selected.",
+        "Search findings have been discussed before filing is authorised."
+      ],
+      "nextSteps": [
+        "Retain the filing acknowledgement.",
+        "Agree who will monitor examination, publication and later communications.",
+        "Treat objection replies, hearings, opposition, watch and renewal as separate stages unless included.",
+        "Do not treat filing as registration."
+      ]
+    },
+    {
+      "page": "udyam-registration.html",
+      "slug": "Udyam-Registration",
+      "idPrefix": "udyam-checklist",
+      "shortName": "Udyam MSME Registration",
+      "headerLabel": "ALL-INDIA UDYAM / MSME",
+      "kicker": "PAN-INDIA UDYAM REGISTRATION",
+      "title": "Udyam MSME Registration Checklist",
+      "positioning": "Instant Professionals supports Udyam registration, classification review and information validation across India. You can also register directly on the official Udyam portal.",
+      "whoNeeds": "Enterprises use this list to check Udyam classification and prepare a first registration, update or UAM migration. Manufacturing and service activities can sit in the same registration.",
+      "rules": [
+        "The official process is online, paperless and based on self-declaration. No documents need to be uploaded for registration; supporting records help check accuracy.",
+        "From 1 April 2025, both investment and turnover ceilings apply: Micro up to ₹2.5 crore / ₹10 crore; Small up to ₹25 crore / ₹100 crore; Medium up to ₹125 crore / ₹500 crore.",
+        "An enterprise should not file more than one Udyam registration.",
+        "Registration does not require renewal. Existing UAM holders should use the migration route on the official portal.",
+        "Udyam registration on the government portal is free. Published Instant Professionals fees are for optional professional assistance."
+      ],
+      "rulesNote": "Do not put Aadhaar, PAN, bank numbers, passwords or OTPs in an enquiry message. The Ministry of MSME Udyam portal prevails.",
+      "documents": [
+        "Applicant constitution and the authorised person's Aadhaar details",
+        "Enterprise PAN and GSTIN where applicable, with consistent legal-name information",
+        "Business address, bank details and manufacturing or service activities for the relevant NIC codes",
+        "Investment and turnover information to check against linked Income Tax and GST records",
+        "Any existing Udyam or UAM number, to identify an update or migration",
+        "Confirmation that a second Udyam registration is not being created for the same enterprise"
+      ],
+      "steps": [
+        "Confirm constitution, authorised person and whether an Udyam or UAM number already exists.",
+        "Check investment and turnover against the current classification ceilings.",
+        "Validate PAN, GSTIN, address, bank and NIC activity details.",
+        "Complete registration, update or migration on the official Udyam portal.",
+        "Retain the Udyam record and review whether GST or IEC is separately required."
+      ],
+      "pitfalls": [
+        "Creating a second Udyam registration instead of updating or migrating an existing record.",
+        "Using investment or turnover figures that do not match linked tax records.",
+        "Treating Udyam as a substitute for GST or IEC.",
+        "Assuming Instant Professionals fees are a government registration charge.",
+        "Sharing Aadhaar, PAN, bank numbers or OTPs in an enquiry."
+      ],
+      "fee": {
+        "starting": "₹2,200",
+        "note": "Published Focused professional-assistance fee for Udyam registration support. Government registration on the official portal is free. Plus is ₹2,400 for priority review. Complete is ₹9,400 and adds the stated one-application, one-class trademark assistance. Scope is confirmed upfront."
+      },
+      "cardTitle": "Udyam MSME Registration Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering Udyam classification, self-declaration records and filing steps. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the Udyam registration checklist PDF",
+      "downloadLabel": "Download Instant Professionals Udyam Registration Checklist PDF",
+      "glance": {
+        "applicability": "Enterprises checking Udyam classification for a first registration, update or UAM migration.",
+        "portal": "Official Udyam portal: udyamregistration.gov.in",
+        "form": "Udyam registration, update or UAM migration on the official portal."
+      },
+      "documentNotes": [
+        "The official process is online, paperless and based on self-declaration. Supporting records help check that Aadhaar, PAN, GSTIN, address, bank, NIC, investment and turnover details are accurate.",
+        "From 1 April 2025, both investment and turnover ceilings apply. Micro: ₹2.5 crore / ₹10 crore; Small: ₹25 crore / ₹100 crore; Medium: ₹125 crore / ₹500 crore."
+      ],
+      "doubleCheck": [
+        "No second Udyam registration is being created for the same enterprise.",
+        "Investment and turnover figures can be checked against linked tax records.",
+        "Any existing Udyam or UAM number is identified for update or migration.",
+        "Aadhaar, PAN, bank numbers and OTPs are not placed in an enquiry message."
+      ],
+      "nextSteps": [
+        "Retain the Udyam record after portal completion.",
+        "Review GST and IEC separately where those registrations apply.",
+        "Use the official portal for later updates.",
+        "Remember that government Udyam registration is free; published fees are for optional professional assistance."
+      ]
+    },
+    {
+      "page": "iec-registration.html",
+      "slug": "IEC-Registration",
+      "idPrefix": "iec-checklist",
+      "shortName": "IEC Registration",
+      "headerLabel": "ALL-INDIA IEC / DGFT",
+      "kicker": "PAN-INDIA IMPORTER EXPORTER CODE",
+      "title": "IEC Registration Checklist",
+      "positioning": "Instant Professionals supports Importer Exporter Code applications across India, with PAN, business and bank-information validation for DGFT filing.",
+      "whoNeeds": "Applicants use this list when they need a new IEC. First identify the entity and whether it already holds an IEC. An existing profile may need linking or modification rather than a new application.",
+      "rules": [
+        "IEC applications are filed on the DGFT portal. Bank and portal validation can affect completion.",
+        "Issuance is not guaranteed within a fixed period.",
+        "IEC support does not include customs clearance or product-specific licences unless expressly agreed.",
+        "A bundled DSC in a higher package does not mean every IEC applicant must buy one.",
+        "Do not enter PAN, Aadhaar, bank-account numbers, passwords or one-time codes in an enquiry message."
+      ],
+      "rulesNote": "Check the latest DGFT IEC manual and Learn > Online Help & FAQs before filing. Current portal requirements prevail.",
+      "documents": [
+        "Active entity PAN, matching legal name and date of birth or incorporation",
+        "Constitution records, where applicable",
+        "Business address evidence",
+        "Premises owner's NOC with address proof, where the proof is not in the applicant firm's name",
+        "Active bank account in the firm's name and a cancelled cheque or bank certificate",
+        "Authorised-person details and the applicable DSC or Aadhaar e-sign route",
+        "Existing IEC, application references, portal queries and any PAN, bank or address differences"
+      ],
+      "steps": [
+        "Confirm the applicant entity and whether an IEC already exists.",
+        "Validate PAN, legal name, address, bank and signatory details.",
+        "Prepare the DGFT application and complete the applicable signing route.",
+        "Submit on the DGFT portal and retain the acknowledgement.",
+        "Follow bank or portal validation queries until the IEC record is issued or a deficiency is identified."
+      ],
+      "pitfalls": [
+        "Applying for a new IEC when the entity already holds one that needs linking or modification.",
+        "Using address proof that is not in the firm's name without the owner's NOC.",
+        "Bank-account name mismatch with PAN or constitution records.",
+        "Assuming IEC issuance includes customs clearance or product licences.",
+        "Sharing bank numbers, passwords or OTPs in an enquiry."
+      ],
+      "fee": {
+        "starting": "₹3,500",
+        "note": "Published Focused professional fee for IEC application support. Plus is ₹5,200 and adds the listed Class 3 individual DSC with two-year validity. Complete is ₹7,200 and also includes GST registration support. Government application fees are extra. Scope is confirmed upfront."
+      },
+      "cardTitle": "IEC Registration Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering IEC applicant records, bank and address checks, and DGFT filing steps. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the IEC registration checklist PDF",
+      "downloadLabel": "Download Instant Professionals IEC Registration Checklist PDF",
+      "glance": {
+        "applicability": "Entities that need a new Importer Exporter Code. An existing IEC may need linking or modification instead.",
+        "portal": "DGFT portal: dgft.gov.in",
+        "form": "IEC application, with DSC or Aadhaar e-sign as applicable."
+      },
+      "documentNotes": [
+        "Match the entity PAN, legal name and date of birth or incorporation. Keep constitution records where applicable.",
+        "If address proof is not in the applicant firm's name, prepare the premises owner's NOC with the address proof. Keep a cancelled cheque or bank certificate for the firm's active bank account."
+      ],
+      "doubleCheck": [
+        "The entity does not already hold an IEC that needs linking or modification.",
+        "PAN, bank and address names match.",
+        "The signing route is ready.",
+        "PAN, Aadhaar, bank numbers, passwords and OTPs are not entered in an enquiry."
+      ],
+      "nextSteps": [
+        "Retain the DGFT acknowledgement.",
+        "Follow bank or portal validation queries.",
+        "Treat customs clearance and product licences as separate work unless agreed.",
+        "Use IEC modification if particulars later change."
+      ]
+    },
+    {
+      "page": "iec-modification.html",
+      "slug": "IEC-Modification",
+      "idPrefix": "iec-mod-checklist",
+      "shortName": "IEC Modification",
+      "headerLabel": "ALL-INDIA IEC MODIFICATION",
+      "kicker": "PAN-INDIA DGFT IEC PROFILE UPDATES",
+      "title": "IEC Modification Checklist",
+      "positioning": "Instant Professionals supports DGFT profile and IEC modification across India when business particulars change.",
+      "whoNeeds": "IEC holders use this list when name, address, constitution, branch, bank or other profile particulars need updating. A new IEC application is a different service.",
+      "rules": [
+        "Compare the current DGFT profile with the proposed changes before choosing a package.",
+        "The existing IEC must be linked to the correct DGFT user profile.",
+        "Suspended or cancelled IECs cannot proceed through ordinary modification under the DGFT manual.",
+        "A new DSC is not automatically required for every modification.",
+        "Filing does not guarantee successful validation or a particular processing time."
+      ],
+      "rulesNote": "Refer to the official DGFT IEC user manual, including the Modify IEC section. Describe access issues without sharing passwords, OTPs or signing credentials.",
+      "documents": [
+        "Existing IEC certificate, entity PAN and current IEC status",
+        "A field-by-field list of existing and proposed particulars",
+        "Supporting address, constitution, branch or bank records for the requested changes",
+        "Authorised-signatory details and readiness for DSC or Aadhaar e-sign",
+        "Pending applications, bank-validation results and DGFT deficiency or status notices",
+        "Confirmation that the IEC is linked to the correct DGFT user profile"
+      ],
+      "steps": [
+        "Confirm IEC status and that ordinary modification is available.",
+        "List each changed field with the existing and proposed values.",
+        "Collect supporting records and confirm the signing route.",
+        "Submit the modification on DGFT and retain the acknowledgement.",
+        "Track bank validation, deficiencies and the updated IEC profile."
+      ],
+      "pitfalls": [
+        "Requesting a general profile update without listing each changed field.",
+        "Trying ordinary modification on a suspended or cancelled IEC.",
+        "Using a DGFT login that is not linked to the IEC.",
+        "Assuming every modification requires a newly purchased DSC.",
+        "Sharing passwords, OTPs or signing credentials."
+      ],
+      "fee": {
+        "starting": "₹2,600",
+        "note": "Published Focused professional fee for modification in IEC registration. Plus is ₹4,200 and adds the stated Class 3 individual DSC. Complete is ₹4,700 and adds the stated Class 3 organisation DSC. Scope is confirmed upfront."
+      },
+      "cardTitle": "IEC Modification Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering IEC status checks, field-by-field change records and DGFT modification steps. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the IEC modification checklist PDF",
+      "downloadLabel": "Download Instant Professionals IEC Modification Checklist PDF",
+      "glance": {
+        "applicability": "IEC holders updating name, address, constitution, branch, bank or other DGFT profile particulars.",
+        "portal": "DGFT portal: dgft.gov.in",
+        "form": "Modify IEC on the existing DGFT profile."
+      },
+      "documentNotes": [
+        "Compare the current DGFT profile with each proposed change. Keep supporting address, constitution, branch or bank records for the fields being updated.",
+        "Confirm the IEC is linked to the correct DGFT user profile. Suspended or cancelled IECs cannot proceed through ordinary modification under the DGFT manual."
+      ],
+      "doubleCheck": [
+        "Each changed field is listed with existing and proposed values.",
+        "IEC status allows ordinary modification.",
+        "The DGFT login is linked to this IEC.",
+        "A new DSC is not assumed unless the quote includes one."
+      ],
+      "nextSteps": [
+        "Retain the modification acknowledgement.",
+        "Track bank validation, deficiencies and the updated IEC profile.",
+        "Describe access issues without sharing passwords, OTPs or signing credentials.",
+        "Use IEC registration if a new code is actually required."
+      ]
+    },
+    {
+      "page": "epf-registration.html",
+      "slug": "EPF-Registration",
+      "idPrefix": "epf-checklist",
+      "shortName": "EPF Registration",
+      "headerLabel": "ALL-INDIA EPF REGISTRATION",
+      "kicker": "PAN-INDIA PROVIDENT FUND REGISTRATION",
+      "title": "EPF Registration Checklist",
+      "positioning": "Instant Professionals supports EPF coverage review, establishment registration and document support across India through the applicable EPFO portal.",
+      "whoNeeds": "Establishments use this list when reviewing EPF coverage and preparing a first registration. Employee limits on published packages are commercial scope limits, not statutory coverage thresholds.",
+      "rules": [
+        "Start with establishment identity, ownership, activities and workforce.",
+        "Check for an existing PF code or pending application before starting a new registration.",
+        "The four Labour Codes took effect on 21 November 2025, including the Code on Social Security, 2020. Coverage is reviewed against current provisions, schemes, rules and portal requirements.",
+        "Registration and ongoing ECR compliance are separate steps. The Focused package does not include 12 months of ECR support.",
+        "Professional fees do not include employee or employer contributions payable to EPFO."
+      ],
+      "rulesNote": "Flag voluntary-coverage questions for review. Share sensitive employee records only through an agreed secure channel.",
+      "documents": [
+        "Entity PAN, constitution documents, address evidence and establishment setup details",
+        "Ownership or management details, authorised signatory and relevant bank records",
+        "Business activities, licences and branch locations with workforce information",
+        "Employee strength, joining dates, wage records and existing UANs where available",
+        "Any existing PF code, earlier application, ESIC registration or unresolved notice",
+        "Voluntary-coverage questions, if the establishment is reviewing that route"
+      ],
+      "steps": [
+        "Review the establishment, branches, employee records and coverage questions.",
+        "Check for an existing PF code or pending application.",
+        "Reconcile identity, ownership, bank and workforce details.",
+        "Review the application before authorising submission on the EPFO portal.",
+        "Retain registration records and agree responsibility for onboarding and later ECR filings and payments."
+      ],
+      "pitfalls": [
+        "Starting a new registration when a PF code or pending application already exists.",
+        "Treating package employee limits as statutory coverage thresholds.",
+        "Assuming EPF registration also completes ESIC registration.",
+        "Leaving later ECR filing and contribution payment unassigned.",
+        "Sending passwords, OTPs or sensitive employee records through an enquiry."
+      ],
+      "fee": {
+        "starting": "₹6,200",
+        "note": "Published Focused professional fee for PF registration for fewer than 20 employees. Plus is ₹13,200 and adds PF returns (ECR) for 12 months. Complete is ₹20,200 for registration for fewer than 50 employees plus 12 months of ECR. Contributions payable to EPFO are extra. Scope is confirmed upfront."
+      },
+      "cardTitle": "EPF Registration Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering EPF coverage review, establishment records and registration steps. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the EPF registration checklist PDF",
+      "downloadLabel": "Download Instant Professionals EPF Registration Checklist PDF",
+      "glance": {
+        "applicability": "Establishments reviewing EPF coverage and preparing a first registration.",
+        "portal": "EPFO employer services: epfindia.gov.in",
+        "form": "Establishment PF registration on the applicable EPFO portal."
+      },
+      "documentNotes": [
+        "Start with entity PAN, constitution, address, ownership, authorised signatory, bank records, activities, branches and workforce details.",
+        "Keep employee strength, joining dates, wage records and existing UANs. Flag any existing PF code, earlier application, ESIC registration or notice."
+      ],
+      "doubleCheck": [
+        "An existing PF code or pending application has been checked.",
+        "Package employee limits are treated as commercial scope, not statutory coverage thresholds.",
+        "Voluntary-coverage questions are flagged for review.",
+        "Sensitive employee records will move only through an agreed secure channel."
+      ],
+      "nextSteps": [
+        "Retain the registration records.",
+        "Agree responsibility for employee onboarding.",
+        "Plan later ECR filings and contribution payments separately unless the package includes them.",
+        "Review ESIC registration separately if that coverage also applies."
+      ]
+    },
+    {
+      "page": "esic-registration.html",
+      "slug": "ESIC-Registration",
+      "idPrefix": "esic-checklist",
+      "shortName": "ESIC Registration",
+      "headerLabel": "ALL-INDIA ESIC REGISTRATION",
+      "kicker": "PAN-INDIA ESI REGISTRATION",
+      "title": "ESIC Registration Checklist",
+      "positioning": "Instant Professionals supports ESIC applicability review and establishment registration across India, using employee and business records.",
+      "whoNeeds": "Establishments use this list when reviewing ESI coverage and preparing registration. Package employee limits describe commercial scope, not statutory coverage thresholds.",
+      "rules": [
+        "Start with establishment identity, location, activities and workforce.",
+        "Check for an existing registration or pending application before proceeding.",
+        "The four Labour Codes took effect on 21 November 2025, including the Code on Social Security, 2020. Applicability is reviewed against current provisions and portal requirements.",
+        "Establishment registration and ongoing returns are separate steps. Focused does not include 12 months of returns.",
+        "Professional fees do not include employee or employer contributions payable to ESIC."
+      ],
+      "rulesNote": "Use current ESIC employer services, notices and official publications. This is an engagement checklist, not a universal statutory document list.",
+      "documents": [
+        "Entity PAN, constitution or registration records, establishment address and premises records",
+        "Business activities, commencement details, locations and branches",
+        "Principal employer, authorised contact and bank details, with the relevant authorisation",
+        "Employee details, joining dates, wage records and any existing ESIC insurance numbers",
+        "Any existing employer code, previous application, contribution records or unresolved notices"
+      ],
+      "steps": [
+        "Review the establishment, locations, activities and employee records.",
+        "Check for an existing registration or pending application.",
+        "Reconcile the required details and supporting records.",
+        "Review the application before authorising submission on the ESIC portal.",
+        "Retain registration records and agree responsibility for later contributions and filings."
+      ],
+      "pitfalls": [
+        "Proceeding without checking an existing employer code or pending application.",
+        "Treating package employee limits as statutory coverage thresholds.",
+        "Assuming ESIC registration also completes EPF registration.",
+        "Leaving later contribution filing and payment unassigned.",
+        "Sending passwords, OTPs or sensitive employee records through an enquiry."
+      ],
+      "fee": {
+        "starting": "₹7,500",
+        "note": "Published Focused professional fee for ESIC registration for fewer than 20 employees. Plus is ₹16,300 and adds ESIC returns for 12 months. Complete is ₹25,000 for registration for fewer than 50 employees plus 12 months of returns. Contributions payable to ESIC are extra. Scope is confirmed upfront."
+      },
+      "cardTitle": "ESIC Registration Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering ESIC coverage review, establishment records and registration steps. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the ESIC registration checklist PDF",
+      "downloadLabel": "Download Instant Professionals ESIC Registration Checklist PDF",
+      "glance": {
+        "applicability": "Establishments reviewing ESI coverage and preparing registration.",
+        "portal": "ESIC employer services: esic.gov.in",
+        "form": "Establishment ESIC registration on the applicable ESIC portal."
+      },
+      "documentNotes": [
+        "Keep PAN, constitution or registration records, establishment address, premises records, activities, locations and branches.",
+        "Prepare principal-employer, authorised-contact and bank details, plus employee joining dates, wages and any existing insurance numbers."
+      ],
+      "doubleCheck": [
+        "An existing employer code or pending application has been checked.",
+        "Package employee limits are not treated as statutory coverage thresholds.",
+        "EPF registration is not assumed to complete ESIC registration.",
+        "Passwords, OTPs and sensitive employee records stay out of the enquiry."
+      ],
+      "nextSteps": [
+        "Retain the registration records.",
+        "Agree responsibility for later employee records.",
+        "Plan contributions and returns separately unless the package includes them.",
+        "Review EPF registration separately if that coverage also applies."
+      ]
+    },
+    {
+      "page": "digital-signature-certificate.html",
+      "slug": "Digital-Signature-Certificate",
+      "idPrefix": "dsc-checklist",
+      "shortName": "Digital Signature Certificate",
+      "headerLabel": "ALL-INDIA DSC APPLICATIONS",
+      "kicker": "PAN-INDIA DIGITAL SIGNATURE CERTIFICATE",
+      "title": "Digital Signature Certificate Checklist",
+      "positioning": "Instant Professionals coordinates DSC application and renewal support across India for authorised business and statutory portal use. Licensed Certifying Authorities issue DSCs.",
+      "whoNeeds": "Subscribers use this list when a portal or transaction requires a DSC, or when an existing certificate is due for renewal. Individual, organisation and DGFT or tender uses can involve different scope.",
+      "rules": [
+        "Confirm the intended portal and transaction: MCA, Income Tax, GST, DGFT or a named tender platform.",
+        "Confirm the selected Certifying Authority's current identity-verification requirements before sharing documents.",
+        "Issuance depends on completed verification. Immediate delivery or universal portal compatibility is not promised.",
+        "Keep private keys, token PINs, passwords and OTPs under the subscriber's control.",
+        "Token supply, installation, portal registration or troubleshooting are included only if the written quote says so."
+      ],
+      "rulesNote": "CCA guidance and the issuing Certifying Authority confirm verification and issuance requirements.",
+      "documents": [
+        "Intended portal and transaction",
+        "Individual or organisation applicant, subscriber name and contact details",
+        "Identity records requested by the issuing authority",
+        "Entity and authorisation records for an organisation certificate",
+        "Required certificate type and validity",
+        "Existing DSC expiry date or token details, for renewal",
+        "Device and operating system used for signing"
+      ],
+      "steps": [
+        "Confirm the portal, applicant role, certificate type and validity.",
+        "Agree the package and whether token, installation or portal setup is included.",
+        "Complete the Certifying Authority's identity-verification process.",
+        "Receive the certificate and check token or portal compatibility.",
+        "For renewal, replace the expiring certificate before the dependent filing is due."
+      ],
+      "pitfalls": [
+        "Ordering a certificate without confirming the destination portal's signing requirements.",
+        "Assuming an individual DSC covers an organisation filing, or the reverse.",
+        "Sharing token PINs, passwords or OTPs.",
+        "Assuming token supply or installation is included when it is not listed.",
+        "Leaving renewal until a filing is already blocked by an expired DSC."
+      ],
+      "fee": {
+        "starting": "₹1,700",
+        "note": "Published Focused professional fee for a Class 3 DSC for MCA, Income-tax and GST purpose with two-year duration. Plus is ₹2,200 for a Class 3 Organisation DSC. Complete is ₹2,700 for DGFT/tender use for two years. Token, taxes and issuing-authority charges are confirmed before payment. Scope is confirmed upfront."
+      },
+      "cardTitle": "Digital Signature Certificate Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering DSC type, subscriber records, verification steps and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the DSC checklist PDF",
+      "downloadLabel": "Download Instant Professionals Digital Signature Certificate Checklist PDF",
+      "glance": {
+        "applicability": "Subscribers who need a DSC for a named portal or transaction, or whose certificate is due for renewal.",
+        "portal": "Licensed Certifying Authority, after confirming CCA guidance.",
+        "form": "Class 3 individual, organisation, or DGFT/tender DSC as selected."
+      },
+      "documentNotes": [
+        "Confirm the intended portal: MCA, Income Tax, GST, DGFT or a named tender platform.",
+        "Keep identity records and, for an organisation certificate, entity and authorisation records requested by the issuing authority. Note any existing expiry date, token details, device and operating system."
+      ],
+      "doubleCheck": [
+        "The certificate type matches the destination portal.",
+        "Token supply, installation or portal setup is included only if the quote says so.",
+        "Private keys, PINs, passwords and OTPs stay with the subscriber.",
+        "Renewal timing is checked before a dependent filing is due."
+      ],
+      "nextSteps": [
+        "Complete the Certifying Authority's identity verification.",
+        "Check token or portal compatibility after issuance.",
+        "Keep the certificate under the subscriber's control.",
+        "Renew before expiry if filings depend on it."
+      ]
+    },
+    {
+      "page": "pan-application.html",
+      "slug": "PAN-Application",
+      "idPrefix": "pan-checklist",
+      "shortName": "PAN Application",
+      "headerLabel": "ALL-INDIA PAN APPLICATIONS",
+      "kicker": "PAN-INDIA PAN ALLOTMENT AND CORRECTION",
+      "title": "PAN Application and Correction Checklist",
+      "positioning": "Instant Professionals supports PAN application and correction for eligible individuals and entities across India, with document review.",
+      "whoNeeds": "Individuals and entities use this list for allotment, correction or reprint. First identify whether a PAN has already been allotted. A lost card or a change of details is not a reason to apply for another PAN.",
+      "rules": [
+        "Review applicant type, existing PAN status and whether the request is for allotment, correction or reprint.",
+        "Do not apply for another PAN simply because a card is lost or details have changed.",
+        "The final document list depends on the current application route and the applicant's circumstances.",
+        "Correction, reprint, complex mismatch or additional response work should be described before engagement.",
+        "Application processing and delivery depend on the authority and selected route. No fixed approval or delivery time is promised."
+      ],
+      "rulesNote": "Check Income Tax Department PAN guidance for current applicant categories, documents and application options.",
+      "documents": [
+        "Applicant type, citizenship or entity status, and current contact details",
+        "Whether a PAN has already been allotted, plus existing PAN or acknowledgement records",
+        "Identity, address and date-of-birth evidence for an individual, as required by the chosen route",
+        "Constitution or incorporation records and authorised-signatory details for an entity",
+        "For corrections, the exact fields to change and supporting evidence",
+        "For a reprint, confirmation of the existing details"
+      ],
+      "steps": [
+        "Confirm allotment, correction or reprint, and whether a PAN already exists.",
+        "Check identity, address and applicant records against the selected route.",
+        "Prepare the agreed application.",
+        "Submit through the applicable official route and retain the acknowledgement.",
+        "Track status and follow up on any mismatch or query."
+      ],
+      "pitfalls": [
+        "Applying for a second PAN instead of correcting or reprinting the existing one.",
+        "Using identity or address evidence that does not match the chosen route.",
+        "Leaving correction fields unspecified.",
+        "Assuming every PAN-related service is inside the displayed packages.",
+        "Sharing full identity numbers in the first enquiry instead of a brief description."
+      ],
+      "fee": {
+        "starting": "₹700",
+        "note": "Published Focused professional fee for PAN Application. Plus is ₹1,200 and adds TAN Application. Complete is ₹2,700 and adds TAN Application plus the first income-tax return filing for a non-assessee. Scope is confirmed upfront."
+      },
+      "cardTitle": "PAN Application Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering PAN allotment, correction and reprint records, plus published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the PAN application checklist PDF",
+      "downloadLabel": "Download Instant Professionals PAN Application Checklist PDF",
+      "glance": {
+        "applicability": "Individuals and entities seeking PAN allotment, correction or reprint.",
+        "portal": "Income Tax Department PAN guidance and the selected application route.",
+        "form": "New PAN application, correction request or reprint, as applicable."
+      },
+      "documentNotes": [
+        "First identify whether a PAN has already been allotted. A lost card or a change of details is not a reason to apply for another PAN.",
+        "Keep identity, address and date-of-birth evidence for an individual, or constitution and authorised-signatory records for an entity. For corrections, list the exact fields and supporting evidence."
+      ],
+      "doubleCheck": [
+        "The request is allotment, correction or reprint, not a duplicate PAN.",
+        "Identity and address evidence match the chosen route.",
+        "Correction fields are specified.",
+        "Only a brief description is shared in the first enquiry."
+      ],
+      "nextSteps": [
+        "Retain the acknowledgement.",
+        "Track status and follow up on any mismatch.",
+        "Treat TAN or first-return work as included only if the selected package lists it.",
+        "Do not assume a fixed approval or delivery time."
+      ]
+    },
+    {
+      "page": "tan-application.html",
+      "slug": "TAN-Application",
+      "idPrefix": "tan-checklist",
+      "shortName": "TAN Application",
+      "headerLabel": "ALL-INDIA TAN APPLICATIONS",
+      "kicker": "PAN-INDIA TAN ALLOTMENT AND CORRECTION",
+      "title": "TAN Application and Correction Checklist",
+      "positioning": "Instant Professionals supports TAN application and correction across India. Check the form for the applicant category, or use the correction route if a TAN already exists.",
+      "whoNeeds": "Deductors and collectors use this list for a new Tax Deduction and Collection Account Number, or to correct an existing TAN. TAN allotment does not complete payment, return-filing or certificate obligations.",
+      "rules": [
+        "For a new TAN, Form 49B has been replaced. Form 134 is for government applicants. Form 135 is for non-government applicants.",
+        "If a TAN already exists and the name or address has changed, use the correction process before applying for another number.",
+        "For a new application, check TDS or TCS assessing-officer details, including area code, AO type, range code and AO number.",
+        "Branch arrangements need separate consideration.",
+        "TAN corrections, earlier defaults, notices and additional response work are not automatically included in the displayed application packages."
+      ],
+      "rulesNote": "Verify the current route using Income Tax Department TAN form FAQs and Protean application or correction instructions.",
+      "documents": [
+        "Applicant name, category, PAN where applicable, address and contact details",
+        "Existing TAN allotment or application acknowledgement records, including branch or division",
+        "Details of the person responsible for deduction or collection and their authority to act",
+        "Identity, address and date-of-birth or incorporation evidence for the selected route",
+        "For a correction, the existing particulars, exact changes requested and supporting records",
+        "Assessing-officer details required for a new application"
+      ],
+      "steps": [
+        "Confirm government or non-government category, and whether a TAN already exists.",
+        "Select Form 134, Form 135 or the correction route.",
+        "Check applicant, branch and responsible-person details.",
+        "Prepare and submit the agreed application, then retain the acknowledgement.",
+        "Track status. Arrange TDS payment, returns and certificates separately where those duties apply."
+      ],
+      "pitfalls": [
+        "Using the wrong form for a government or non-government applicant.",
+        "Applying for a second TAN when a correction is the right route.",
+        "Omitting assessing-officer details on a new application.",
+        "Treating TAN allotment as completion of TDS return or certificate work.",
+        "Assuming correction work is inside the Focused application package."
+      ],
+      "fee": {
+        "starting": "₹700",
+        "note": "Published Focused professional fee for TAN Application. Plus is ₹2,200 and adds one TDS return up to 10 entries plus Form 16A(131). Complete is ₹6,700 and lists 12 months of TDS returns up to 500 entries and the stated certificate work. Confirm correction work separately. Scope is confirmed upfront."
+      },
+      "cardTitle": "TAN Application Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering Form 134, Form 135, TAN correction records and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the TAN application checklist PDF",
+      "downloadLabel": "Download Instant Professionals TAN Application Checklist PDF",
+      "glance": {
+        "applicability": "Deductors and collectors seeking a new TAN or correcting an existing TAN.",
+        "portal": "Income Tax Department TAN FAQs and Protean application instructions.",
+        "form": "Form 134 for government applicants; Form 135 for non-government applicants; correction if a TAN already exists."
+      },
+      "documentNotes": [
+        "For a new TAN, check assessing-officer details, including area code, AO type, range code and AO number.",
+        "If a TAN already exists and the name or address has changed, use the correction process. Keep the existing TAN and evidence of the change."
+      ],
+      "doubleCheck": [
+        "The correct form matches government or non-government category.",
+        "An existing TAN is not being duplicated.",
+        "Responsible-person and branch details are ready.",
+        "Correction work is confirmed separately if it is outside the selected package."
+      ],
+      "nextSteps": [
+        "Retain the acknowledgement.",
+        "Track allotment or correction status.",
+        "Arrange TDS payment, returns and certificates separately where those duties apply.",
+        "Use PAN support if the requirement is a taxpayer identifier rather than a TAN."
+      ]
+    },
+    {
+      "page": "gst-returns.html",
+      "slug": "GST-Returns",
+      "idPrefix": "gst-returns-checklist",
+      "shortName": "GST Return Filing",
+      "headerLabel": "ALL-INDIA GST RETURN FILING",
+      "kicker": "PAN-INDIA GSTR-1 AND GSTR-3B",
+      "title": "GST Return Filing Checklist",
+      "positioning": "Instant Professionals supports GST return preparation and filing across India, with reconciliation of outward supplies, input tax credit and books.",
+      "whoNeeds": "Registered businesses use this list to prepare period-wise GSTR-1 and GSTR-3B. Registration documents alone do not establish filing readiness.",
+      "rules": [
+        "Start with the GSTIN, monthly or quarterly filing scheme, return periods and pending filings.",
+        "GSTR-1 reports outward supplies. GSTR-3B is a summary return covering supplies, eligible input tax credit and tax liability.",
+        "No sales does not automatically mean a NIL GSTR-3B. Purchases, credit claims or reversals, reverse charge and outstanding liabilities can affect NIL filing.",
+        "Published annual packages cover monthly GSTR-1 and GSTR-3B within stated entry limits. QRMP, composition filings, GSTR-9/9C, past-period corrections and notices need a separate scope.",
+        "Due dates depend on the return, filing scheme and tax period. Check current portal guidance rather than using one date for every taxpayer."
+      ],
+      "rulesNote": "Preparation guidance on the service page was checked against GST Portal GSTR-1 and GSTR-3B guidance. This list is not a determination of tax-credit eligibility.",
+      "documents": [
+        "GSTIN, filing scheme, return periods and pending filings",
+        "Sales register, invoices, credit or debit notes, and relevant e-invoice or e-way bill records",
+        "Purchase register, GSTR-2B and input-tax-credit differences, reversals or reverse-charge items",
+        "Previous returns, acknowledgements and tax-payment records",
+        "Unresolved mismatches or notices",
+        "Authorised-signatory details, records owner and approval of the proposed filing figures"
+      ],
+      "steps": [
+        "Confirm GSTIN, filing scheme, periods and whether the work is NIL, regular monthly, or outside the published packages.",
+        "Reconcile sales, purchases, GSTR-2B and tax-payment records.",
+        "Prepare GSTR-1 and GSTR-3B figures and obtain approval.",
+        "File on the GST Portal and retain acknowledgements.",
+        "Reconcile submitted figures with business records and flag any later correction or notice."
+      ],
+      "pitfalls": [
+        "Filing NIL GSTR-3B only because there were no sales.",
+        "Using registration papers instead of period-wise transaction records.",
+        "Assuming annual packages include QRMP, composition or annual returns.",
+        "Ignoring pending earlier periods or notices.",
+        "Filing without an authorised signatory's approval of the figures."
+      ],
+      "fee": {
+        "starting": "₹800",
+        "note": "Published Focused professional fee for one NIL GSTR-3B or GSTR-1, not both returns or a full year. Plus is ₹10,000 and Complete is ₹12,500 for 12 months of monthly GSTR-1 and GSTR-3B within the stated entry limits. These are professional fees, not the GST payable."
+      },
+      "cardTitle": "GST Return Filing Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering GSTR-1 and GSTR-3B records, reconciliation checks and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the GST return filing checklist PDF",
+      "downloadLabel": "Download Instant Professionals GST Return Filing Checklist PDF",
+      "glance": {
+        "applicability": "Registered businesses preparing period-wise GSTR-1 and GSTR-3B.",
+        "portal": "GST Portal: gst.gov.in",
+        "form": "GSTR-1 and GSTR-3B for the GSTIN, scheme and periods in scope."
+      },
+      "documentNotes": [
+        "Start with GSTIN, monthly or quarterly scheme, return periods and pending filings. Registration documents alone do not establish filing readiness.",
+        "Reconcile sales, invoices, credit or debit notes, purchases, GSTR-2B, tax payments and any reverse-charge or credit-difference items."
+      ],
+      "doubleCheck": [
+        "NIL filing is not assumed only because there were no sales.",
+        "QRMP, composition, GSTR-9/9C, corrections and notices need a separate scope unless agreed.",
+        "The authorised signatory has approved the figures.",
+        "Pending earlier periods are identified."
+      ],
+      "nextSteps": [
+        "File on the GST Portal and retain acknowledgements.",
+        "Reconcile submitted figures with business records.",
+        "Flag any later correction or notice.",
+        "Remember that professional fees are not the GST payable."
+      ]
+    },
+    {
+      "page": "gst-lut.html",
+      "slug": "GST-LUT",
+      "idPrefix": "gst-lut-checklist",
+      "shortName": "GST Letter of Undertaking (LUT)",
+      "headerLabel": "ALL-INDIA GST LUT FILING",
+      "kicker": "PAN-INDIA GST LUT / RFD-11",
+      "title": "GST Letter of Undertaking Checklist",
+      "positioning": "Instant Professionals supports LUT filing across India for eligible exporters and zero-rated suppliers, based on the current GST portal process.",
+      "whoNeeds": "Registered persons use this list when they propose to make export or other zero-rated supplies without payment of tax under a Letter of Undertaking. Eligibility still has to be confirmed for the GSTIN and supply.",
+      "rules": [
+        "Identify the GST registration, filing financial year and proposed supply before the scope review.",
+        "CBIC Circular 40/14/2018-GST explains online FORM GST RFD-11 acknowledgement and acceptance, subject to eligibility.",
+        "An LUT does not replace GST return filing, transaction evidence or a separate refund application.",
+        "A portal acknowledgement does not by itself establish eligibility for every supply or guarantee a refund.",
+        "Refund claims, earlier-period issues, notices and wider export advice are separate unless expressly included."
+      ],
+      "rulesNote": "Flag any eligibility concern, earlier non-compliance or supply already made before filing. Do not share portal passwords or OTPs.",
+      "documents": [
+        "GSTIN, registered legal name and current registration status",
+        "The financial year and GST registration for which the LUT is required",
+        "A brief description of the proposed export or other zero-rated supply and relevant transaction records",
+        "Previous LUT acknowledgement or ARN, if available, and any related portal queries",
+        "Authorised-signatory details and readiness for the applicable portal signing process"
+      ],
+      "steps": [
+        "Confirm GSTIN status, financial year and the proposed zero-rated supply.",
+        "Review prior LUT records and any eligibility or non-compliance concern.",
+        "Prepare FORM GST RFD-11 and complete the applicable signing process.",
+        "File on the GST Portal and retain the acknowledgement.",
+        "Continue GST return filing and keep transaction evidence for any later refund claim."
+      ],
+      "pitfalls": [
+        "Filing an LUT without confirming registration status or the financial year.",
+        "Treating the LUT acknowledgement as a refund approval.",
+        "Skipping GST returns because an LUT is on file.",
+        "Ignoring earlier non-compliance or a supply already made.",
+        "Sharing GST portal passwords or OTPs."
+      ],
+      "fee": {
+        "starting": "₹2,600",
+        "note": "Published Focused professional fee for filing one Letter of Undertaking with the GST authorities. Confirm the GSTIN, financial year and available records in the written scope. Scope is confirmed upfront."
+      },
+      "cardTitle": "GST LUT Filing Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering LUT eligibility records, RFD-11 filing steps and the published professional fee. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the GST LUT checklist PDF",
+      "downloadLabel": "Download Instant Professionals GST LUT Checklist PDF",
+      "glance": {
+        "applicability": "Registered persons proposing export or other zero-rated supplies under a Letter of Undertaking, subject to eligibility.",
+        "portal": "GST Portal: gst.gov.in",
+        "form": "FORM GST RFD-11 for the GSTIN and financial year."
+      },
+      "documentNotes": [
+        "Identify GSTIN, legal name, registration status, financial year and the proposed zero-rated supply.",
+        "Keep any previous LUT acknowledgement or ARN, related portal queries, and authorised-signatory readiness for portal signing."
+      ],
+      "doubleCheck": [
+        "Eligibility and any earlier non-compliance are flagged before filing.",
+        "A supply already made is disclosed.",
+        "GST returns are not treated as replaced by the LUT.",
+        "Portal passwords and OTPs are not shared."
+      ],
+      "nextSteps": [
+        "Retain the RFD-11 acknowledgement.",
+        "Continue GST return filing.",
+        "Keep transaction evidence for any later refund claim.",
+        "Treat refund applications as separate work."
+      ]
+    },
+    {
+      "page": "gst-registration-amendment.html",
+      "slug": "GST-Registration-Amendment",
+      "idPrefix": "gst-amend-checklist",
+      "shortName": "GST Registration Amendment",
+      "headerLabel": "ALL-INDIA GST AMENDMENT",
+      "kicker": "PAN-INDIA GST REGISTRATION CHANGES",
+      "title": "GST Registration Amendment Checklist",
+      "positioning": "Instant Professionals supports core and non-core amendments to GST registration particulars across India, with supporting-document review.",
+      "whoNeeds": "Registered persons use this list when GST registration particulars have changed. List the exact fields rather than requesting a general profile update. A PAN, constitution or State change may need a different registration route.",
+      "rules": [
+        "The current portal route, registration category and supporting evidence determine the filing scope.",
+        "Non-core examples on the service page include email ID, phone number and other minor changes. Core-field examples include change in address or adding a place of business.",
+        "An address change should not automatically be assigned to the core-field package. Confirm the live portal classification.",
+        "Registration amendments do not correct an already-filed GST return.",
+        "Submission and acknowledgement are distinct from any approval required for the selected route. Processing time is not guaranteed."
+      ],
+      "rulesNote": "Check GST Portal manuals for core-field and non-core amendments. Flag PAN, constitution or State changes before selecting a package.",
+      "documents": [
+        "GSTIN, registration certificate and current portal particulars",
+        "Existing and proposed values for each field, with the date and reason for the change",
+        "Address, occupancy, business or constitution records supporting the specific changes",
+        "Authorised-signatory details and readiness for the applicable portal signing process",
+        "Pending amendment ARNs, notices, clarification requests and earlier application records"
+      ],
+      "steps": [
+        "List each changed field with existing and proposed values.",
+        "Confirm whether the live portal treats the change as non-core, core, or approval-based.",
+        "Match each change to supporting evidence and signatory readiness.",
+        "Submit the amendment and retain the ARN.",
+        "Track clarification requests and any approval required for the selected route."
+      ],
+      "pitfalls": [
+        "Requesting a general profile update without listing each changed field.",
+        "Assigning an address change to a package before checking portal classification.",
+        "Using an amendment to try to correct a filed GST return.",
+        "Ignoring a pending ARN, notice or clarification.",
+        "Sharing GST portal passwords or OTPs."
+      ],
+      "fee": {
+        "starting": "₹700",
+        "note": "Published Focused professional fee for GST modification in non-core fields such as email ID, phone number or other minor changes. Plus is ₹1,900 for core fields such as change in address or adding a place of business. Complete is ₹2,300 for any other GST modification involving approvals. Scope is confirmed upfront."
+      },
+      "cardTitle": "GST Registration Amendment Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering core and non-core GST changes, supporting records and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the GST amendment checklist PDF",
+      "downloadLabel": "Download Instant Professionals GST Registration Amendment Checklist PDF",
+      "glance": {
+        "applicability": "Registered persons whose GST registration particulars have changed.",
+        "portal": "GST Portal core-field and non-core amendment manuals.",
+        "form": "Non-core, core-field or approval-based amendment, as classified on the live portal."
+      },
+      "documentNotes": [
+        "List each changed field with existing and proposed values, the date and the reason. Keep address, occupancy, business or constitution records that support the specific changes.",
+        "Flag any PAN, constitution or State change before selecting a package. An address change should not automatically be assigned to the core-field package."
+      ],
+      "doubleCheck": [
+        "Every changed field is listed.",
+        "Live portal classification is confirmed before package selection.",
+        "Pending ARNs, notices or clarification requests are identified.",
+        "The amendment is not being used to correct a filed GST return."
+      ],
+      "nextSteps": [
+        "Retain the amendment ARN.",
+        "Track clarification requests and any required approval.",
+        "Keep the updated registration certificate or portal particulars.",
+        "Use GST returns, fresh registration or cancellation services for those separate requirements."
+      ]
+    },
+    {
+      "page": "tds-returns.html",
+      "slug": "TDS-Returns",
+      "idPrefix": "tds-returns-checklist",
+      "shortName": "TDS Return Filing",
+      "headerLabel": "ALL-INDIA TDS RETURN FILING",
+      "kicker": "PAN-INDIA QUARTERLY TDS STATEMENTS",
+      "title": "TDS Return Filing Checklist",
+      "positioning": "Instant Professionals supports quarterly TDS statement preparation, challan and deductee reconciliation, validation and filing across India.",
+      "whoNeeds": "Deductors use this list to prepare regular quarterly TDS statements. Identify the deductor, filing period and payment categories before requesting a quote. Some transactions use a separate challan-cum-statement route.",
+      "rules": [
+        "The applicable form and utility depend on the period and transaction.",
+        "Tax deposits, statement filing and certificate work are distinct steps.",
+        "A successful upload does not by itself resolve every mismatch or notice.",
+        "If a statement has already been filed and needs changes, use the correction route rather than original-filing work.",
+        "These professional fees do not include the tax to be deposited."
+      ],
+      "rulesNote": "See the Income Tax Department TDS compliance guidance. Period-specific forms and portal requirements must be confirmed. For Q3 tax year 2026-27 form mapping, see the new TDS forms guide on the website.",
+      "documents": [
+        "Deductor name, TAN, contact and authorised-signatory details",
+        "Relevant financial year or tax year, quarter, payment categories and previous filing acknowledgements",
+        "Deductee names and PANs, payment amounts and dates, and deduction workings",
+        "Tax-deposit challans and allocation workings",
+        "Salary records where relevant, applicable certificates or supporting declarations",
+        "Unresolved errors, missing PANs, unmatched challans or notices"
+      ],
+      "steps": [
+        "Confirm the deductor, periods, payment categories, entry volumes and service scope.",
+        "Reconcile challans and deductee data, and resolve missing records.",
+        "Prepare and validate the applicable statement using the current period-specific utility.",
+        "Obtain approval of the figures, file through the applicable route and retain the acknowledgement.",
+        "Review processing results and any further correction or certificate work required."
+      ],
+      "pitfalls": [
+        "Filing original-return work when a correction statement is required.",
+        "Leaving unmatched challans or missing deductee PANs unresolved.",
+        "Using last period's utility or form mapping without checking the current period.",
+        "Treating a successful upload as resolution of every default.",
+        "Assuming every TDS transaction fits the regular quarterly packages."
+      ],
+      "fee": {
+        "starting": "₹1,300",
+        "note": "Published Focused professional fee for one TDS return with up to 20 entries. Plus is ₹7,500 and Complete is ₹11,300 for four quarters and stated certificate work over 12 months, with total entry limits of 500 and 1,000. Tax deposits are extra. Scope is confirmed upfront."
+      },
+      "cardTitle": "TDS Return Filing Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering quarterly TDS records, challan reconciliation and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the TDS return filing checklist PDF",
+      "downloadLabel": "Download Instant Professionals TDS Return Filing Checklist PDF",
+      "glance": {
+        "applicability": "Deductors preparing regular quarterly TDS statements.",
+        "portal": "Income Tax Department TDS compliance guidance and the period-specific utility.",
+        "form": "The quarterly statement form that applies to the period and payment categories."
+      },
+      "documentNotes": [
+        "Keep deductor TAN, authorised-signatory details, year or tax year, quarter, payment categories and previous acknowledgements.",
+        "Reconcile deductee names and PANs, payment amounts and dates, deduction workings, challans and salary records where relevant."
+      ],
+      "doubleCheck": [
+        "Original filing is the right route; an already-filed statement needs correction instead.",
+        "Unmatched challans and missing PANs are resolved.",
+        "The current period's form and utility are confirmed.",
+        "Some transactions may use a separate challan-cum-statement route."
+      ],
+      "nextSteps": [
+        "File through the applicable route and retain the acknowledgement.",
+        "Review processing results.",
+        "Treat certificate work as a distinct step unless the package includes it.",
+        "Remember that professional fees do not include the tax to be deposited."
+      ]
+    },
+    {
+      "page": "tds-return-revision.html",
+      "slug": "TDS-Return-Revision",
+      "idPrefix": "tds-revision-checklist",
+      "shortName": "TDS Return Revision",
+      "headerLabel": "ALL-INDIA TDS CORRECTION",
+      "kicker": "PAN-INDIA TDS STATEMENT CORRECTION",
+      "title": "TDS Return Revision Checklist",
+      "positioning": "Instant Professionals supports TDS correction statements across India, based on filed returns, challans, deductee records and identified defaults.",
+      "whoNeeds": "Deductors use this list when a TDS statement has already been filed and needs changes. If the return has not yet been filed, original TDS return filing is the separate service.",
+      "rules": [
+        "Start with the statement already filed and the specific discrepancy.",
+        "Confirm the deductor, filing period, form and processing status before deciding the correction route.",
+        "A consolidated file represents processed statement data. A justification report explains identified defaults. They serve different purposes.",
+        "Submitting a correction does not guarantee that every default or notice is resolved.",
+        "These fees do not cover tax, interest or statutory dues."
+      ],
+      "rulesNote": "Confirm the current file and portal requirements for the relevant period. Do not assume every change can use the same route.",
+      "documents": [
+        "Deductor TAN, filing year, quarter and form, with authorised contact details",
+        "Original statement acknowledgement or token number, earlier correction references and current processing status",
+        "Latest consolidated statement file where required, plus the justification report or default details where available",
+        "Challans, deductee PANs and payment or deduction workings, with affected entries and proposed changes identified",
+        "Any notice, response deadline and earlier correspondence",
+        "Certificate records if certificate work is requested"
+      ],
+      "steps": [
+        "Review the filed statement, processing status and discrepancy to confirm the permitted correction route.",
+        "Reconcile affected records against challans, deductee details and the latest statement data.",
+        "Prepare the changes and obtain approval of the figures.",
+        "Validate or submit through the applicable route and retain the correction acknowledgement.",
+        "Check processing results and confirm any further response or certificate work required."
+      ],
+      "pitfalls": [
+        "Buying original-filing work for a statement that is already filed.",
+        "Using a consolidated file and a justification report as if they were the same record.",
+        "Changing entries without identifying the affected deductees and challans.",
+        "Assuming one correction resolves every notice or default.",
+        "Sending portal passwords or OTPs."
+      ],
+      "fee": {
+        "starting": "₹1,300",
+        "note": "Published Focused professional fee for justification-file download and one revision up to 10 entries. Plus is ₹1,900 and adds a reply to an Income Tax notice. Complete is ₹3,200 for one revision up to 50 entries, stated Form 16A(131) work and a notice reply. Tax, interest and statutory dues are extra. Scope is confirmed upfront."
+      },
+      "cardTitle": "TDS Return Revision Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering correction-statement records, justification files and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the TDS revision checklist PDF",
+      "downloadLabel": "Download Instant Professionals TDS Return Revision Checklist PDF",
+      "glance": {
+        "applicability": "Deductors whose TDS statement has already been filed and needs changes.",
+        "portal": "Income Tax Department correction-statement and justification-report guidance.",
+        "form": "Correction statement for the filed year, quarter and form."
+      },
+      "documentNotes": [
+        "Start with the original acknowledgement or token, earlier correction references and current processing status.",
+        "Keep the latest consolidated statement file where required, the justification report or default details, and the affected challans, PANs and proposed changes."
+      ],
+      "doubleCheck": [
+        "The statement is already filed; otherwise original TDS filing is the separate service.",
+        "A consolidated file and a justification report are not treated as the same record.",
+        "Affected entries are identified.",
+        "Tax, interest and statutory dues are outside these professional fees."
+      ],
+      "nextSteps": [
+        "Retain the correction acknowledgement.",
+        "Check processing results.",
+        "Confirm any further notice reply or certificate work.",
+        "Do not assume one correction resolves every default."
+      ]
+    },
+    {
+      "page": "pf-returns.html",
+      "slug": "PF-Returns",
+      "idPrefix": "pf-returns-checklist",
+      "shortName": "PF Returns and Compliance",
+      "headerLabel": "ALL-INDIA PF / ECR FILING",
+      "kicker": "PAN-INDIA MONTHLY PF RETURNS",
+      "title": "PF Returns and ECR Checklist",
+      "positioning": "Instant Professionals supports periodic EPF contribution and return filing across India, with payroll and employee-data reconciliation.",
+      "whoNeeds": "Covered establishments use this list to prepare monthly PF returns. Identify the establishment and wage month before requesting support. If registration is still needed, that is a separate service.",
+      "rules": [
+        "Reconcile employee records and payroll before approving the ECR figures.",
+        "Filing an ECR does not by itself prove that contributions have been paid. Confirm both return and payment status.",
+        "The four Labour Codes took effect on 21 November 2025, including the Code on Social Security, 2020.",
+        "The government's revamped ECR announcement explains the transition from wage month September 2025. Its historical deadline extension is not a current filing deadline.",
+        "These professional fees are not the employee or employer contributions payable to EPFO."
+      ],
+      "rulesNote": "Consult EPFO for current employer-portal requirements. Historical arrears, corrections and notices need separate scope review.",
+      "documents": [
+        "Establishment PF code, authorised contact and the wage months requiring support",
+        "Employee UANs and member details, with joining and leaving dates and pending record corrections",
+        "Employee-wise wages, attendance, non-contributory days and relevant arrears or adjustments",
+        "Contribution workings and payroll totals",
+        "Earlier ECR acknowledgements, challans and payment status",
+        "Unresolved errors or notices"
+      ],
+      "steps": [
+        "Confirm coverage, wage months, employee counts and available records.",
+        "Reconcile UAN or member details, joiners, exits, wages and contribution workings.",
+        "Prepare and validate the ECR through the applicable employer-portal process.",
+        "Obtain approval of the figures and coordinate the agreed filing and payment steps.",
+        "Retain acknowledgements and reconcile challan payment status."
+      ],
+      "pitfalls": [
+        "Approving ECR figures before reconciling UANs, joiners, exits and wages.",
+        "Treating ECR filing as proof that contributions were paid.",
+        "Using a historical deadline extension as the current due date.",
+        "Assuming a 12-month package covers every past default.",
+        "Leaving missing member details unresolved."
+      ],
+      "fee": {
+        "starting": "₹1,300",
+        "note": "Published Focused professional fee for one PF return (ECR) for up to 10 employees. Plus is ₹11,300 for 12 months of ECR filings for up to 20 employees. Complete is ₹17,500 for 12 months for up to 50 employees. EPFO contributions are extra. Scope is confirmed upfront."
+      },
+      "cardTitle": "PF Returns Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering monthly ECR records, payroll reconciliation and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the PF returns checklist PDF",
+      "downloadLabel": "Download Instant Professionals PF Returns Checklist PDF",
+      "glance": {
+        "applicability": "Covered establishments preparing monthly PF returns.",
+        "portal": "EPFO employer portal: epfindia.gov.in",
+        "form": "Monthly ECR for the establishment and wage month."
+      },
+      "documentNotes": [
+        "Keep the PF code, wage months, employee UANs, joining and leaving dates, wages, attendance, non-contributory days, arrears and contribution workings.",
+        "Reconcile earlier ECR acknowledgements, challans and payment status before approving the figures."
+      ],
+      "doubleCheck": [
+        "UANs, joiners, exits and wages are reconciled.",
+        "ECR filing is not treated as proof that contributions were paid.",
+        "A historical deadline extension is not used as the current due date.",
+        "Past arrears, corrections and notices are identified separately."
+      ],
+      "nextSteps": [
+        "Retain the ECR acknowledgement.",
+        "Reconcile challan payment status.",
+        "Register the establishment first if no PF code exists.",
+        "Review ESI filing separately if that coverage also applies."
+      ]
+    },
+    {
+      "page": "esi-returns.html",
+      "slug": "ESI-Returns",
+      "idPrefix": "esi-returns-checklist",
+      "shortName": "ESI Returns and Compliance",
+      "headerLabel": "ALL-INDIA ESI RETURN FILING",
+      "kicker": "PAN-INDIA MONTHLY ESI COMPLIANCE",
+      "title": "ESI Returns and Compliance Checklist",
+      "positioning": "Instant Professionals supports periodic ESI contribution and return filing across India, based on establishment coverage, employee data and portal records.",
+      "whoNeeds": "Covered employers use this list to prepare monthly ESI compliance. Identify the employer and contribution months before requesting support. Establishment registration is a separate service.",
+      "rules": [
+        "Reconcile insured-person details and payroll before approving the figures for the ESIC portal.",
+        "Submitting contribution details does not by itself prove that payment has been completed.",
+        "Confirm employee coverage and wage treatment from the facts and current requirements.",
+        "The four Labour Codes took effect on 21 November 2025, including the Code on Social Security, 2020.",
+        "These professional fees do not include employee or employer contributions payable to ESIC."
+      ],
+      "rulesNote": "Use the ESIC homepage for Employer Login and current portal notices. Check each official publication's date and the instructions for the contribution period.",
+      "documents": [
+        "ESIC employer code, authorised contact and the months requiring support",
+        "Employee insurance or IP numbers and names, with joining and leaving dates",
+        "Pending record corrections",
+        "Employee-wise monthly wages, days paid or payable, and explanations for zero-wage or zero-day records",
+        "Wage-component and contribution workings, with unusual payments or coverage questions flagged",
+        "Earlier contribution filings, challans, payment status, notices or portal errors"
+      ],
+      "steps": [
+        "Confirm the employer, contribution months, employee coverage and agreed scope.",
+        "Reconcile insurance numbers, joiners, exits, days and wage records.",
+        "Prepare the monthly contribution details and review the workings.",
+        "Submit through the applicable ESIC process and coordinate agreed payment steps.",
+        "Retain acknowledgements and reconcile challan payment status."
+      ],
+      "pitfalls": [
+        "Approving figures before reconciling IP numbers, joiners, exits and wage days.",
+        "Treating submission as proof of payment.",
+        "Leaving zero-wage or zero-day records unexplained.",
+        "Assuming a 12-month package includes every historical default.",
+        "Using an undated ESIC publication without checking the contribution period."
+      ],
+      "fee": {
+        "starting": "₹1,300",
+        "note": "Published Focused professional fee for one ESI return for up to 10 employees. Plus is ₹11,300 for 12 months of ESI returns for up to 20 employees. Complete is ₹17,500 for 12 months for up to 50 employees. ESIC contributions are extra. Scope is confirmed upfront."
+      },
+      "cardTitle": "ESI Returns Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering monthly ESI records, wage and IP reconciliation, and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the ESI returns checklist PDF",
+      "downloadLabel": "Download Instant Professionals ESI Returns Checklist PDF",
+      "glance": {
+        "applicability": "Covered employers preparing monthly ESI compliance.",
+        "portal": "ESIC Employer Login and current portal notices.",
+        "form": "Monthly ESI contribution details for the employer and contribution months."
+      },
+      "documentNotes": [
+        "Keep the ESIC employer code, insurance or IP numbers, joining and leaving dates, monthly wages, days paid or payable, and explanations for zero-wage or zero-day records.",
+        "Reconcile earlier filings, challans, payment status, notices and portal errors."
+      ],
+      "doubleCheck": [
+        "IP numbers, joiners, exits and wage days are reconciled.",
+        "Submission is not treated as proof of payment.",
+        "Zero-wage or zero-day records are explained.",
+        "A 12-month package is not assumed to include every historical default."
+      ],
+      "nextSteps": [
+        "Retain the filing acknowledgement.",
+        "Reconcile challan payment status.",
+        "Complete ESIC registration first if no employer code exists.",
+        "Review PF filing separately if that coverage also applies."
+      ]
+    },
+    {
+      "page": "llp-annual-filing.html",
+      "slug": "LLP-Annual-Filing",
+      "idPrefix": "llp-annual-checklist",
+      "shortName": "LLP Annual Filing",
+      "headerLabel": "ALL-INDIA LLP ANNUAL FILING",
+      "kicker": "PAN-INDIA FORM 11 AND FORM 8",
+      "title": "LLP Annual Filing Checklist",
+      "positioning": "Instant Professionals supports LLP statement of account, solvency and annual-return filing across India, based on applicable MCA requirements.",
+      "whoNeeds": "LLPs use this list to prepare Form 11 and Form 8. Identify the LLP, financial year and filings required before choosing a package. Filing one form does not replace the other.",
+      "rules": [
+        "Form 11 is the LLP annual return. The annual Form 8 covers the statement of account and solvency.",
+        "Reconcile partner contributions and financial-year information across the filings.",
+        "A combined package does not automatically cover multiple years, bookkeeping, audit work, income-tax returns or event-based changes.",
+        "Tell the team about inactive periods, overdue years and notices at the start.",
+        "Government and additional filing fees are separate unless expressly included."
+      ],
+      "rulesNote": "Use current MCA LLP form instructions and portal notices for the relevant filing period. Review current deadlines and additional fees for the LLP's circumstances.",
+      "documents": [
+        "LLPIN, incorporation details, current master data and LLP agreement with amendments",
+        "Partner and designated-partner details, changes during the year and signing arrangements",
+        "Agreed and received contributions, with supporting records and unresolved differences",
+        "Year-end accounts, financial statements and supporting schedules",
+        "Audit or certification questions flagged for review",
+        "Earlier Form 11 and Form 8 filings, acknowledgements, pending years, notices or portal issues"
+      ],
+      "steps": [
+        "Confirm the LLP, filing year, forms and agreed scope.",
+        "Review partner, contribution and financial records against earlier filings.",
+        "Resolve discrepancies and confirm applicable signing, audit and certification requirements.",
+        "Review the prepared forms before authorising submission.",
+        "Retain acknowledgements and check MCA portal status."
+      ],
+      "pitfalls": [
+        "Filing Form 11 and treating Form 8 as optional, or the reverse.",
+        "Leaving contribution differences unreconciled.",
+        "Assuming one package covers multiple pending years.",
+        "Missing designated-partner DSC or signing readiness.",
+        "Sending passwords or one-time codes through an enquiry."
+      ],
+      "fee": {
+        "starting": "₹2,600",
+        "note": "Published Focused professional fee for Form 11 filing. Plus is ₹3,700 for Form 8 filing. Complete is ₹5,000 and includes both filings. Government and additional filing fees are extra unless expressly included. Scope is confirmed upfront."
+      },
+      "cardTitle": "LLP Annual Filing Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering Form 11 and Form 8 records, partner and contribution checks, and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the LLP annual filing checklist PDF",
+      "downloadLabel": "Download Instant Professionals LLP Annual Filing Checklist PDF",
+      "glance": {
+        "applicability": "LLPs preparing Form 11 and Form 8 for the relevant financial year.",
+        "portal": "Ministry of Corporate Affairs: mca.gov.in",
+        "form": "Form 11 annual return and Form 8 statement of account and solvency."
+      },
+      "documentNotes": [
+        "Keep LLPIN, incorporation details, master data, LLP agreement with amendments, partner and designated-partner details, and signing arrangements.",
+        "Reconcile agreed and received contributions, year-end accounts, earlier Form 11 and Form 8 acknowledgements, pending years and notices."
+      ],
+      "doubleCheck": [
+        "Both Form 11 and Form 8 are identified; filing one does not replace the other.",
+        "Contribution differences are reconciled.",
+        "Designated-partner DSC or signing readiness is confirmed.",
+        "Multiple pending years are not assumed to sit inside one package."
+      ],
+      "nextSteps": [
+        "Retain MCA acknowledgements.",
+        "Check portal status.",
+        "Treat bookkeeping, audit, income-tax returns and event-based changes as separate unless quoted.",
+        "Review current deadlines and additional fees for the LLP's circumstances."
+      ]
+    },
+    {
+      "page": "opc-annual-filing.html",
+      "slug": "OPC-Annual-Filing",
+      "idPrefix": "opc-annual-checklist",
+      "shortName": "OPC Annual Filing",
+      "headerLabel": "ALL-INDIA OPC ANNUAL FILING",
+      "kicker": "PAN-INDIA ONE PERSON COMPANY FILING",
+      "title": "OPC Annual Filing Checklist",
+      "positioning": "Instant Professionals supports annual financial-statement, return and related compliance filing for One Person Companies across India.",
+      "whoNeeds": "One Person Companies use this list to prepare annual ROC filings. Identify the financial year, company status and any pending filings before confirming the work.",
+      "rules": [
+        "For OPC annual returns from FY 2020-21 onward, the prescribed form is MGT-7A.",
+        "Confirm the applicable financial-statement form and other filings for the relevant year and facts.",
+        "Income-tax return filing is a separate workstream unless a published package expressly includes it.",
+        "Additional proceedings, earlier-year work and work beyond stated package limits require a confirmed quote.",
+        "Government fees and other exclusions remain additional unless a written quote includes them."
+      ],
+      "rulesNote": "Use the MCA portal and the annual-return amendment that prescribed MGT-7A for OPCs. Applicable law and live forms prevail.",
+      "documents": [
+        "Incorporation details, CIN, constitutional documents and current capital information",
+        "Member and director details and changes during the reporting period",
+        "Financial statements, accounting records and auditor information",
+        "Signed reports, resolutions and supporting records requested for the filing",
+        "Earlier filing acknowledgements, pending queries and a list of missing records",
+        "Director KYC status, where a selected package includes KYC review"
+      ],
+      "steps": [
+        "Confirm the OPC, financial year, pending filings and package limits.",
+        "Gather financial statements, member and director records, and auditor information.",
+        "Prepare AOC-4, MGT-7A and related listed filings for the agreed scope.",
+        "Review signed reports and resolutions before authorising submission.",
+        "Retain acknowledgements and track MCA status. Handle income-tax filing separately unless the package includes it."
+      ],
+      "pitfalls": [
+        "Using MGT-7 instead of MGT-7A for an OPC annual return from FY 2020-21 onward.",
+        "Starting filing before financial statements and auditor records are ready.",
+        "Assuming the Focused package includes bookkeeping or income-tax return filing.",
+        "Leaving earlier pending years or notices undisclosed.",
+        "Sending passwords or one-time codes through an enquiry."
+      ],
+      "fee": {
+        "starting": "₹4,200",
+        "note": "Published Focused professional fee for OPC annual filings within the listed authorised-capital and turnover limits, including AOC-4, MGT-7A and ADT-1 support items shown on the service page. Plus is ₹16,200 and Complete is ₹26,200, with the bookkeeping and income-tax inclusions stated on that page. Scope is confirmed upfront."
+      },
+      "cardTitle": "OPC Annual Filing Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering OPC annual-filing records, MGT-7A notes and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the OPC annual filing checklist PDF",
+      "downloadLabel": "Download Instant Professionals OPC Annual Filing Checklist PDF",
+      "glance": {
+        "applicability": "One Person Companies preparing annual ROC filings for the relevant year.",
+        "portal": "Ministry of Corporate Affairs: mca.gov.in",
+        "form": "AOC-4 financial statements and MGT-7A annual return for OPCs from FY 2020-21 onward."
+      },
+      "documentNotes": [
+        "Keep CIN, constitutional documents, capital information, member and director details, financial statements, auditor information, signed reports and resolutions.",
+        "For OPC annual returns from FY 2020-21 onward, the prescribed form is MGT-7A. Confirm the applicable financial-statement form for the year."
+      ],
+      "doubleCheck": [
+        "MGT-7A is used for the OPC annual return from FY 2020-21 onward.",
+        "Financial statements and auditor records are ready.",
+        "The Focused package is not assumed to include bookkeeping or income-tax filing.",
+        "Earlier pending years or notices are disclosed."
+      ],
+      "nextSteps": [
+        "Retain MCA acknowledgements.",
+        "Track portal status.",
+        "Handle income-tax filing separately unless the selected package includes it.",
+        "Quote earlier-year work and work beyond package limits separately."
+      ]
+    }
+  ]
+}
