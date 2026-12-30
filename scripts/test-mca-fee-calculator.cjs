@@ -36,6 +36,30 @@ assert.equal(aocRelaxed.dueDate, '30/10/2026');
 assert.equal(aocRelaxed.normalFee, 300);
 assert.equal(aocRelaxed.additionalFee, 0);
 assert.equal(aocRelaxed.totalFee, 300);
+assert.match(aocRelaxed.explanation, /General Circular 07\/2026/);
+assert.match(aocRelaxed.explanation, /31\/01\/2027/);
+
+const aocRelaxedEnd = calc.calculate({
+  entityType: 'with_share_capital',
+  form: 'AOC-4',
+  capital: 100000,
+  fy: '2025-26',
+  agmDate: '2026-09-30',
+  filingDate: '2027-01-31'
+});
+assert.equal(aocRelaxedEnd.ok, true);
+assert.equal(aocRelaxedEnd.additionalFee, 0);
+assert.equal(aocRelaxedEnd.totalFee, 300);
+
+const aocXbrlRelaxed = calc.calculate({
+  entityType: 'with_share_capital',
+  form: 'AOC-4 XBRL',
+  capital: 100000,
+  fy: '2025-26',
+  agmDate: '2026-09-30',
+  filingDate: '2027-01-10'
+});
+assert.equal(aocXbrlRelaxed.additionalFee, 0);
 
 const aocLate = calc.calculate({
   entityType: 'with_share_capital',
@@ -43,11 +67,12 @@ const aocLate = calc.calculate({
   capital: 100000,
   fy: '2025-26',
   agmDate: '2026-09-30',
-  filingDate: '2027-01-10'
+  filingDate: '2027-02-01'
 });
-assert.equal(aocLate.daysOfDelay, 72);
-assert.equal(aocLate.additionalFee, 7200);
-assert.equal(aocLate.totalFee, 7500);
+assert.equal(aocLate.daysOfDelay, 94);
+assert.equal(aocLate.additionalFee, 9400);
+assert.equal(aocLate.totalFee, 9700);
+assert.match(aocLate.explanation, /counted from the original due date/);
 
 const mgtRelaxed = calc.calculate({
   entityType: 'with_share_capital',
