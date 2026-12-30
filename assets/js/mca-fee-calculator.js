@@ -2,7 +2,7 @@
   "use strict";
 
   var WHATSAPP = "918209785294";
-  var CHECKED_ON = "29 December 2026";
+  var CHECKED_ON = "30 December 2026";
 
   var AOC4_FORMS = {
     "AOC-4": true,
@@ -261,12 +261,15 @@
       var relaxation = "";
       var fy = String(input.fy || "");
       if (fy === "2025-26" && delay > 0) {
-        var relaxedEnd = AOC4_FORMS[form] ? parseDate("2026-12-31") : parseDate("2027-01-31");
+        var relaxedEnd = parseDate("2027-01-31");
+        var circular = AOC4_FORMS[form]
+          ? "MCA General Circular 07/2026 dated 30 December 2026, in continuation of General Circular 05/2026,"
+          : "MCA General Circular 05/2026";
         if (filingDate.getTime() <= relaxedEnd.getTime()) {
           additional = 0;
-          relaxation = " MCA General Circular 05/2026 allows this FY 2025-26 form to be filed without additional fee up to " + formatDate(relaxedEnd) + ". The normal fee is still payable.";
+          relaxation = " " + circular + " allows this FY 2025-26 form to be filed without additional fee up to " + formatDate(relaxedEnd) + ". The normal fee is still payable.";
         } else {
-          relaxation = " The form was filed after the General Circular 05/2026 date, so the Rs 100 per day additional fee is counted from the original due date, not from the relaxed date.";
+          relaxation = " The form was filed after the " + (AOC4_FORMS[form] ? "General Circular 07/2026" : "General Circular 05/2026") + " date, so the Rs 100 per day additional fee is counted from the original due date, not from the relaxed date.";
         }
       } else if (delay > 0) {
         relaxation = " Additional fee is Rs 100 per day of delay, with no upper cap, counted from the original due date.";
