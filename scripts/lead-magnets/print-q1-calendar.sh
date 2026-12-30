@@ -7,15 +7,34 @@ TMP="$(mktemp --suffix=.pdf)"
 cleanup() { rm -f "$TMP"; }
 trap cleanup EXIT
 
-# Headless Chrome can hang after writing the PDF, so a timeout is expected.
-# Validate the newly rendered file, never a previously committed download.
-set +e
-timeout 25 google-chrome --headless=new --disable-gpu --no-pdf-header-footer --print-to-pdf="$TMP" "file://$SRC"
-status=$?
-set -e
+SRC="$SRC" OUT_PDF="$TMP" ROOT="$ROOT" node --input-type=module <<'JS'
+import { createRequire } from 'node:module';
+import { pathToFileURL } from 'node:url';
+
+const require = createRequire(process.env.ROOT + '/scripts/live-checks/package.json');
+const { chromium } = require('@playwright/test');
+
+const src = pathToFileURL(process.env.SRC).href;
+const out = process.env.OUT_PDF;
+const browser = await chromium.launch();
+try {
+  const page = await browser.newPage();
+  await page.goto(src, { waitUntil: 'networkidle' });
+  await page.emulateMedia({ media: 'print' });
+  await page.evaluate(() => document.fonts.ready);
+  await page.pdf({
+    path: out,
+    printBackground: true,
+    preferCSSPageSize: true,
+    format: 'A4',
+  });
+} finally {
+  await browser.close();
+}
+JS
 
 if [[ ! -s "$TMP" ]]; then
-  echo "PDF render failed (exit $status) and produced no new file." >&2
+  echo "PDF render failed and produced no new file." >&2
   exit 1
 fi
 

@@ -1,146 +1,302 @@
-<!doctype html>
-<html lang="en-IN">
-<head>
-  <meta charset="utf-8">
-  <title>Q1 2027 India Business Compliance Calendar | Instant Professionals</title>
-  <link rel="stylesheet" href="q1-calendar-print.css">
-</head>
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Q1 2027 India Business Compliance Calendar | Instant Professionals</title>
+<style>
+@font-face{font-family:Montserrat;src:url("fonts/Montserrat-Regular.ttf") format("truetype");font-weight:400;font-style:normal;font-display:block}
+@font-face{font-family:Montserrat;src:url("fonts/Montserrat-Medium.ttf") format("truetype");font-weight:500;font-style:normal;font-display:block}
+@font-face{font-family:Montserrat;src:url("fonts/Montserrat-SemiBold.ttf") format("truetype");font-weight:600;font-style:normal;font-display:block}
+@font-face{font-family:Montserrat;src:url("fonts/Montserrat-Bold.ttf") format("truetype");font-weight:700;font-style:normal;font-display:block}
+@font-face{font-family:Montserrat;src:url("fonts/Montserrat-ExtraBold.ttf") format("truetype");font-weight:800;font-style:normal;font-display:block}
+:root{--navy:#071B3F;--royal:#123E8A;--blue:#1D5BBF;--green:#25A448;--green-d:#176B35;--mint:#E8F6EC;--ice:#F1F6FB;--line:#D6E2EE;--ink:#0F2347;--muted:#4A5B78}
+*{box-sizing:border-box;margin:0;padding:0}
+@page{size:A4;margin:0}
+html,body{background:#fff}
+body{font-family:Montserrat,sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-font-smoothing:antialiased}
+.page{width:210mm;height:297mm;position:relative;overflow:hidden;page-break-after:always;background:#fff}
+.page:last-child{page-break-after:auto}
+
+/* ---------- cover ---------- */
+.cover{background:var(--navy);color:#fff;display:flex;flex-direction:column}
+.cover .grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:12mm 12mm}
+.cover .glow{position:absolute;width:150mm;height:150mm;border-radius:50%;right:-55mm;top:-60mm;background:radial-gradient(circle,rgba(37,164,72,.30),rgba(37,164,72,0) 68%)}
+.cover .glow2{position:absolute;width:130mm;height:130mm;border-radius:50%;left:-60mm;bottom:20mm;background:radial-gradient(circle,rgba(29,91,191,.38),rgba(29,91,191,0) 68%)}
+.cover .inner{position:relative;z-index:2;padding:16mm 16mm 0;display:flex;flex-direction:column;flex:1}
+.cover-top{display:flex;justify-content:space-between;align-items:center}
+.cover-top img{height:17mm;width:auto}
+.edition{font-size:8.5pt;font-weight:600;letter-spacing:.12em;color:#D6E2EE;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:2mm 4mm}
+.kicker{margin-top:22mm;display:inline-flex;align-self:flex-start;align-items:center;gap:2.5mm;font-size:9pt;font-weight:700;letter-spacing:.18em;color:#6EE79A;text-transform:uppercase}
+.kicker i{width:2.6mm;height:2.6mm;border-radius:50%;background:var(--green);display:inline-block}
+.cover h1{margin-top:6mm;font-size:35pt;line-height:1.08;font-weight:800;letter-spacing:-.015em}
+.cover h1 span{color:#6EE79A;display:block}
+.cover .sub{margin-top:6mm;font-size:12.5pt;line-height:1.5;color:#D6E2EE;max-width:150mm;font-weight:500}
+.cover .by{margin-top:5mm;font-size:10.5pt;color:#fff;font-weight:600}
+.cover .by b{color:#6EE79A;font-weight:700}
+
+.alert{margin-top:13mm;background:#fff;color:var(--navy);border-radius:4mm;padding:7mm 7mm 6mm;position:relative;overflow:hidden}
+.alert:before{content:"";position:absolute;left:0;top:0;bottom:0;width:2.4mm;background:var(--green)}
+.alert .tag{display:inline-flex;align-items:center;gap:2mm;font-size:8pt;font-weight:800;letter-spacing:.16em;color:var(--green-d);text-transform:uppercase}
+.alert h2{margin-top:2mm;font-size:15.5pt;font-weight:800;letter-spacing:-.01em}
+.dl{display:flex;gap:4mm;margin-top:5mm}
+.dl .card{flex:1;border:1px solid var(--line);border-radius:3mm;padding:4.5mm 5mm;background:var(--ice)}
+.dl .card.hot{background:var(--navy);border-color:var(--navy);color:#fff}
+.dl .lbl{font-size:8pt;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--royal)}
+.dl .hot .lbl{color:#6EE79A}
+.dl .form{font-size:17pt;font-weight:800;margin-top:1.5mm;line-height:1.1}
+.dl .date{font-size:12pt;font-weight:700;margin-top:1.5mm;color:var(--green-d)}
+.dl .hot .date{color:#6EE79A}
+.dl .what{font-size:8.5pt;margin-top:1.5mm;color:var(--muted);font-weight:500}
+.dl .hot .what{color:#D6E2EE}
+.fee{margin-top:4.5mm;display:flex;gap:3.5mm;align-items:flex-start;background:var(--mint);border-radius:2.5mm;padding:3.5mm 4.5mm}
+.fee .amt{font-size:13pt;font-weight:800;color:var(--green-d);white-space:nowrap;line-height:1.2}
+.fee p{font-size:8.6pt;line-height:1.45;color:var(--ink);font-weight:500}
+
+.inside{margin-top:11mm}
+.inside h3{font-size:8.5pt;letter-spacing:.18em;text-transform:uppercase;color:#9FB3D1;font-weight:700}
+.inside ol{list-style:none;margin-top:4mm;display:grid;grid-template-columns:1fr 1fr 1fr;gap:4mm}
+.inside li{border-top:1.5px solid rgba(110,231,154,.55);padding-top:3mm}
+.inside li b{display:block;font-size:9.5pt;font-weight:700;color:#fff}
+.inside li span{display:block;margin-top:1mm;font-size:8.3pt;line-height:1.4;color:#C5D3E8;font-weight:500}
+.cover-foot{position:relative;z-index:2;margin-top:auto;border-top:1px solid rgba(255,255,255,.16);padding:5mm 16mm 7mm;display:flex;justify-content:space-between;align-items:center;font-size:9pt;font-weight:600;color:#D6E2EE}
+.cover-foot b{color:#fff}
+
+/* ---------- inner pages ---------- */
+.hdr{display:flex;justify-content:space-between;align-items:center;padding:7mm 15mm 4mm;border-bottom:0.4mm solid var(--line)}
+.hdr img{height:10mm;width:auto}
+.hdr .meta{text-align:right;font-size:8pt;font-weight:600;color:var(--muted);letter-spacing:.04em}
+.hdr .meta b{display:block;color:var(--navy);font-size:8.5pt;letter-spacing:.1em;text-transform:uppercase}
+.body{padding:5.5mm 15mm 0}
+.sec-kicker{display:inline-flex;align-items:center;gap:2mm;font-size:8pt;font-weight:800;letter-spacing:.16em;color:var(--green-d);text-transform:uppercase}
+.sec-kicker i{width:2.2mm;height:2.2mm;border-radius:50%;background:var(--green);display:inline-block}
+h2.title{margin-top:2mm;font-size:20pt;font-weight:800;color:var(--navy);letter-spacing:-.015em;line-height:1.15}
+.lead{margin-top:2.5mm;font-size:9.3pt;line-height:1.5;color:var(--muted);font-weight:500}
+
+.month{margin-top:4.5mm;display:flex;align-items:center;gap:3mm}
+.month .m{background:var(--navy);color:#fff;font-size:10.5pt;font-weight:800;padding:1.8mm 4mm;border-radius:2mm;letter-spacing:.02em}
+.month .m.g{background:var(--green-d)}
+.month .line{flex:1;height:0.4mm;background:var(--line)}
+.month .note{font-size:8pt;color:var(--muted);font-weight:600}
+
+table{width:100%;border-collapse:separate;border-spacing:0;margin-top:3mm;font-size:8.7pt}
+thead th{background:var(--royal);color:#fff;text-align:left;font-weight:700;font-size:7.8pt;letter-spacing:.1em;text-transform:uppercase;padding:2.3mm 3.2mm}
+thead th:first-child{border-radius:2mm 0 0 0}
+thead th:last-child{border-radius:0 2mm 0 0}
+tbody td{padding:1.45mm 3.2mm;border-bottom:0.3mm solid var(--line);vertical-align:top;line-height:1.35;font-weight:500}
+tbody tr:nth-child(even) td{background:var(--ice)}
+tbody tr:last-child td{border-bottom:0.5mm solid var(--royal)}
+td.d{white-space:nowrap;font-weight:800;color:var(--navy);width:27mm}
+td.c{font-weight:700;color:var(--ink);width:78mm}
+td.w{color:var(--muted)}
+tr.key td{background:var(--mint)!important}
+tr.key td.d{color:var(--green-d)}
+.pill{display:inline-block;font-size:6.8pt;font-weight:800;letter-spacing:.08em;padding:0.4mm 1.6mm;border-radius:999px;background:var(--green);color:#fff;vertical-align:1px;margin-left:1.5mm;text-transform:uppercase}
+
+.disc{margin-top:2.8mm;border:0.35mm solid var(--line);border-left:1.6mm solid var(--blue);border-radius:2mm;padding:2.6mm 4mm;background:#fff}
+.disc b{font-size:8pt;letter-spacing:.12em;text-transform:uppercase;color:var(--royal);display:block;margin-bottom:1mm}
+.disc p{font-size:8pt;line-height:1.4;color:var(--muted);font-weight:500}
+.forms{margin-top:2.5mm;font-size:7.8pt;line-height:1.45;color:var(--muted);font-weight:500}
+.forms b{color:var(--navy)}
+
+.ftr{position:absolute;left:15mm;right:15mm;bottom:5.5mm;border-top:0.35mm solid var(--line);padding-top:2.5mm;display:flex;justify-content:space-between;font-size:7.8pt;font-weight:600;color:var(--muted)}
+.ftr b{color:var(--navy)}
+
+/* ---------- page 3 ---------- */
+.ye{display:flex;gap:4mm;margin-top:4.5mm}
+.ye .c{flex:1;border-radius:3mm;padding:3.8mm 4.5mm 3.6mm;background:var(--ice);border:0.35mm solid var(--line)}
+.ye .c.n{background:var(--navy);border-color:var(--navy);color:#fff}
+.ye .c.g{background:var(--green-d);border-color:var(--green-d);color:#fff}
+.ye .k{font-size:7.5pt;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--royal)}
+.ye .n .k,.ye .g .k{color:#BFF0CC}
+.ye .big{font-size:15pt;font-weight:800;margin-top:1.5mm;color:var(--navy);line-height:1.1}
+.ye .n .big,.ye .g .big{color:#fff}
+.ye p{font-size:8pt;line-height:1.42;margin-top:1.8mm;color:var(--muted);font-weight:500}
+.ye .n p,.ye .g p{color:#E3ECF7}
+
+.checks{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4mm;margin-top:4mm}
+.chk{border:0.35mm solid var(--line);border-radius:3mm;overflow:hidden}
+.chk h4{background:var(--navy);color:#fff;font-size:9.5pt;font-weight:800;padding:3mm 4mm}
+.chk h4.g{background:var(--green-d)}
+.chk h4.b{background:var(--royal)}
+.chk ul{list-style:none;padding:2.8mm 4mm 3mm}
+.chk li{position:relative;padding-left:6mm;font-size:8pt;line-height:1.35;font-weight:500;color:var(--ink);margin-bottom:1.6mm}
+.chk li:last-child{margin-bottom:0}
+.chk li:before{content:"";position:absolute;left:0;top:0.3mm;width:3.6mm;height:3.6mm;border:0.45mm solid var(--green);border-radius:0.8mm;background:#fff}
+.small{margin-top:2.5mm;font-size:7.6pt;line-height:1.45;color:var(--muted);font-weight:500}
+
+/* ---------- page 4 ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:3.5mm;margin-top:4.5mm}
+.step{background:var(--ice);border-radius:3mm;padding:4mm 4mm 4mm;border-top:1.4mm solid var(--green)}
+.step .n{font-size:8pt;font-weight:800;color:var(--green-d);letter-spacing:.12em}
+.step b{display:block;font-size:9.6pt;font-weight:800;color:var(--navy);margin-top:1.2mm}
+.step p{font-size:7.9pt;line-height:1.42;color:var(--muted);margin-top:1.4mm;font-weight:500}
+.trust{display:flex;gap:3mm;margin-top:4mm;flex-wrap:wrap}
+.trust span{font-size:8pt;font-weight:700;color:var(--navy);background:var(--mint);border-radius:999px;padding:1.4mm 3.4mm}
+
+.pkgs{display:grid;grid-template-columns:repeat(3,1fr);gap:4mm;margin-top:4.5mm}
+.pkg{border:0.4mm solid var(--line);border-radius:3mm;padding:5mm 5mm 4.5mm;position:relative}
+.pkg .svc{font-size:9.5pt;font-weight:800;color:var(--navy);line-height:1.25;min-height:9mm}
+.pkg .from{font-size:7.5pt;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:2.5mm}
+.pkg .price{font-size:21pt;font-weight:800;color:var(--green-d);line-height:1.05;margin-top:0.5mm}
+.pkg .q{font-size:8pt;line-height:1.45;color:var(--ink);margin-top:2.5mm;font-weight:500}
+.pkg .x{font-size:7.6pt;line-height:1.4;color:var(--muted);margin-top:2mm;font-weight:600;border-top:0.3mm solid var(--line);padding-top:2mm}
+
+.contact{margin-top:7mm;background:var(--navy);border-radius:4mm;color:#fff;padding:7mm 8mm;display:flex;gap:8mm;align-items:center;position:relative;overflow:hidden}
+.contact:after{content:"";position:absolute;right:-25mm;top:-30mm;width:80mm;height:80mm;border-radius:50%;background:radial-gradient(circle,rgba(37,164,72,.35),rgba(37,164,72,0) 70%)}
+.contact .l{flex:1.15;position:relative;z-index:1}
+.contact h3{font-size:16pt;font-weight:800;line-height:1.2}
+.contact h3 span{color:#6EE79A}
+.contact .l p{margin-top:2.5mm;font-size:8.8pt;line-height:1.5;color:#D6E2EE;font-weight:500}
+.contact .r{flex:1;position:relative;z-index:1;display:flex;flex-direction:column;gap:2.6mm}
+.ci{display:flex;flex-direction:column;border-left:1mm solid var(--green);padding-left:3.5mm}
+.ci .k{font-size:7.2pt;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#6EE79A}
+.ci .v{font-size:11pt;font-weight:700;color:#fff;margin-top:0.4mm}
+.ci .v small{font-size:8pt;color:#C5D3E8;font-weight:600}
+.legal{margin-top:5mm;font-size:7.4pt;line-height:1.5;color:var(--muted);font-weight:500}
+#page-jan-feb tbody td{padding-top:1.05mm;padding-bottom:1.05mm;line-height:1.3}
+#page-jan-feb .month{margin-top:3.5mm}
+#page-jan-feb .disc{margin-top:2.5mm;padding-top:2mm;padding-bottom:2mm}
+#page-mar tbody td{padding-top:1mm;padding-bottom:1mm}
+#page-mar .month{margin-top:3.5mm}
+</style></head>
 <body>
-  <section class="page">
-    <div class="topbar">
-      <div class="brand">
-        <span class="logo-pill"><img src="../../assets/img/logo-192.png" alt="Instant Professionals logo"></span>
-        <div class="brand-name">INSTANT PROFESSIONALS<small>Q1 2027 COMPLIANCE CALENDAR</small></div>
-      </div>
-      <span class="kicker">FREE COMPLIANCE GUIDE • PAGE 1 OF 4</span>
-    </div>
-    <div class="hero">
-      <span class="kicker">JANUARY – MARCH 2027</span>
-      <h1>Q1 2027 India Business<br><span class="accent">Compliance Calendar</span></h1>
-      <p class="lead">Statutory due dates for GST, TDS/TCS, PF/ESI, ROC annual filings and year-end tax, laid out month by month for founders, MSMEs and finance teams.</p>
-      <p>Prepared by Instant Professionals · <a href="https://www.instantprofessionals.in/">www.instantprofessionals.in</a></p>
-    </div>
-    <h2>FY 2025-26 ROC filings — both due 31 January 2027</h2>
-    <div class="grid-2">
-      <div class="card green">
-        <h3>Financial statements</h3>
-        <span class="date">AOC-4 and variants</span>
-        <p>Form AOC-4, AOC-4 CFS, AOC-4 XBRL, AOC-4 NBFC (Ind AS) and AOC-4 CFS NBFC (Ind AS) for FY 2025-26 may be filed up to <strong>31 January 2027</strong> without additional fee under MCA General Circular No. 07/2026 dated 30 December 2026.</p>
-      </div>
-      <div class="card green">
-        <h3>Annual return</h3>
-        <span class="date">MGT-7 / MGT-7A</span>
-        <p>MGT-7 / MGT-7A for FY 2025-26 may be filed up to <strong>31 January 2027</strong> without additional fee under MCA General Circular No. 05/2026. OPCs and small companies use MGT-7A where applicable.</p>
-      </div>
-    </div>
-    <div class="note">After 31 January 2027, MCA charges ₹100 per day additional fee per form, with no cap, counted from the original statutory due date. These circulars do not extend AGM timelines. Confirm any later MCA notification before relying on these dates.</div>
-    <h2>Inside this calendar</h2>
-    <div class="grid-3">
-      <div class="card">
-        <h3>January &amp; February 2027</h3>
-        <p>GST, QRMP/IFF, TDS/TCS, PF/ESI and ROC due dates in scannable tables.</p>
-      </div>
-      <div class="card">
-        <h3>March 2027 &amp; year-end</h3>
-        <p>Advance tax, FY close, GST LUT for FY 2027-28 and document checklists.</p>
-      </div>
-      <div class="card">
-        <h3>How we help</h3>
-        <p>Our review-led process, starting packages and direct contact details.</p>
-      </div>
-    </div>
-    <p class="disclaimer">This calendar is general information for planning. Official portals and later notifications prevail. Instant Professionals does not guarantee a filing date or MCA acceptance.</p>
-    <div class="footer"><span><a href="https://www.instantprofessionals.in/">www.instantprofessionals.in</a> • Company, GST, ROC, FSSAI &amp; Trademark</span><span>WhatsApp <a href="https://wa.me/918209785294">+91 82097 85294</a></span></div>
-  </section>
 
-  <section class="page">
-    <div class="topbar">
-      <div class="brand">
-        <span class="logo-pill"><img src="../../assets/img/logo-192.png" alt="Instant Professionals logo"></span>
-        <div class="brand-name">INSTANT PROFESSIONALS<small>STATUTORY DUE DATES</small></div>
-      </div>
-      <span class="kicker">Q1 2027 CALENDAR • PAGE 2 OF 4</span>
+<!-- ================= PAGE 1 ================= -->
+<section class="page cover">
+  <div class="grid"></div><div class="glow"></div><div class="glow2"></div>
+  <div class="inner">
+    <div class="cover-top">
+      <img src="../../assets/img/logo-192.png" alt="Instant Professionals">
+      <div class="edition">FREE COMPLIANCE GUIDE</div>
     </div>
-    <h1>January &amp; February 2027</h1>
-    <p>Key monthly and quarterly filings for businesses, employers and deductors. Highlighted rows are the quarter-closing and ROC deadlines most often missed.</p>
-    <div class="month"><strong>January 2027</strong><span>Closes the Oct–Dec 2026 quarter</span></div>
-    <table>
-      <thead><tr><th>Due date</th><th>Compliance</th><th>Who it applies to</th></tr></thead>
-      <tbody>
-        <tr><td>7 Jan</td><td>Deposit TDS / TCS deducted or collected in December 2026</td><td>All deductors and collectors</td></tr>
-        <tr><td>11 Jan</td><td>GSTR-1 for December 2026</td><td>Monthly GST filers</td></tr>
-        <tr><td>13 Jan</td><td>Quarterly GSTR-1 for October–December 2026</td><td>QRMP filers</td></tr>
-        <tr><td>15 Jan</td><td>PF and ESI contributions for December 2026 wages</td><td>Employers registered under EPF / ESIC</td></tr>
-        <tr><td>20 Jan</td><td>GSTR-3B for December 2026</td><td>Monthly GST filers</td></tr>
-        <tr><td>22 / 24 Jan</td><td>Quarterly GSTR-3B for October–December 2026</td><td>QRMP filers: 22 Jan (Group 1 states), 24 Jan (Group 2 states)</td></tr>
-        <tr class="hl"><td>31 Jan</td><td>Q3 TDS returns and TCS statement for October–December 2026</td><td>All deductors and collectors. Forms 138, 140, 144 and 143</td></tr>
-        <tr class="hl"><td>31 Jan</td><td>AOC-4, AOC-4 CFS, AOC-4 XBRL, AOC-4 NBFC (Ind AS) and AOC-4 CFS NBFC (Ind AS) for FY 2025-26</td><td>Companies; MCA General Circular 07/2026. ₹100/day additional fee per form after this date</td></tr>
-        <tr class="hl"><td>31 Jan</td><td>MGT-7 / MGT-7A annual return for FY 2025-26</td><td>Companies; MCA General Circular 05/2026. ₹100/day additional fee per form after this date</td></tr>
-      </tbody>
-    </table>
-    <div class="month"><strong>February 2027</strong><span>TDS certificates for Q3 are issued</span></div>
-    <table>
-      <thead><tr><th>Due date</th><th>Compliance</th><th>Who it applies to</th></tr></thead>
-      <tbody>
-        <tr><td>7 Feb</td><td>Deposit TDS / TCS deducted or collected in January 2027</td><td>All deductors and collectors</td></tr>
-        <tr><td>11 Feb</td><td>GSTR-1 for January 2027</td><td>Monthly GST filers</td></tr>
-        <tr><td>13 Feb</td><td>IFF (Invoice Furnishing Facility) for January 2027, optional</td><td>QRMP filers</td></tr>
-        <tr><td>15 Feb</td><td>PF and ESI contributions for January 2027 wages</td><td>Employers registered under EPF / ESIC</td></tr>
-        <tr class="hl"><td>15 Feb</td><td>Issue TDS / TCS certificates for October–December 2026</td><td>Deductors and collectors, issued to payees. Forms 131 (TDS) and 133 (TCS)</td></tr>
-        <tr><td>20 Feb</td><td>GSTR-3B for January 2027</td><td>Monthly GST filers</td></tr>
-        <tr><td>25 Feb</td><td>PMT-06 tax payment for January 2027</td><td>QRMP filers</td></tr>
-      </tbody>
-    </table>
-    <p>New TDS form numbers (Income-tax Act, 2025): quarterly TDS returns are Forms 138, 140 and 144; the TCS statement is Form 143; Q3 certificates are Forms 131 (TDS) and 133 (TCS). These replace Forms 24Q, 26Q, 27Q, 27EQ, 16A and 27D.</p>
-    <div class="note">Dates are as notified through 30 December 2026. CBIC, GSTN, CBDT, EPFO, ESIC and MCA extend due dates from time to time, and a due date on a Sunday or holiday does not move automatically. Confirm the current date on the official portal, or ask us, before filing.</div>
-    <div class="footer"><span>Instant Professionals · <a href="https://www.instantprofessionals.in/">www.instantprofessionals.in</a></span><span>Page 2 of 4</span></div>
-  </section>
+    <div class="kicker"><i></i>January – March 2027</div>
+    <h1>Q1 2027 India Business<span>Compliance Calendar</span></h1>
+    <p class="sub">Statutory due dates for GST, TDS/TCS, PF/ESI, ROC annual filings and year-end tax, laid out month by month for founders, MSMEs and finance teams.</p>
+    <p class="by">Prepared by <b>Instant Professionals</b> · instantprofessionals.in</p>
 
-  <section class="page">
-    <div class="topbar">
-      <div class="brand">
-        <span class="logo-pill"><img src="../../assets/img/logo-192.png" alt="Instant Professionals logo"></span>
-        <div class="brand-name">INSTANT PROFESSIONALS<small>YEAR-END &amp; READINESS</small></div>
+    <div class="alert">
+      <div class="tag">● Immediate priority · FY 2025-26 ROC filings</div>
+      <h2>Two ROC deadlines to act on now</h2>
+      <div class="dl">
+        <div class="card hot">
+          <div class="lbl">Financial statements</div>
+          <div class="form">AOC-4</div>
+          <div class="date">Due 31 January 2027</div>
+          <div class="what">Extended FY 2025-26 filing window</div>
+        </div>
+        <div class="card">
+          <div class="lbl">Annual return</div>
+          <div class="form">MGT-7 / MGT-7A</div>
+          <div class="date">Due 31 January 2027</div>
+          <div class="what">OPCs and small companies use MGT-7A where applicable</div>
+        </div>
       </div>
-      <span class="kicker">Q1 2027 CALENDAR • PAGE 3 OF 4</span>
-    </div>
-    <h1>March 2027 &amp; FY 2027-28 readiness</h1>
-    <p>March closes the financial year. Use the dates below, then work through the checklists so April starts with clean records.</p>
-    <div class="grid-3">
-      <div class="card">
-        <h3>Advance tax</h3>
-        <span class="date">15 March 2027</span>
-        <p>Final instalment for tax year 2026-27: 100% of estimated tax, less earlier instalments. Presumptive taxpayers pay in full by this date.</p>
-      </div>
-      <div class="card">
-        <h3>Financial year ends</h3>
-        <span class="date">31 March 2027</span>
-        <p>Close books for FY 2026-27, reconcile GST and TDS records, and line up documents for FY 2027-28 filings.</p>
-      </div>
-      <div class="card green">
-        <h3>GST LUT renewal</h3>
-        <span class="date">Before 1 April 2027</span>
-        <p>Furnish the LUT (Form GST RFD-11) for FY 2027-28 before the first export or zero-rated supply of the new year. Most exporters file by 31 March.</p>
+      <div class="fee">
+        <div class="amt">₹100/day</div>
+        <p>MCA General Circulars 05/2026 and 07/2026 allow these FY 2025-26 filings without additional fees until the dates above. After the relaxed deadline, MCA charges ₹100 per day additional fee per form, with no cap, counted from the original statutory due date.</p>
       </div>
     </div>
-    <div class="month"><strong>March 2027</strong><span>Monthly filings continue as usual</span></div>
+
+    <div class="inside">
+      <h3>Inside this calendar</h3>
+      <ol>
+        <li><b>January &amp; February 2027</b><span>GST, QRMP/IFF, TDS/TCS, PF/ESI and ROC due dates in scannable tables.</span></li>
+        <li><b>March 2027 &amp; year-end</b><span>Advance tax, FY close, GST LUT for FY 2027-28 and document checklists.</span></li>
+        <li><b>How we help</b><span>Our review-led process, starting packages and direct contact details.</span></li>
+      </ol>
+    </div>
+  </div>
+  <div class="cover-foot">
+    <span><b>instantprofessionals.in</b> · Company, GST, ROC, FSSAI &amp; Trademark</span>
+    <span>WhatsApp +91 82097 85294</span>
+  </div>
+</section>
+
+<!-- ================= PAGE 2 ================= -->
+<section class="page" id="page-jan-feb">
+  <div class="hdr">
+    <img src="../../assets/img/logo-192.png" alt="Instant Professionals">
+    <div class="meta"><b>Q1 2027 Compliance Calendar</b>January – March 2027</div>
+  </div>
+  <div class="body">
+    <div class="sec-kicker"><i></i>Statutory due dates</div>
+    <h2 class="title">January &amp; February 2027</h2>
+    <p class="lead">Key monthly and quarterly filings for businesses, employers and deductors. Highlighted rows are the quarter-closing and ROC deadlines most often missed.</p>
+
+    <div class="month"><span class="m">January 2027</span><span class="line"></span><span class="note">Closes the Oct–Dec 2026 quarter</span></div>
     <table>
       <thead><tr><th>Due date</th><th>Compliance</th><th>Who it applies to</th></tr></thead>
       <tbody>
-        <tr><td>7 Mar</td><td>Deposit TDS / TCS deducted or collected in February 2027</td><td>All deductors and collectors</td></tr>
-        <tr><td>11 Mar</td><td>GSTR-1 for February 2027</td><td>Monthly GST filers</td></tr>
-        <tr><td>13 Mar</td><td>IFF for February 2027, optional</td><td>QRMP filers</td></tr>
-        <tr class="hl"><td>15 Mar</td><td>Final advance tax instalment; PF and ESI for February 2027</td><td>Taxpayers liable to advance tax; employers</td></tr>
-        <tr><td>20 Mar</td><td>GSTR-3B for February 2027</td><td>Monthly GST filers</td></tr>
-        <tr><td>25 Mar</td><td>PMT-06 tax payment for February 2027</td><td>QRMP filers</td></tr>
-        <tr class="hl"><td>31 Mar</td><td>FY 2026-27 ends; file GST LUT for FY 2027-28 (recommended)</td><td>All businesses; exporters and zero-rated suppliers</td></tr>
+        <tr><td class="d">7 Jan</td><td class="c">Deposit TDS / TCS deducted or collected in December 2026</td><td class="w">All deductors and collectors</td></tr>
+        <tr><td class="d">11 Jan</td><td class="c">GSTR-1 for December 2026</td><td class="w">Monthly GST filers</td></tr>
+        <tr><td class="d">13 Jan</td><td class="c">Quarterly GSTR-1 for October–December 2026</td><td class="w">QRMP filers</td></tr>
+        <tr><td class="d">15 Jan</td><td class="c">PF and ESI contributions for December 2026 wages</td><td class="w">Employers registered under EPF / ESIC</td></tr>
+        <tr><td class="d">20 Jan</td><td class="c">GSTR-3B for December 2026</td><td class="w">Monthly GST filers</td></tr>
+        <tr><td class="d">22 / 24 Jan</td><td class="c">Quarterly GSTR-3B for October–December 2026</td><td class="w">QRMP filers: 22 Jan (Group 1 states), 24 Jan (Group 2 states)</td></tr>
+        <tr class="key"><td class="d">31 Jan</td><td class="c">Q3 TDS returns and TCS statement for October–December 2026<span class="pill">Quarterly</span></td><td class="w">All deductors and collectors</td></tr>
+        <tr class="key"><td class="d">31 Jan</td><td class="c">AOC-4 and variants for FY 2025-26<span class="pill">ROC</span></td><td class="w">Companies; ₹100/day MCA additional fee per form after this date</td></tr>
+        <tr class="key"><td class="d">31 Jan</td><td class="c">MGT-7 / MGT-7A annual return for FY 2025-26<span class="pill">ROC</span></td><td class="w">Companies; ₹100/day MCA additional fee per form after this date</td></tr>
       </tbody>
     </table>
-    <div class="month"><strong>Documents ready</strong><span>Gather these before you engage us</span></div>
-    <div class="grid-3">
-      <div class="card">
-        <h3>GST</h3>
-        <ul class="check">
+
+    <div class="month"><span class="m g">February 2027</span><span class="line"></span><span class="note">TDS certificates for Q3 are issued</span></div>
+    <table>
+      <thead><tr><th>Due date</th><th>Compliance</th><th>Who it applies to</th></tr></thead>
+      <tbody>
+        <tr><td class="d">7 Feb</td><td class="c">Deposit TDS / TCS deducted or collected in January 2027</td><td class="w">All deductors and collectors</td></tr>
+        <tr><td class="d">11 Feb</td><td class="c">GSTR-1 for January 2027</td><td class="w">Monthly GST filers</td></tr>
+        <tr><td class="d">13 Feb</td><td class="c">IFF (Invoice Furnishing Facility) for January 2027, optional</td><td class="w">QRMP filers</td></tr>
+        <tr><td class="d">15 Feb</td><td class="c">PF and ESI contributions for January 2027 wages</td><td class="w">Employers registered under EPF / ESIC</td></tr>
+        <tr class="key"><td class="d">15 Feb</td><td class="c">Issue TDS / TCS certificates for October–December 2026<span class="pill">Certificates</span></td><td class="w">Deductors and collectors, issued to payees</td></tr>
+        <tr><td class="d">20 Feb</td><td class="c">GSTR-3B for January 2027</td><td class="w">Monthly GST filers</td></tr>
+        <tr><td class="d">25 Feb</td><td class="c">PMT-06 tax payment for January 2027</td><td class="w">QRMP filers</td></tr>
+      </tbody>
+    </table>
+
+    <p class="forms"><b>New TDS form numbers (Income-tax Act, 2025):</b> quarterly TDS returns are Forms 138, 140 and 144; the TCS statement is Form 143; Q3 certificates are Forms 131 (TDS) and 133 (TCS). These replace Forms 24Q, 26Q, 27Q, 27EQ, 16A and 27D.</p>
+
+    <div class="disc">
+      <b>Please verify before you file</b>
+      <p>Dates are as notified in December 2026. CBIC, GSTN, CBDT, EPFO, ESIC and MCA extend due dates from time to time, and a due date on a Sunday or holiday does not move automatically. Confirm the current date on the official portal, or ask us, before filing.</p>
+    </div>
+  </div>
+  <div class="ftr"><span><b>Instant Professionals</b> · instantprofessionals.in</span><span>Page 2 of 4</span></div>
+</section>
+
+<!-- ================= PAGE 3 ================= -->
+<section class="page" id="page-mar">
+  <div class="hdr">
+    <img src="../../assets/img/logo-192.png" alt="Instant Professionals">
+    <div class="meta"><b>Q1 2027 Compliance Calendar</b>January – March 2027</div>
+  </div>
+  <div class="body">
+    <div class="sec-kicker"><i></i>Year-end &amp; readiness</div>
+    <h2 class="title">March 2027 &amp; FY 2027-28 readiness</h2>
+    <p class="lead">March closes the financial year. Use the dates below, then work through the checklists so April starts with clean records.</p>
+
+    <div class="ye">
+      <div class="c n"><div class="k">Advance tax</div><div class="big">15 March 2027</div><p>Final instalment for tax year 2026-27: 100% of estimated tax, less earlier instalments. Presumptive taxpayers pay in full by this date.</p></div>
+      <div class="c"><div class="k">Financial year ends</div><div class="big">31 March 2027</div><p>Close books for FY 2026-27, reconcile GST and TDS records, and line up documents for FY 2027-28 filings.</p></div>
+      <div class="c g"><div class="k">GST LUT renewal</div><div class="big">Before 1 April 2027</div><p>Furnish the LUT (Form GST RFD-11) for FY 2027-28 before the first export or zero-rated supply of the new year. Most exporters file by 31 March.</p></div>
+    </div>
+
+    <div class="month"><span class="m">March 2027</span><span class="line"></span><span class="note">Monthly filings continue as usual</span></div>
+    <table>
+      <thead><tr><th>Due date</th><th>Compliance</th><th>Who it applies to</th></tr></thead>
+      <tbody>
+        <tr><td class="d">7 Mar</td><td class="c">Deposit TDS / TCS deducted or collected in February 2027</td><td class="w">All deductors and collectors</td></tr>
+        <tr><td class="d">11 Mar</td><td class="c">GSTR-1 for February 2027</td><td class="w">Monthly GST filers</td></tr>
+        <tr><td class="d">13 Mar</td><td class="c">IFF for February 2027, optional</td><td class="w">QRMP filers</td></tr>
+        <tr class="key"><td class="d">15 Mar</td><td class="c">Final advance tax instalment; PF and ESI for February 2027</td><td class="w">Taxpayers liable to advance tax; employers</td></tr>
+        <tr><td class="d">20 Mar</td><td class="c">GSTR-3B for February 2027</td><td class="w">Monthly GST filers</td></tr>
+        <tr><td class="d">25 Mar</td><td class="c">PMT-06 tax payment for February 2027</td><td class="w">QRMP filers</td></tr>
+        <tr class="key"><td class="d">31 Mar</td><td class="c">FY 2026-27 ends; file GST LUT for FY 2027-28 (recommended)</td><td class="w">All businesses; exporters and zero-rated suppliers</td></tr>
+      </tbody>
+    </table>
+
+    <div class="month"><span class="m g">Documents ready</span><span class="line"></span><span class="note">Gather these before you engage us</span></div>
+    <div class="checks">
+      <div class="chk">
+        <h4 class="b">GST</h4>
+        <ul>
           <li>GSTIN, portal login and authorised signatory details</li>
           <li>Sales and purchase invoices for the period</li>
           <li>Credit and debit notes; export or LUT documents, if any</li>
@@ -148,9 +304,9 @@
           <li>Previous return acknowledgements and tax challans</li>
         </ul>
       </div>
-      <div class="card">
-        <h3>ROC annual filing</h3>
-        <ul class="check">
+      <div class="chk">
+        <h4>ROC annual filing</h4>
+        <ul>
           <li>CIN and company master details</li>
           <li>Financial statements, board report and audit report</li>
           <li>Director, shareholder and meeting records</li>
@@ -158,9 +314,9 @@
           <li>Pending years, portal notices or changes in particulars</li>
         </ul>
       </div>
-      <div class="card">
-        <h3>FSSAI</h3>
-        <ul class="check">
+      <div class="chk">
+        <h4 class="g">FSSAI</h4>
+        <ul>
           <li>Business name, premises address and food activity</li>
           <li>Identity and address proof of the applicant</li>
           <li>Premises ownership or rent proof, and layout where required</li>
@@ -169,72 +325,70 @@
         </ul>
       </div>
     </div>
-    <p class="disclaimer">Checklists are a practical starting point, not a universal statutory list; the final set depends on your business, the filing and current portal requirements.</p>
-    <div class="footer"><span>Instant Professionals · <a href="https://www.instantprofessionals.in/">www.instantprofessionals.in</a></span><span>Page 3 of 4</span></div>
-  </section>
+    <p class="small">Checklists are a practical starting point, not a universal statutory list; the final set depends on your business, the filing and current portal requirements.</p>
+  </div>
+  <div class="ftr"><span><b>Instant Professionals</b> · instantprofessionals.in</span><span>Page 3 of 4</span></div>
+</section>
 
-  <section class="page">
-    <div class="topbar">
-      <div class="brand">
-        <span class="logo-pill"><img src="../../assets/img/logo-192.png" alt="Instant Professionals logo"></span>
-        <div class="brand-name">INSTANT PROFESSIONALS<small>YOUR COMPLIANCE PARTNER</small></div>
-      </div>
-      <span class="kicker">Q1 2027 CALENDAR • PAGE 4 OF 4</span>
+<!-- ================= PAGE 4 ================= -->
+<section class="page">
+  <div class="hdr">
+    <img src="../../assets/img/logo-192.png" alt="Instant Professionals">
+    <div class="meta"><b>Q1 2027 Compliance Calendar</b>January – March 2027</div>
+  </div>
+  <div class="body">
+    <div class="sec-kicker"><i></i>Your compliance partner</div>
+    <h2 class="title">How Instant Professionals helps</h2>
+    <p class="lead">Founded in 2018, Instant Professionals brings together Chartered Accountants, Company Secretaries, Cost and Management Accountants and legal professionals to support businesses across India with registrations, tax, ROC and licence compliance.</p>
+
+    <div class="steps">
+      <div class="step"><div class="n">01</div><b>Share your facts</b><p>Tell us the service, entity type and what is pending. WhatsApp is the quickest way to start.</p></div>
+      <div class="step"><div class="n">02</div><b>Professional review</b><p>Our CA/CS/CMA-led team reviews your records and identifies the forms and filings that apply.</p></div>
+      <div class="step"><div class="n">03</div><b>Scope confirmed first</b><p>You receive a written scope and quote, with professional fees and government charges shown separately.</p></div>
+      <div class="step"><div class="n">04</div><b>Prepare &amp; file</b><p>We prepare, coordinate signatures and file on the official portal, then share acknowledgements.</p></div>
     </div>
-    <h1>How Instant Professionals helps</h1>
-    <p>Founded in 2018, Instant Professionals brings together Chartered Accountants, Company Secretaries, Cost and Management Accountants and legal professionals to support businesses across India with registrations, tax, ROC and licence compliance.</p>
-    <div class="grid-4">
-      <div class="card">
-        <h3>01 Share your facts</h3>
-        <p>Tell us the service, entity type and what is pending. WhatsApp is the quickest way to start.</p>
+    <div class="trust"><span>Professional review</span><span>Scope confirmed first</span><span>Transparent pricing</span><span>Coordinated support across India</span></div>
+
+    <div class="month"><span class="m">Starting packages</span><span class="line"></span><span class="note">Professional fees; prices reviewed August 2026</span></div>
+    <div class="pkgs">
+      <div class="pkg">
+        <div class="svc">GST Registration</div>
+        <div class="from">From</div>
+        <div class="price">₹2,500</div>
+        <div class="q">Focused GST registration package.</div>
+        <div class="x">Government charges and GST extra unless included.</div>
       </div>
-      <div class="card">
-        <h3>02 Professional review</h3>
-        <p>Our CA/CS/CMA-led team reviews your records and identifies the forms and filings that apply.</p>
+      <div class="pkg">
+        <div class="svc">Private Limited Company Registration</div>
+        <div class="from">From</div>
+        <div class="price">₹9,999</div>
+        <div class="q">Focused private limited package, up to ₹1 lakh authorised capital.</div>
+        <div class="x">MCA fees and stamp duty extra.</div>
       </div>
-      <div class="card">
-        <h3>03 Scope confirmed first</h3>
-        <p>You receive a written scope and quote, with professional fees and government charges shown separately.</p>
-      </div>
-      <div class="card">
-        <h3>04 Prepare &amp; file</h3>
-        <p>We prepare, coordinate signatures and file on the official portal, then share acknowledgements.</p>
-      </div>
-    </div>
-    <h2>Starting packages</h2>
-    <p>Professional fees; prices reviewed August 2026. Government charges and GST extra unless included.</p>
-    <div class="grid-3">
-      <div class="card pkg">
-        <h3>GST Registration</h3>
-        <span class="amt">₹2,500</span>
-        <p>Focused GST registration package. Government charges and GST extra unless included.</p>
-      </div>
-      <div class="card pkg">
-        <h3>Private Limited Company Registration</h3>
-        <span class="amt">₹9,999</span>
-        <p>Focused private limited package, up to ₹1 lakh authorised capital. MCA fees and stamp duty extra.</p>
-      </div>
-      <div class="card pkg">
-        <h3>ROC Annual Filing</h3>
-        <span class="amt">₹4,200</span>
-        <p>Focused package for a company with ₹1 lakh authorised capital and turnover up to ₹20 lakh. Government charges and GST extra.</p>
+      <div class="pkg">
+        <div class="svc">ROC Annual Filing</div>
+        <div class="from">From</div>
+        <div class="price">₹4,200</div>
+        <div class="q">Focused package for a company with ₹1 lakh authorised capital and turnover up to ₹20 lakh.</div>
+        <div class="x">Government charges and GST extra.</div>
       </div>
     </div>
-    <div class="cta">
-      <div class="grid-2">
-        <div>
-          <h2>Need help meeting a deadline?</h2>
-          <p>Send us your company name or GSTIN and the filing you are worried about. We will confirm the applicable due date, the documents needed and a clear quote.</p>
-        </div>
-        <div>
-          <p>WhatsApp / call<br><a href="https://wa.me/918209785294">+91 82097 85294</a> · <a href="https://wa.me/918209785294">wa.me/918209785294</a></p>
-          <p>Email<br><a href="mailto:info@instantprofessionals.in">info@instantprofessionals.in</a></p>
-          <p>Website<br><a href="https://www.instantprofessionals.in/">https://www.instantprofessionals.in/</a></p>
-        </div>
+
+    <div class="contact">
+      <div class="l">
+        <h3>Need help meeting a <span>deadline?</span></h3>
+        <p>Send us your company name or GSTIN and the filing you are worried about. We will confirm the applicable due date, the documents needed and a clear quote.</p>
+      </div>
+      <div class="r">
+        <div class="ci"><span class="k">WhatsApp / Call</span><span class="v">+91 82097 85294 <small>· wa.me/918209785294</small></span></div>
+        <div class="ci"><span class="k">Email</span><span class="v">info@instantprofessionals.in</span></div>
+        <div class="ci"><span class="k">Website</span><span class="v">https://www.instantprofessionals.in/</span></div>
       </div>
     </div>
-    <p class="disclaimer">Disclaimer: This calendar is general information for planning and is not legal, tax or professional advice. Due dates, forms and fees can change through government notifications or extensions; the official portals and applicable law prevail. Package prices are starting professional fees for the scope described and may differ after review of your facts. Government fees, statutory charges, stamp duty, GST and third-party costs are additional unless a package expressly includes them. © 2026 Instant Professionals.</p>
-    <div class="footer"><span>Instant Professionals · <a href="https://www.instantprofessionals.in/">www.instantprofessionals.in</a></span><span>Page 4 of 4</span></div>
-  </section>
-</body>
-</html>
+
+    <p class="legal">Disclaimer: This calendar is general information for planning and is not legal, tax or professional advice. Due dates, forms and fees can change through government notifications or extensions; the official portals and applicable law prevail. Package prices are starting professional fees for the scope described and may differ after review of your facts. Government fees, statutory charges, stamp duty, GST and third-party costs are additional unless a package expressly includes them. © 2026 Instant Professionals.</p>
+  </div>
+  <div class="ftr"><span><b>Instant Professionals</b> · instantprofessionals.in</span><span>Page 4 of 4</span></div>
+</section>
+
+</body></html>
