@@ -534,3 +534,30 @@ test('homepage keeps the draft after a failed receipt and confirms one explicit 
   expect((await events(page)).filter(e=>e.name==='generate_lead')).toHaveLength(1);
   await noOverflow(page);
 });
+
+test('a slow receiver keeps one request pending beyond 45 seconds',async({page,isMobile})=>{
+  await page.goto(origin+'/');
+  const form=page.locator('.ip-home-form');
+  await page.clock.install();
+  await page.evaluate(()=>{
+    window.calls=0;
+    window.fetch=(_,opts)=>new Promise((resolve,reject)=>{
+      window.calls++;
+      opts.signal.addEventListener('abort',()=>reject(Error('aborted')));
+      window.finishReceipt=()=>resolve({ok:true,json:async()=>({success:true,enquiryId:'IP-DELAYED'})});
+    });
+  });
+  await form.locator('[name=name]').fill('Sample Visitor');
+  await form.locator('[name=phone]').fill('+12025550142');
+  await form.locator('[name=consent]').check();
+  const button=form.locator('[type=submit]');
+  if(isMobile)await button.tap();else await button.click();
+  await page.clock.fastForward(65000);
+  await expect(button).toBeDisabled();
+  await expect(form.locator('.ip-form-status')).toContainText('Still waiting');
+  expect((await events(page)).filter(e=>e.name==='generate_lead')).toHaveLength(0);
+  await page.evaluate(()=>window.finishReceipt());
+  await expect(form.locator('.ip-form-status')).toContainText('IP-DELAYED');
+  expect(await page.evaluate(()=>window.calls)).toBe(1);
+  expect((await events(page)).filter(e=>e.name==='generate_lead')).toHaveLength(1);
+});
