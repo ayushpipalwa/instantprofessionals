@@ -151,7 +151,11 @@
     setStatus(form, "Submitting your enquiry securely…", "progress");
     track("enquiry_submit_attempt", { lead_method: "website_form", service_name: serviceName(values), page_location: window.location.origin + window.location.pathname });
     const controller = new AbortController();
-    const timeout = window.setTimeout(function () { controller.abort(); }, 45000);
+    const timeout = window.setTimeout(function () { controller.abort(); }, 180000);
+    // The receiver can commit and forward to CRM before its HTTP reply arrives.
+    const waiting = window.setTimeout(function () {
+      setStatus(form, "Still waiting for your reference. Keep this page open and please do not submit again.", "progress");
+    }, 12000);
     let failure = "network";
     try {
       const response = await fetch(endpoint, { method: "POST", mode: "cors", body: sheetPayload(values), keepalive: true, signal: controller.signal });
@@ -178,8 +182,11 @@
         failure === "network" ? "The connection was interrupted." :
         failure === "rejected" ? "The enquiry service rejected the request." :
         "The enquiry service did not return a receipt.";
-      setStatus(form, reason + " We could not confirm your enquiry was recorded. Your details are still here. Retry or continue on WhatsApp.", "error");
+      const next = failure === "rejected" ? "Your details are still here. Retry or continue on WhatsApp." :
+        "Your details are still here. The request may already be saved. Please check with us on WhatsApp before submitting again.";
+      setStatus(form, reason + " We could not confirm your enquiry was recorded. " + next, "error");
     } finally {
+      window.clearTimeout(waiting);
       window.clearTimeout(timeout);
       setSubmitting(form, false);
     }

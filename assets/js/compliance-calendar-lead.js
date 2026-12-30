@@ -5,7 +5,7 @@
   var DEFAULT_SERVICE = "Q1 2027 Compliance Calendar PDF";
   var DEFAULT_PDF_PATH = "../assets/downloads/Instant-Professionals-Q1-2027-Compliance-Calendar.pdf";
   var DEFAULT_PDF_NAME = "Instant-Professionals-Q1-2027-Compliance-Calendar.pdf";
-  var TIMEOUT_MS = 45000;
+  var TIMEOUT_MS = 180000;
 
   function track(name, parameters) {
     if (!["instantprofessionals.in", "www.instantprofessionals.in"].includes(window.location.hostname) || typeof window.gtag !== "function") return;

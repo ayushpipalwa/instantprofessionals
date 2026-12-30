@@ -176,7 +176,7 @@
     saveStatus.textContent='Recording your enquiry…';
     track('enquiry_submit_attempt',{lead_method:'ai_readiness_form',service_name:route.service,page_location:window.location.origin+window.location.pathname});
     const controller=new AbortController();
-    const timeout=window.setTimeout(function(){controller.abort();},45000);
+    const timeout=window.setTimeout(function(){controller.abort();},180000);
     try{
       const response=await fetch(sheetEndpoint,{method:'POST',mode:'cors',body:payload,keepalive:true,signal:controller.signal});
       const saved=response.ok&&await response.json();
