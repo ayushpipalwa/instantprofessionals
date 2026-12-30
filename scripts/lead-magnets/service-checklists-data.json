@@ -45,11 +45,34 @@
         "Filing a duplicate application while an existing record or query is still open.",
         "Sending identity documents or confidential records through an unsecured enquiry channel."
       ],
-      "fee": null,
+      "fee": {
+        "starting": null,
+        "note": "This service page does not publish a starting professional fee. Scope and charges are confirmed in a written quote before work begins."
+      },
       "cardTitle": "FSSAI Registration Document Checklist (PDF)",
       "cardBlurb": "Get the two-page printable checklist covering FoSCoS category checks, registration documents and application steps. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
       "buttonLabel": "Get the FSSAI registration checklist PDF",
-      "downloadLabel": "Download Instant Professionals FSSAI Registration Checklist PDF"
+      "downloadLabel": "Download Instant Professionals FSSAI Registration Checklist PDF",
+      "glance": {
+        "applicability": "Food-business operators planning a first FoSCoS application or reviewing an existing FSSAI record.",
+        "portal": "Official FoSCoS portal: foscos.fssai.gov.in",
+        "form": "Basic Registration, State Licence or Central Licence, as confirmed in FoSCoS."
+      },
+      "documentNotes": [
+        "FoSCoS registration lists a photograph and government photo ID; add business-address proof if it differs from that ID. A State or Central Licence needs the FoSCoS list for that activity and premises."
+      ],
+      "doubleCheck": [
+        "Category matches activity, turnover, capacity and premises, not the business label alone.",
+        "Address proof is ready if the business address differs from the photo ID.",
+        "Any existing FSSAI number or open query is identified before a new application.",
+        "Identity papers will be shared only through an agreed secure channel."
+      ],
+      "nextSteps": [
+        "Retain the FoSCoS application reference.",
+        "Track portal status and respond to authority queries within the agreed scope.",
+        "Keep the issued registration or licence with the premises records.",
+        "Review modification needs separately if activities, premises or ownership later change."
+      ]
     },
     {
       "page": "income-tax-return-filing.html",
@@ -99,7 +122,28 @@
       "cardTitle": "Income Tax Return Filing Checklist (PDF)",
       "cardBlurb": "Get the two-page printable checklist covering ITR records, AIS and Form 26AS checks, filing steps and published package starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
       "buttonLabel": "Get the ITR filing checklist PDF",
-      "downloadLabel": "Download Instant Professionals Income Tax Return Filing Checklist PDF"
+      "downloadLabel": "Download Instant Professionals Income Tax Return Filing Checklist PDF",
+      "glance": {
+        "applicability": "Individuals and businesses preparing a return for the applicable period.",
+        "portal": "Income Tax e-Filing portal: incometax.gov.in",
+        "form": "The ITR form that matches the taxpayer, income sources and year."
+      },
+      "documentNotes": [
+        "Compare Form 16, AIS and Form 26AS with salary, bank, rental, investment, business or foreign-income records. Reported figures should be reviewed, not copied without checking.",
+        "Flag property sales, investment transactions, losses and overseas income or assets at the start. A salary package may not cover a mixed-income return."
+      ],
+      "doubleCheck": [
+        "The filing year and income sources match the selected package.",
+        "AIS and Form 26AS differences have been discussed.",
+        "The draft return and computation have been reviewed before authorisation.",
+        "Passwords and OTPs are not being sent through an enquiry form."
+      ],
+      "nextSteps": [
+        "File on the Income Tax e-Filing portal.",
+        "Complete the applicable verification.",
+        "Retain the acknowledgement and computation.",
+        "Treat notices, revised work and tax payments as separate scope where they fall outside the agreed package."
+      ]
     },
     {
       "page": "trademark-registration.html",
@@ -149,7 +193,28 @@
       "cardTitle": "Trademark Registration Checklist (PDF)",
       "cardBlurb": "Get the two-page printable checklist covering applicant details, mark and class preparation, filing steps and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
       "buttonLabel": "Get the trademark registration checklist PDF",
-      "downloadLabel": "Download Instant Professionals Trademark Registration Checklist PDF"
+      "downloadLabel": "Download Instant Professionals Trademark Registration Checklist PDF",
+      "glance": {
+        "applicability": "The proposed owner of a word mark or logo seeking protection for specified goods or services.",
+        "portal": "IP India public search and filing: ipindia.gov.in",
+        "form": "One trademark application for the agreed mark and class or classes."
+      },
+      "documentNotes": [
+        "Provide the exact word mark or a clear logo file, the proposed applicant and a description of the goods or services.",
+        "Share proposed-use details or records supporting any claimed earlier use, plus earlier applications or examination notices if any."
+      ],
+      "doubleCheck": [
+        "The applicant is the proposed owner, not merely the contact person.",
+        "The quote states how many marks and classes are covered.",
+        "Small-enterprise category evidence is ready if that package is selected.",
+        "Search findings have been discussed before filing is authorised."
+      ],
+      "nextSteps": [
+        "Retain the filing acknowledgement.",
+        "Agree who will monitor examination, publication and later communications.",
+        "Treat objection replies, hearings, opposition, watch and renewal as separate stages unless included.",
+        "Do not treat filing as registration."
+      ]
     },
     {
       "page": "udyam-registration.html",
@@ -198,7 +263,28 @@
       "cardTitle": "Udyam MSME Registration Checklist (PDF)",
       "cardBlurb": "Get the two-page printable checklist covering Udyam classification, self-declaration records and filing steps. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
       "buttonLabel": "Get the Udyam registration checklist PDF",
-      "downloadLabel": "Download Instant Professionals Udyam Registration Checklist PDF"
+      "downloadLabel": "Download Instant Professionals Udyam Registration Checklist PDF",
+      "glance": {
+        "applicability": "Enterprises checking Udyam classification for a first registration, update or UAM migration.",
+        "portal": "Official Udyam portal: udyamregistration.gov.in",
+        "form": "Udyam registration, update or UAM migration on the official portal."
+      },
+      "documentNotes": [
+        "The official process is online, paperless and based on self-declaration. Supporting records help check that Aadhaar, PAN, GSTIN, address, bank, NIC, investment and turnover details are accurate.",
+        "From 1 April 2025, both investment and turnover ceilings apply. Micro: ₹2.5 crore / ₹10 crore; Small: ₹25 crore / ₹100 crore; Medium: ₹125 crore / ₹500 crore."
+      ],
+      "doubleCheck": [
+        "No second Udyam registration is being created for the same enterprise.",
+        "Investment and turnover figures can be checked against linked tax records.",
+        "Any existing Udyam or UAM number is identified for update or migration.",
+        "Aadhaar, PAN, bank numbers and OTPs are not placed in an enquiry message."
+      ],
+      "nextSteps": [
+        "Retain the Udyam record after portal completion.",
+        "Review GST and IEC separately where those registrations apply.",
+        "Use the official portal for later updates.",
+        "Remember that government Udyam registration is free; published fees are for optional professional assistance."
+      ]
     },
     {
       "page": "iec-registration.html",
@@ -248,7 +334,28 @@
       "cardTitle": "IEC Registration Checklist (PDF)",
       "cardBlurb": "Get the two-page printable checklist covering IEC applicant records, bank and address checks, and DGFT filing steps. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
       "buttonLabel": "Get the IEC registration checklist PDF",
-      "downloadLabel": "Download Instant Professionals IEC Registration Checklist PDF"
+      "downloadLabel": "Download Instant Professionals IEC Registration Checklist PDF",
+      "glance": {
+        "applicability": "Entities that need a new Importer Exporter Code. An existing IEC may need linking or modification instead.",
+        "portal": "DGFT portal: dgft.gov.in",
+        "form": "IEC application, with DSC or Aadhaar e-sign as applicable."
+      },
+      "documentNotes": [
+        "Match the entity PAN, legal name and date of birth or incorporation. Keep constitution records where applicable.",
+        "If address proof is not in the applicant firm's name, prepare the premises owner's NOC with the address proof. Keep a cancelled cheque or bank certificate for the firm's active bank account."
+      ],
+      "doubleCheck": [
+        "The entity does not already hold an IEC that needs linking or modification.",
+        "PAN, bank and address names match.",
+        "The signing route is ready.",
+        "PAN, Aadhaar, bank numbers, passwords and OTPs are not entered in an enquiry."
+      ],
+      "nextSteps": [
+        "Retain the DGFT acknowledgement.",
+        "Follow bank or portal validation queries.",
+        "Treat customs clearance and product licences as separate work unless agreed.",
+        "Use IEC modification if particulars later change."
+      ]
     },
     {
       "page": "iec-modification.html",
@@ -297,7 +404,28 @@
       "cardTitle": "IEC Modification Checklist (PDF)",
       "cardBlurb": "Get the two-page printable checklist covering IEC status checks, field-by-field change records and DGFT modification steps. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
       "buttonLabel": "Get the IEC modification checklist PDF",
-      "downloadLabel": "Download Instant Professionals IEC Modification Checklist PDF"
+      "downloadLabel": "Download Instant Professionals IEC Modification Checklist PDF",
+      "glance": {
+        "applicability": "IEC holders updating name, address, constitution, branch, bank or other DGFT profile particulars.",
+        "portal": "DGFT portal: dgft.gov.in",
+        "form": "Modify IEC on the existing DGFT profile."
+      },
+      "documentNotes": [
+        "Compare the current DGFT profile with each proposed change. Keep supporting address, constitution, branch or bank records for the fields being updated.",
+        "Confirm the IEC is linked to the correct DGFT user profile. Suspended or cancelled IECs cannot proceed through ordinary modification under the DGFT manual."
+      ],
+      "doubleCheck": [
+        "Each changed field is listed with existing and proposed values.",
+        "IEC status allows ordinary modification.",
+        "The DGFT login is linked to this IEC.",
+        "A new DSC is not assumed unless the quote includes one."
+      ],
+      "nextSteps": [
+        "Retain the modification acknowledgement.",
+        "Track bank validation, deficiencies and the updated IEC profile.",
+        "Describe access issues without sharing passwords, OTPs or signing credentials.",
+        "Use IEC registration if a new code is actually required."
+      ]
     },
     {
       "page": "epf-registration.html",
@@ -346,7 +474,28 @@
       "cardTitle": "EPF Registration Checklist (PDF)",
       "cardBlurb": "Get the two-page printable checklist covering EPF coverage review, establishment records and registration steps. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
       "buttonLabel": "Get the EPF registration checklist PDF",
-      "downloadLabel": "Download Instant Professionals EPF Registration Checklist PDF"
+      "downloadLabel": "Download Instant Professionals EPF Registration Checklist PDF",
+      "glance": {
+        "applicability": "Establishments reviewing EPF coverage and preparing a first registration.",
+        "portal": "EPFO employer services: epfindia.gov.in",
+        "form": "Establishment PF registration on the applicable EPFO portal."
+      },
+      "documentNotes": [
+        "Start with entity PAN, constitution, address, ownership, authorised signatory, bank records, activities, branches and workforce details.",
+        "Keep employee strength, joining dates, wage records and existing UANs. Flag any existing PF code, earlier application, ESIC registration or notice."
+      ],
+      "doubleCheck": [
+        "An existing PF code or pending application has been checked.",
+        "Package employee limits are treated as commercial scope, not statutory coverage thresholds.",
+        "Voluntary-coverage questions are flagged for review.",
+        "Sensitive employee records will move only through an agreed secure channel."
+      ],
+      "nextSteps": [
+        "Retain the registration records.",
+        "Agree responsibility for employee onboarding.",
+        "Plan later ECR filings and contribution payments separately unless the package includes them.",
+        "Review ESIC registration separately if that coverage also applies."
+      ]
     },
     {
       "page": "esic-registration.html",
@@ -394,7 +543,28 @@
       "cardTitle": "ESIC Registration Checklist (PDF)",
       "cardBlurb": "Get the two-page printable checklist covering ESIC coverage review, establishment records and registration steps. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
       "buttonLabel": "Get the ESIC registration checklist PDF",
-      "downloadLabel": "Download Instant Professionals ESIC Registration Checklist PDF"
+      "downloadLabel": "Download Instant Professionals ESIC Registration Checklist PDF",
+      "glance": {
+        "applicability": "Establishments reviewing ESI coverage and preparing registration.",
+        "portal": "ESIC employer services: esic.gov.in",
+        "form": "Establishment ESIC registration on the applicable ESIC portal."
+      },
+      "documentNotes": [
+        "Keep PAN, constitution or registration records, establishment address, premises records, activities, locations and branches.",
+        "Prepare principal-employer, authorised-contact and bank details, plus employee joining dates, wages and any existing insurance numbers."
+      ],
+      "doubleCheck": [
+        "An existing employer code or pending application has been checked.",
+        "Package employee limits are not treated as statutory coverage thresholds.",
+        "EPF registration is not assumed to complete ESIC registration.",
+        "Passwords, OTPs and sensitive employee records stay out of the enquiry."
+      ],
+      "nextSteps": [
+        "Retain the registration records.",
+        "Agree responsibility for later employee records.",
+        "Plan contributions and returns separately unless the package includes them.",
+        "Review EPF registration separately if that coverage also applies."
+      ]
     },
     {
       "page": "digital-signature-certificate.html",
@@ -444,7 +614,28 @@
       "cardTitle": "Digital Signature Certificate Checklist (PDF)",
       "cardBlurb": "Get the two-page printable checklist covering DSC type, subscriber records, verification steps and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
       "buttonLabel": "Get the DSC checklist PDF",
-      "downloadLabel": "Download Instant Professionals Digital Signature Certificate Checklist PDF"
+      "downloadLabel": "Download Instant Professionals Digital Signature Certificate Checklist PDF",
+      "glance": {
+        "applicability": "Subscribers who need a DSC for a named portal or transaction, or whose certificate is due for renewal.",
+        "portal": "Licensed Certifying Authority, after confirming CCA guidance.",
+        "form": "Class 3 individual, organisation, or DGFT/tender DSC as selected."
+      },
+      "documentNotes": [
+        "Confirm the intended portal: MCA, Income Tax, GST, DGFT or a named tender platform.",
+        "Keep identity records and, for an organisation certificate, entity and authorisation records requested by the issuing authority. Note any existing expiry date, token details, device and operating system."
+      ],
+      "doubleCheck": [
+        "The certificate type matches the destination portal.",
+        "Token supply, installation or portal setup is included only if the quote says so.",
+        "Private keys, PINs, passwords and OTPs stay with the subscriber.",
+        "Renewal timing is checked before a dependent filing is due."
+      ],
+      "nextSteps": [
+        "Complete the Certifying Authority's identity verification.",
+        "Check token or portal compatibility after issuance.",
+        "Keep the certificate under the subscriber's control.",
+        "Renew before expiry if filings depend on it."
+      ]
     },
     {
       "page": "pan-application.html",
@@ -493,7 +684,28 @@
       "cardTitle": "PAN Application Checklist (PDF)",
       "cardBlurb": "Get the two-page printable checklist covering PAN allotment, correction and reprint records, plus published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
       "buttonLabel": "Get the PAN application checklist PDF",
-      "downloadLabel": "Download Instant Professionals PAN Application Checklist PDF"
+      "downloadLabel": "Download Instant Professionals PAN Application Checklist PDF",
+      "glance": {
+        "applicability": "Individuals and entities seeking PAN allotment, correction or reprint.",
+        "portal": "Income Tax Department PAN guidance and the selected application route.",
+        "form": "New PAN application, correction request or reprint, as applicable."
+      },
+      "documentNotes": [
+        "First identify whether a PAN has already been allotted. A lost card or a change of details is not a reason to apply for another PAN.",
+        "Keep identity, address and date-of-birth evidence for an individual, or constitution and authorised-signatory records for an entity. For corrections, list the exact fields and supporting evidence."
+      ],
+      "doubleCheck": [
+        "The request is allotment, correction or reprint, not a duplicate PAN.",
+        "Identity and address evidence match the chosen route.",
+        "Correction fields are specified.",
+        "Only a brief description is shared in the first enquiry."
+      ],
+      "nextSteps": [
+        "Retain the acknowledgement.",
+        "Track status and follow up on any mismatch.",
+        "Treat TAN or first-return work as included only if the selected package lists it.",
+        "Do not assume a fixed approval or delivery time."
+      ]
     },
     {
       "page": "tan-application.html",
@@ -542,7 +754,28 @@
       "cardTitle": "TAN Application Checklist (PDF)",
       "cardBlurb": "Get the two-page printable checklist covering Form 134, Form 135, TAN correction records and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
       "buttonLabel": "Get the TAN application checklist PDF",
-      "downloadLabel": "Download Instant Professionals TAN Application Checklist PDF"
+      "downloadLabel": "Download Instant Professionals TAN Application Checklist PDF",
+      "glance": {
+        "applicability": "Deductors and collectors seeking a new TAN or correcting an existing TAN.",
+        "portal": "Income Tax Department TAN FAQs and Protean application instructions.",
+        "form": "Form 134 for government applicants; Form 135 for non-government applicants; correction if a TAN already exists."
+      },
+      "documentNotes": [
+        "For a new TAN, check assessing-officer details, including area code, AO type, range code and AO number.",
+        "If a TAN already exists and the name or address has changed, use the correction process. Keep the existing TAN and evidence of the change."
+      ],
+      "doubleCheck": [
+        "The correct form matches government or non-government category.",
+        "An existing TAN is not being duplicated.",
+        "Responsible-person and branch details are ready.",
+        "Correction work is confirmed separately if it is outside the selected package."
+      ],
+      "nextSteps": [
+        "Retain the acknowledgement.",
+        "Track allotment or correction status.",
+        "Arrange TDS payment, returns and certificates separately where those duties apply.",
+        "Use PAN support if the requirement is a taxpayer identifier rather than a TAN."
+      ]
     },
     {
       "page": "gst-returns.html",
@@ -586,12 +819,33 @@
       ],
       "fee": {
         "starting": "₹800",
-        "note": "Published Focused professional fee for filing one NIL GST return (GSTR-3B or GSTR-1), not both returns or a full year. Plus is ₹10,000 and Complete is ₹12,500 for 12 months of monthly GSTR-1 and GSTR-3B for one GSTIN within the stated entry limits. These are professional fees, not the GST payable. Scope is confirmed upfront."
+        "note": "Published Focused professional fee for one NIL GSTR-3B or GSTR-1, not both returns or a full year. Plus is ₹10,000 and Complete is ₹12,500 for 12 months of monthly GSTR-1 and GSTR-3B within the stated entry limits. These are professional fees, not the GST payable."
       },
       "cardTitle": "GST Return Filing Checklist (PDF)",
       "cardBlurb": "Get the two-page printable checklist covering GSTR-1 and GSTR-3B records, reconciliation checks and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
       "buttonLabel": "Get the GST return filing checklist PDF",
-      "downloadLabel": "Download Instant Professionals GST Return Filing Checklist PDF"
+      "downloadLabel": "Download Instant Professionals GST Return Filing Checklist PDF",
+      "glance": {
+        "applicability": "Registered businesses preparing period-wise GSTR-1 and GSTR-3B.",
+        "portal": "GST Portal: gst.gov.in",
+        "form": "GSTR-1 and GSTR-3B for the GSTIN, scheme and periods in scope."
+      },
+      "documentNotes": [
+        "Start with GSTIN, monthly or quarterly scheme, return periods and pending filings. Registration documents alone do not establish filing readiness.",
+        "Reconcile sales, invoices, credit or debit notes, purchases, GSTR-2B, tax payments and any reverse-charge or credit-difference items."
+      ],
+      "doubleCheck": [
+        "NIL filing is not assumed only because there were no sales.",
+        "QRMP, composition, GSTR-9/9C, corrections and notices need a separate scope unless agreed.",
+        "The authorised signatory has approved the figures.",
+        "Pending earlier periods are identified."
+      ],
+      "nextSteps": [
+        "File on the GST Portal and retain acknowledgements.",
+        "Reconcile submitted figures with business records.",
+        "Flag any later correction or notice.",
+        "Remember that professional fees are not the GST payable."
+      ]
     },
     {
       "page": "gst-lut.html",
@@ -639,7 +893,28 @@
       "cardTitle": "GST LUT Filing Checklist (PDF)",
       "cardBlurb": "Get the two-page printable checklist covering LUT eligibility records, RFD-11 filing steps and the published professional fee. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
       "buttonLabel": "Get the GST LUT checklist PDF",
-      "downloadLabel": "Download Instant Professionals GST LUT Checklist PDF"
+      "downloadLabel": "Download Instant Professionals GST LUT Checklist PDF",
+      "glance": {
+        "applicability": "Registered persons proposing export or other zero-rated supplies under a Letter of Undertaking, subject to eligibility.",
+        "portal": "GST Portal: gst.gov.in",
+        "form": "FORM GST RFD-11 for the GSTIN and financial year."
+      },
+      "documentNotes": [
+        "Identify GSTIN, legal name, registration status, financial year and the proposed zero-rated supply.",
+        "Keep any previous LUT acknowledgement or ARN, related portal queries, and authorised-signatory readiness for portal signing."
+      ],
+      "doubleCheck": [
+        "Eligibility and any earlier non-compliance are flagged before filing.",
+        "A supply already made is disclosed.",
+        "GST returns are not treated as replaced by the LUT.",
+        "Portal passwords and OTPs are not shared."
+      ],
+      "nextSteps": [
+        "Retain the RFD-11 acknowledgement.",
+        "Continue GST return filing.",
+        "Keep transaction evidence for any later refund claim.",
+        "Treat refund applications as separate work."
+      ]
     },
     {
       "page": "gst-registration-amendment.html",
@@ -687,7 +962,28 @@
       "cardTitle": "GST Registration Amendment Checklist (PDF)",
       "cardBlurb": "Get the two-page printable checklist covering core and non-core GST changes, supporting records and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
       "buttonLabel": "Get the GST amendment checklist PDF",
-      "downloadLabel": "Download Instant Professionals GST Registration Amendment Checklist PDF"
+      "downloadLabel": "Download Instant Professionals GST Registration Amendment Checklist PDF",
+      "glance": {
+        "applicability": "Registered persons whose GST registration particulars have changed.",
+        "portal": "GST Portal core-field and non-core amendment manuals.",
+        "form": "Non-core, core-field or approval-based amendment, as classified on the live portal."
+      },
+      "documentNotes": [
+        "List each changed field with existing and proposed values, the date and the reason. Keep address, occupancy, business or constitution records that support the specific changes.",
+        "Flag any PAN, constitution or State change before selecting a package. An address change should not automatically be assigned to the core-field package."
+      ],
+      "doubleCheck": [
+        "Every changed field is listed.",
+        "Live portal classification is confirmed before package selection.",
+        "Pending ARNs, notices or clarification requests are identified.",
+        "The amendment is not being used to correct a filed GST return."
+      ],
+      "nextSteps": [
+        "Retain the amendment ARN.",
+        "Track clarification requests and any required approval.",
+        "Keep the updated registration certificate or portal particulars.",
+        "Use GST returns, fresh registration or cancellation services for those separate requirements."
+      ]
     },
     {
       "page": "tds-returns.html",
@@ -736,7 +1032,28 @@
       "cardTitle": "TDS Return Filing Checklist (PDF)",
       "cardBlurb": "Get the two-page printable checklist covering quarterly TDS records, challan reconciliation and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
       "buttonLabel": "Get the TDS return filing checklist PDF",
-      "downloadLabel": "Download Instant Professionals TDS Return Filing Checklist PDF"
+      "downloadLabel": "Download Instant Professionals TDS Return Filing Checklist PDF",
+      "glance": {
+        "applicability": "Deductors preparing regular quarterly TDS statements.",
+        "portal": "Income Tax Department TDS compliance guidance and the period-specific utility.",
+        "form": "The quarterly statement form that applies to the period and payment categories."
+      },
+      "documentNotes": [
+        "Keep deductor TAN, authorised-signatory details, year or tax year, quarter, payment categories and previous acknowledgements.",
+        "Reconcile deductee names and PANs, payment amounts and dates, deduction workings, challans and salary records where relevant."
+      ],
+      "doubleCheck": [
+        "Original filing is the right route; an already-filed statement needs correction instead.",
+        "Unmatched challans and missing PANs are resolved.",
+        "The current period's form and utility are confirmed.",
+        "Some transactions may use a separate challan-cum-statement route."
+      ],
+      "nextSteps": [
+        "File through the applicable route and retain the acknowledgement.",
+        "Review processing results.",
+        "Treat certificate work as a distinct step unless the package includes it.",
+        "Remember that professional fees do not include the tax to be deposited."
+      ]
     },
     {
       "page": "tds-return-revision.html",
@@ -785,7 +1102,28 @@
       "cardTitle": "TDS Return Revision Checklist (PDF)",
       "cardBlurb": "Get the two-page printable checklist covering correction-statement records, justification files and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
       "buttonLabel": "Get the TDS revision checklist PDF",
-      "downloadLabel": "Download Instant Professionals TDS Return Revision Checklist PDF"
+      "downloadLabel": "Download Instant Professionals TDS Return Revision Checklist PDF",
+      "glance": {
+        "applicability": "Deductors whose TDS statement has already been filed and needs changes.",
+        "portal": "Income Tax Department correction-statement and justification-report guidance.",
+        "form": "Correction statement for the filed year, quarter and form."
+      },
+      "documentNotes": [
+        "Start with the original acknowledgement or token, earlier correction references and current processing status.",
+        "Keep the latest consolidated statement file where required, the justification report or default details, and the affected challans, PANs and proposed changes."
+      ],
+      "doubleCheck": [
+        "The statement is already filed; otherwise original TDS filing is the separate service.",
+        "A consolidated file and a justification report are not treated as the same record.",
+        "Affected entries are identified.",
+        "Tax, interest and statutory dues are outside these professional fees."
+      ],
+      "nextSteps": [
+        "Retain the correction acknowledgement.",
+        "Check processing results.",
+        "Confirm any further notice reply or certificate work.",
+        "Do not assume one correction resolves every default."
+      ]
     },
     {
       "page": "pf-returns.html",
@@ -834,7 +1172,28 @@
       "cardTitle": "PF Returns Checklist (PDF)",
       "cardBlurb": "Get the two-page printable checklist covering monthly ECR records, payroll reconciliation and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
       "buttonLabel": "Get the PF returns checklist PDF",
-      "downloadLabel": "Download Instant Professionals PF Returns Checklist PDF"
+      "downloadLabel": "Download Instant Professionals PF Returns Checklist PDF",
+      "glance": {
+        "applicability": "Covered establishments preparing monthly PF returns.",
+        "portal": "EPFO employer portal: epfindia.gov.in",
+        "form": "Monthly ECR for the establishment and wage month."
+      },
+      "documentNotes": [
+        "Keep the PF code, wage months, employee UANs, joining and leaving dates, wages, attendance, non-contributory days, arrears and contribution workings.",
+        "Reconcile earlier ECR acknowledgements, challans and payment status before approving the figures."
+      ],
+      "doubleCheck": [
+        "UANs, joiners, exits and wages are reconciled.",
+        "ECR filing is not treated as proof that contributions were paid.",
+        "A historical deadline extension is not used as the current due date.",
+        "Past arrears, corrections and notices are identified separately."
+      ],
+      "nextSteps": [
+        "Retain the ECR acknowledgement.",
+        "Reconcile challan payment status.",
+        "Register the establishment first if no PF code exists.",
+        "Review ESI filing separately if that coverage also applies."
+      ]
     },
     {
       "page": "esi-returns.html",
@@ -883,7 +1242,28 @@
       "cardTitle": "ESI Returns Checklist (PDF)",
       "cardBlurb": "Get the two-page printable checklist covering monthly ESI records, wage and IP reconciliation, and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
       "buttonLabel": "Get the ESI returns checklist PDF",
-      "downloadLabel": "Download Instant Professionals ESI Returns Checklist PDF"
+      "downloadLabel": "Download Instant Professionals ESI Returns Checklist PDF",
+      "glance": {
+        "applicability": "Covered employers preparing monthly ESI compliance.",
+        "portal": "ESIC Employer Login and current portal notices.",
+        "form": "Monthly ESI contribution details for the employer and contribution months."
+      },
+      "documentNotes": [
+        "Keep the ESIC employer code, insurance or IP numbers, joining and leaving dates, monthly wages, days paid or payable, and explanations for zero-wage or zero-day records.",
+        "Reconcile earlier filings, challans, payment status, notices and portal errors."
+      ],
+      "doubleCheck": [
+        "IP numbers, joiners, exits and wage days are reconciled.",
+        "Submission is not treated as proof of payment.",
+        "Zero-wage or zero-day records are explained.",
+        "A 12-month package is not assumed to include every historical default."
+      ],
+      "nextSteps": [
+        "Retain the filing acknowledgement.",
+        "Reconcile challan payment status.",
+        "Complete ESIC registration first if no employer code exists.",
+        "Review PF filing separately if that coverage also applies."
+      ]
     },
     {
       "page": "llp-annual-filing.html",
@@ -932,7 +1312,28 @@
       "cardTitle": "LLP Annual Filing Checklist (PDF)",
       "cardBlurb": "Get the two-page printable checklist covering Form 11 and Form 8 records, partner and contribution checks, and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
       "buttonLabel": "Get the LLP annual filing checklist PDF",
-      "downloadLabel": "Download Instant Professionals LLP Annual Filing Checklist PDF"
+      "downloadLabel": "Download Instant Professionals LLP Annual Filing Checklist PDF",
+      "glance": {
+        "applicability": "LLPs preparing Form 11 and Form 8 for the relevant financial year.",
+        "portal": "Ministry of Corporate Affairs: mca.gov.in",
+        "form": "Form 11 annual return and Form 8 statement of account and solvency."
+      },
+      "documentNotes": [
+        "Keep LLPIN, incorporation details, master data, LLP agreement with amendments, partner and designated-partner details, and signing arrangements.",
+        "Reconcile agreed and received contributions, year-end accounts, earlier Form 11 and Form 8 acknowledgements, pending years and notices."
+      ],
+      "doubleCheck": [
+        "Both Form 11 and Form 8 are identified; filing one does not replace the other.",
+        "Contribution differences are reconciled.",
+        "Designated-partner DSC or signing readiness is confirmed.",
+        "Multiple pending years are not assumed to sit inside one package."
+      ],
+      "nextSteps": [
+        "Retain MCA acknowledgements.",
+        "Check portal status.",
+        "Treat bookkeeping, audit, income-tax returns and event-based changes as separate unless quoted.",
+        "Review current deadlines and additional fees for the LLP's circumstances."
+      ]
     },
     {
       "page": "opc-annual-filing.html",
@@ -981,7 +1382,28 @@
       "cardTitle": "OPC Annual Filing Checklist (PDF)",
       "cardBlurb": "Get the two-page printable checklist covering OPC annual-filing records, MGT-7A notes and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
       "buttonLabel": "Get the OPC annual filing checklist PDF",
-      "downloadLabel": "Download Instant Professionals OPC Annual Filing Checklist PDF"
+      "downloadLabel": "Download Instant Professionals OPC Annual Filing Checklist PDF",
+      "glance": {
+        "applicability": "One Person Companies preparing annual ROC filings for the relevant year.",
+        "portal": "Ministry of Corporate Affairs: mca.gov.in",
+        "form": "AOC-4 financial statements and MGT-7A annual return for OPCs from FY 2020-21 onward."
+      },
+      "documentNotes": [
+        "Keep CIN, constitutional documents, capital information, member and director details, financial statements, auditor information, signed reports and resolutions.",
+        "For OPC annual returns from FY 2020-21 onward, the prescribed form is MGT-7A. Confirm the applicable financial-statement form for the year."
+      ],
+      "doubleCheck": [
+        "MGT-7A is used for the OPC annual return from FY 2020-21 onward.",
+        "Financial statements and auditor records are ready.",
+        "The Focused package is not assumed to include bookkeeping or income-tax filing.",
+        "Earlier pending years or notices are disclosed."
+      ],
+      "nextSteps": [
+        "Retain MCA acknowledgements.",
+        "Track portal status.",
+        "Handle income-tax filing separately unless the selected package includes it.",
+        "Quote earlier-year work and work beyond package limits separately."
+      ]
     }
   ]
 }

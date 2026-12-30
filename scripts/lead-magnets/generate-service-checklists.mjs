@@ -17,6 +17,7 @@ const OUT_DIR = join(ROOT, "assets/downloads");
 const TMP_DIR = join(HERE, ".generated");
 const CSS_HREF = pathToFileURL(join(HERE, "service-checklist-print.css")).href;
 const LOGO_HREF = pathToFileURL(join(ROOT, "assets/img/logo-192.png")).href;
+const MAX_EMPTY_RATIO = 0.10;
 
 function escapeHtml(value) {
   return String(value)
@@ -37,8 +38,20 @@ function feeBlock(service) {
   return `<div class="fee-box"><p class="price">Starting from ${escapeHtml(service.fee.starting)}</p><p>${escapeHtml(service.fee.note)}</p></div>`;
 }
 
+function glanceStrip(service) {
+  const glance = service.glance || {};
+  return `<div class="glance">
+    <div class="card"><span class="label">APPLICABILITY</span>${escapeHtml(glance.applicability || service.whoNeeds)}</div>
+    <div class="card"><span class="label">KEY PORTAL</span>${escapeHtml(glance.portal || "Confirm the official portal named on the service page.")}</div>
+    <div class="card"><span class="label">FORM / RECORD</span>${escapeHtml(glance.form || "Use the form or record named on the live portal.")}</div>
+  </div>`;
+}
+
 function renderHtml(service) {
   const pageUrl = `https://www.instantprofessionals.in/${service.page}`;
+  const documentNotes = service.documentNotes || [];
+  const doubleCheck = service.doubleCheck || service.pitfalls;
+  const nextSteps = service.nextSteps || [];
   return `<!doctype html>
 <html lang="en-IN">
 <head>
@@ -55,19 +68,32 @@ function renderHtml(service) {
       </div>
       <span class="kicker">FREE PRINTABLE CHECKLIST</span>
     </div>
-    <div class="hero">
-      <span class="kicker">${escapeHtml(service.kicker)}</span>
-      <h1>${escapeHtml(service.title)}</h1>
-      <p class="lead">${escapeHtml(service.positioning)}</p>
+    <div class="page-body">
+      <div class="block">
+        <div class="hero">
+          <span class="kicker">${escapeHtml(service.kicker)}</span>
+          <h1>${escapeHtml(service.title)}</h1>
+          <p class="lead">${escapeHtml(service.positioning)}</p>
+        </div>
+      </div>
+      <div class="block">
+        <h2>At a glance</h2>
+        ${glanceStrip(service)}
+      </div>
+      <div class="block grow">
+        <h2>Who needs this / applicability and key rules</h2>
+        <p>${escapeHtml(service.whoNeeds)}</p>
+        ${list(service.rules)}
+        <div class="note">${escapeHtml(service.rulesNote)}</div>
+      </div>
+      <div class="block grow">
+        <h2>Printable document checklist</h2>
+        <p>Tick only the papers that apply. The official portal and the current form instructions prevail if they ask for a different combination.</p>
+        ${list(service.documents)}
+        ${documentNotes.length ? `<div class="note">${documentNotes.map((note) => escapeHtml(note)).join(" ")}</div>` : ""}
+      </div>
+      <p class="disclaimer">This checklist is general information for preparation. It is not a filing confirmation, approval, or universal statutory document list. Official portals and applicable law prevail.</p>
     </div>
-    <h2>Who needs this / applicability and key rules</h2>
-    <p>${escapeHtml(service.whoNeeds)}</p>
-    ${list(service.rules)}
-    <div class="note">${escapeHtml(service.rulesNote)}</div>
-    <h2>Printable document checklist</h2>
-    <p>Tick only the papers that apply. The official portal and the current form instructions prevail if they ask for a different combination.</p>
-    ${list(service.documents)}
-    <p class="disclaimer">This checklist is general information for preparation. It is not a filing confirmation, approval, or universal statutory document list. Official portals and applicable law prevail.</p>
     <div class="footer"><span>instantprofessionals.in • ${escapeHtml(service.shortName)}</span><span>Page 1 of 2</span></div>
   </section>
   <section class="page">
@@ -78,23 +104,45 @@ function renderHtml(service) {
       </div>
       <span class="kicker">FREE PRINTABLE CHECKLIST</span>
     </div>
-    <h1>Process, checks and next step</h1>
-    <h2>Step-by-step filing / registration checklist</h2>
-    <div class="steps">
-      ${service.steps.map((step, index) => `<div class="step"><strong>${index + 1}</strong><div>${escapeHtml(step)}</div></div>`).join("")}
+    <div class="page-body">
+      <div class="block">
+        <h1>Process, checks and next step</h1>
+        <h2>Step-by-step filing / registration checklist</h2>
+        <div class="steps">
+          ${service.steps.map((step, index) => `<div class="step"><strong>${index + 1}</strong><div>${escapeHtml(step)}</div></div>`).join("")}
+        </div>
+      </div>
+      <div class="block grow">
+        <h2>Common pitfalls and pre-submission checks</h2>
+        ${list(service.pitfalls)}
+      </div>
+      <div class="block grow">
+        <div class="grid-2">
+          <div class="card">
+            <h3>What to double-check before submission</h3>
+            ${list(doubleCheck)}
+          </div>
+          <div class="card green">
+            <h3>Post-filing next steps</h3>
+            ${list(nextSteps)}
+          </div>
+        </div>
+      </div>
+      <div class="block">
+        <h2>Published professional fee</h2>
+        ${feeBlock(service)}
+      </div>
+      <div class="block">
+        <div class="cta">
+          <h2>${escapeHtml(service.shortName)} support</h2>
+          <p>Share the facts first. Instant Professionals confirms the applicable route, documents and scope before work begins. Authority processing time is outside professional control.</p>
+          <p>Service page: <a href="${pageUrl}">${pageUrl}</a><br>
+          WhatsApp: <a href="https://wa.me/918209785294">+91 82097 85294</a><br>
+          Email: <a href="mailto:info@instantprofessionals.in">info@instantprofessionals.in</a></p>
+        </div>
+      </div>
+      <p class="disclaimer">Instant Professionals Private Limited. This checklist does not guarantee an authority outcome or processing time. Government fees, GST and third-party costs are extra unless a written quote includes them. © 2026 Instant Professionals.</p>
     </div>
-    <h2>Common pitfalls and pre-submission checks</h2>
-    ${list(service.pitfalls)}
-    <h2>Published professional fee</h2>
-    ${feeBlock(service)}
-    <div class="cta">
-      <h2>${escapeHtml(service.shortName)} support</h2>
-      <p>Share the facts first. Instant Professionals confirms the applicable route, documents and scope before work begins. Authority processing time is outside professional control.</p>
-      <p>Service page: <a href="${pageUrl}">${pageUrl}</a><br>
-      WhatsApp: <a href="https://wa.me/918209785294">+91 82097 85294</a><br>
-      Email: <a href="mailto:info@instantprofessionals.in">info@instantprofessionals.in</a></p>
-    </div>
-    <p class="disclaimer">Instant Professionals Private Limited. This checklist does not guarantee registration, filing acceptance, a processing time, or a particular authority outcome. Government fees, statutory charges, GST and third-party costs are additional unless a written quote includes them. © 2026 Instant Professionals.</p>
     <div class="footer"><span>instantprofessionals.in • WhatsApp +91 82097 85294</span><span>Page 2 of 2</span></div>
   </section>
 </body>
@@ -141,13 +189,25 @@ async function main() {
       await page.goto(pathToFileURL(htmlPath).href, { waitUntil: "networkidle" });
       await page.emulateMedia({ media: "print" });
       await page.evaluate(() => document.fonts.ready);
-      const overflow = await page.evaluate(() =>
-        [...document.querySelectorAll(".page")].map((el, index) => ({
-          page: index + 1,
-          overflow: el.scrollHeight - el.clientHeight > 2,
-          scrollHeight: el.scrollHeight,
-          clientHeight: el.clientHeight
-        }))
+      const metrics = await page.evaluate(() =>
+        [...document.querySelectorAll(".page")].map((el, index) => {
+          const footer = el.querySelector(".footer");
+          const body = el.querySelector(".page-body");
+          const last = body.lastElementChild;
+          const footerTop = footer.getBoundingClientRect().top;
+          const lastBottom = last.getBoundingClientRect().bottom;
+          const pageTop = el.getBoundingClientRect().top;
+          const usable = footerTop - pageTop;
+          const empty = Math.max(0, footerTop - lastBottom);
+          return {
+            page: index + 1,
+          overflow: el.scrollHeight - el.clientHeight > 2 || lastBottom > footerTop - 2,
+          emptyRatio: usable > 0 ? empty / usable : 1,
+            emptyPx: empty,
+            scrollHeight: el.scrollHeight,
+            clientHeight: el.clientHeight
+          };
+        })
       );
       await page.pdf({
         path: pdfPath,
@@ -156,12 +216,14 @@ async function main() {
         format: "A4"
       });
       const pages = pdfPageCount(pdfPath);
-      const overflowing = overflow.filter((item) => item.overflow);
-      if (pages !== 2 || overflowing.length) {
-        failures.push({ pdfName, pages, overflowing, overflow });
-        console.error(`FAIL ${pdfName}: pages=${pages} overflow=${JSON.stringify(overflowing)}`);
+      const overflowing = metrics.filter((item) => item.overflow);
+      const sparse = metrics.filter((item) => item.emptyRatio > MAX_EMPTY_RATIO);
+      if (pages !== 2 || overflowing.length || sparse.length) {
+        failures.push({ pdfName, pages, overflowing, sparse, metrics });
+        console.error(`FAIL ${pdfName}: pages=${pages} overflow=${JSON.stringify(overflowing)} sparse=${JSON.stringify(sparse)}`);
       } else {
-        console.log(`OK ${pdfName} (2 pages)`);
+        const fill = metrics.map((item) => `p${item.page}:${(item.emptyRatio * 100).toFixed(1)}%`).join(" ");
+        console.log(`OK ${pdfName} (2 pages, empty ${fill})`);
       }
     }
   } finally {
@@ -173,7 +235,7 @@ async function main() {
   }
   if (failures.length) {
     process.exitCode = 1;
-    throw new Error(`${failures.length} checklist PDF(s) failed 2-page / overflow checks`);
+    throw new Error(`${failures.length} checklist PDF(s) failed 2-page / overflow / fill checks`);
   }
 }
 
