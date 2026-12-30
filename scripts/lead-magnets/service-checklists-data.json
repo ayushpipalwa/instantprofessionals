@@ -1404,6 +1404,1700 @@
         "Handle income-tax filing separately unless the selected package includes it.",
         "Quote earlier-year work and work beyond package limits separately."
       ]
+    },
+    {
+      "page": "add-a-director.html",
+      "slug": "Add-a-Director",
+      "idPrefix": "add-director-checklist",
+      "shortName": "Add a Director",
+      "headerLabel": "ALL-INDIA MCA DIRECTOR APPOINTMENT",
+      "kicker": "PAN-INDIA COMPANY DIRECTOR APPOINTMENT",
+      "title": "Add a Director and DIR-12 Filing Checklist",
+      "positioning": "Instant Professionals supports director-appointment review and DIR-12 filing across India. Selecting a package does not itself appoint a director or guarantee an MCA outcome.",
+      "whoNeeds": "Companies use this list when preparing to add a director. Start with the proposed role, appointment date and company records. Eligibility, the approval route and signing requirements are reviewed before the filing scope is confirmed.",
+      "rules": [
+        "DIR-12 records appointment particulars and includes the director's consent and declaration for an appointment. Check the current MCA DIR-12 instructions before filing.",
+        "Tell the team whether the proposed director already has a DIN and a usable DSC. Listed DIN and DSC work in Plus and Complete is reviewed against existing records.",
+        "Focused lists document drafting and DIR-12 filing for one director. Plus includes the listed DSC and DIN work. Complete also lists regularisation for one director.",
+        "Applicable approvals and timing for regularisation must be reviewed separately. Government and other outside charges follow the package exclusions.",
+        "Do not put passwords, DSC PINs or OTPs in an enquiry. Share identity and signed records through the agreed document-sharing route."
+      ],
+      "rulesNote": "The final requirements depend on the appointment route and current MCA form. This is an initial preparation list, not a universal statutory attachment list.",
+      "documents": [
+        "Company CIN, constitutional documents and current director details",
+        "Proposed director's identity, address and contact records",
+        "Existing DIN and DSC status, where available",
+        "Proposed designation and appointment date",
+        "Consent to act and eligibility declarations for review",
+        "Relevant board or member approvals, appointment records and supporting documents",
+        "Earlier applications, MCA queries and any proposed regularisation needing separate review"
+      ],
+      "steps": [
+        "Share the proposed role, appointment date and company records.",
+        "Review eligibility, the approval route and signing requirements, then confirm the filing scope.",
+        "Prepare the MCA form and attachments, including consent and declaration where the appointment requires them.",
+        "File DIR-12 on the MCA portal and retain the acknowledgement.",
+        "Follow up on filing status and support the statutory-record update within the agreed scope."
+      ],
+      "pitfalls": [
+        "Assuming a selected package itself appoints the director.",
+        "Leaving DIN or DSC status unconfirmed before choosing Plus or Complete.",
+        "Treating regularisation as automatic when Complete is selected.",
+        "Sending passwords, DSC PINs or OTPs in an enquiry.",
+        "Using an outdated DIR-12 instruction kit instead of the current MCA form."
+      ],
+      "fee": {
+        "starting": "₹2,500",
+        "note": "Published Focused professional fee for required document drafting and DIR-12 filing for one director. Plus is ₹4,500 and includes the listed DSC and DIN work. Complete is ₹5,500 and also lists regularisation for one director. Government fees, GST and third-party costs are extra unless a written quote includes them."
+      },
+      "cardTitle": "Add a Director Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering appointment records, DIR-12 preparation and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the add-a-director checklist PDF",
+      "downloadLabel": "Download Instant Professionals Add a Director Checklist PDF",
+      "glance": {
+        "applicability": "Companies preparing to appoint a director and file the applicable MCA appointment form.",
+        "portal": "Ministry of Corporate Affairs: mca.gov.in",
+        "form": "DIR-12 for appointment particulars, consent and declaration."
+      },
+      "documentNotes": [
+        "DIR-12 records appointment particulars and includes the director's consent and declaration. Check the current MCA DIR-12 instruction kit before filing.",
+        "Share identity and signed records through the agreed document-sharing route. Do not put passwords, DSC PINs or OTPs in an enquiry."
+      ],
+      "doubleCheck": [
+        "The proposed director's DIN and DSC status are known before package selection.",
+        "Consent, eligibility declarations and approval records match the appointment date.",
+        "Regularisation is reviewed separately if Complete is being considered.",
+        "Identity papers will be shared only through an agreed secure channel."
+      ],
+      "nextSteps": [
+        "Retain the DIR-12 acknowledgement.",
+        "Track MCA status and respond to queries within the agreed scope.",
+        "Update statutory records after the filing is accepted.",
+        "Handle DIN, DSC or KYC work separately unless the selected package includes it."
+      ]
+    },
+    {
+      "page": "director-resignation-removal.html",
+      "slug": "Director-Resignation-Removal",
+      "idPrefix": "director-cessation-checklist",
+      "shortName": "Director Resignation or Removal",
+      "headerLabel": "ALL-INDIA MCA DIRECTOR CESSATION",
+      "kicker": "PAN-INDIA DIRECTOR RESIGNATION AND REMOVAL",
+      "title": "Director Resignation and Removal Checklist",
+      "positioning": "Instant Professionals supports review of notices, company records and applicable MCA filings for director resignation or removal across India.",
+      "whoNeeds": "Companies and directors use this list when a cessation is being planned. Identify whether the request concerns a resignation or a proposed removal before choosing a package. The evidence and company process need separate review.",
+      "rules": [
+        "DIR-11 concerns a director's notice of resignation. It should not be described as a general removal filing. Confirm current forms and instructions before submission.",
+        "DIR-11 applies to resignation, not removal merely described as being with consent.",
+        "Review the director's DIR-11 requirement separately from the company's DIR-12 work. Selecting a package does not mean both forms apply to every case.",
+        "The listed packages cover agreed drafting and filing support for one director. They do not promise a contested-removal resolution, litigation representation or release from past responsibilities.",
+        "Align the dates and supporting records before submission, and retain acknowledgements for follow-up."
+      ],
+      "rulesNote": "Do not treat a resignation notice and a proposed removal as interchangeable instructions. Tell the team the intended route, relevant dates, available approvals and whether the matter is disputed.",
+      "documents": [
+        "Company CIN, constitutional documents and current director details",
+        "Director DIN, designation, appointment records and signing arrangements",
+        "Resignation notice, delivery evidence and the dates in the records",
+        "Removal notices, meeting records, resolutions and correspondence",
+        "Earlier MCA filings, acknowledgements and pending queries",
+        "Any dispute or court order affecting the request"
+      ],
+      "steps": [
+        "Identify whether the request is a resignation or a proposed removal.",
+        "Review notices, company records, dates and any dispute before confirming the route.",
+        "Agree the included forms and drafting scope for the one director covered by the package.",
+        "Prepare and file the applicable DIR-11 and/or DIR-12 work, then retain acknowledgements.",
+        "Follow up on MCA status. Contested removal or litigation needs a separate written scope."
+      ],
+      "pitfalls": [
+        "Treating resignation and removal as the same service.",
+        "Describing DIR-11 as a general removal filing.",
+        "Assuming both DIR-11 and DIR-12 apply to every cessation.",
+        "Expecting a package to resolve a contested removal or provide litigation representation.",
+        "Sending passwords, DSC PINs or OTPs in an enquiry."
+      ],
+      "fee": {
+        "starting": "₹2,500",
+        "note": "Published Focused professional fee for required document drafting and applicable DIR-12 / DIR-11 filing support for one director resignation, as agreed. Extended is ₹4,000 and adds the listed DIR-11 resignation filing support where applicable and DIR-12 cessation filing support after review. Government fees, GST and third-party costs are extra unless a written quote includes them."
+      },
+      "cardTitle": "Director Resignation and Removal Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering resignation and removal records, DIR-11 and DIR-12 notes, and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the director cessation checklist PDF",
+      "downloadLabel": "Download Instant Professionals Director Resignation Removal Checklist PDF",
+      "glance": {
+        "applicability": "Companies and directors preparing a resignation or a proposed removal, after the route is identified.",
+        "portal": "Ministry of Corporate Affairs: mca.gov.in",
+        "form": "DIR-11 for a director's resignation notice; DIR-12 for the company's cessation filing where applicable."
+      },
+      "documentNotes": [
+        "DIR-11 is the director's resignation notice to the Registrar. Review that requirement separately from the company's DIR-12 work.",
+        "This is an initial preparation list, not a universal attachment checklist. Share signed records through the agreed document-sharing route."
+      ],
+      "doubleCheck": [
+        "Resignation and removal have been distinguished before package selection.",
+        "Notice dates, delivery evidence and company records are aligned.",
+        "Any dispute or court order has been disclosed.",
+        "The package is not being treated as litigation or contested-removal support."
+      ],
+      "nextSteps": [
+        "Retain DIR-11 and DIR-12 acknowledgements where those forms apply.",
+        "Track MCA status and respond to queries within the agreed scope.",
+        "Keep the resignation or removal records with the company file.",
+        "Review a replacement-director appointment as a separate engagement if needed."
+      ]
+    },
+    {
+      "page": "change-registered-office.html",
+      "slug": "Change-Registered-Office",
+      "idPrefix": "registered-office-checklist",
+      "shortName": "Change of Registered Office",
+      "headerLabel": "ALL-INDIA MCA REGISTERED OFFICE CHANGE",
+      "kicker": "PAN-INDIA COMPANY REGISTERED-OFFICE CHANGE",
+      "title": "Change of Registered Office Checklist",
+      "positioning": "Instant Professionals supports approval, address-proof and MCA filing work for a company's registered-office change across India.",
+      "whoNeeds": "Companies use this list when planning a registered-office move. Share current and proposed addresses, including city, State and PIN code, before selecting a package.",
+      "rules": [
+        "A move within the same locality, across local limits, across Registrar jurisdiction or across a State boundary should not be treated as the same filing exercise.",
+        "INC-22 concerns notice of the situation or change of the company's registered office. Check the current registered-office forms and instruction kits before filing.",
+        "Where an authority approval is required, the address-update work must follow the applicable process.",
+        "Listed packages include PAN and TAN amendments within their stated scope. GST, bank, licence or other records may still need separate changes.",
+        "Advertisements, specialist work and other outside charges are included only if expressly agreed."
+      ],
+      "rulesNote": "Confirm the exact documents and their validity against the current MCA instructions. Send premises and signed company records through an agreed document-sharing route.",
+      "documents": [
+        "Company CIN, current MCA master data and constitutional documents",
+        "Complete old and new addresses, moving date and reason for the change",
+        "Ownership or occupancy evidence for the new premises",
+        "Owner consent where applicable",
+        "Recent utility evidence and other address-verification records",
+        "Company approvals, director signing arrangements and any earlier query"
+      ],
+      "steps": [
+        "Share current and proposed addresses, including city, State and PIN code.",
+        "Identify whether the move stays local, crosses local limits, changes Registrar jurisdiction or crosses a State.",
+        "Confirm approvals, forms, sequencing and dates, then draft the agreed documents.",
+        "File the applicable MCA forms and retain acknowledgements.",
+        "Coordinate the listed PAN and TAN amendments, and plan any GST, bank or licence updates separately."
+      ],
+      "pitfalls": [
+        "Treating every office move as the same INC-22 exercise.",
+        "Selecting a package before the old and new locations are known.",
+        "Assuming an MCA update automatically changes GST, bank or licence records.",
+        "Treating a submitted form as immediate approval or a public-record change.",
+        "Sending passwords, DSC PINs or OTPs in the enquiry message."
+      ],
+      "fee": {
+        "starting": "₹4,500",
+        "note": "Published Focused professional fee for drafting, MCA address-change support and PAN/TAN amendments. Plus is ₹5,500 and adds listed MGT-14 filing. Complete is ₹19,500 for the listed inter-state shift work. Government fees, GST and third-party costs are extra unless a written quote includes them."
+      },
+      "cardTitle": "Change of Registered Office Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering address-change records, route checks, INC-22 notes and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the registered-office checklist PDF",
+      "downloadLabel": "Download Instant Professionals Change Registered Office Checklist PDF",
+      "glance": {
+        "applicability": "Companies preparing a registered-office move after the old and new locations are identified.",
+        "portal": "Ministry of Corporate Affairs: mca.gov.in",
+        "form": "INC-22 for notice of situation or change; MGT-14 or Regional Director filings where the route requires them."
+      },
+      "documentNotes": [
+        "INC-22 concerns notice of the situation or change of the company's registered office. Confirm current MCA instructions before filing.",
+        "Do not include passwords, DSC PINs or OTPs in the enquiry message. Send premises records through an agreed document-sharing route."
+      ],
+      "doubleCheck": [
+        "City, State and PIN code are known for both the old and new addresses.",
+        "The route is classified before a package is selected.",
+        "Premises occupancy evidence and owner consent are ready where they apply.",
+        "PAN/TAN amendments are not assumed to update GST, bank or licence records."
+      ],
+      "nextSteps": [
+        "Retain MCA acknowledgements and any authority approval.",
+        "Check the public MCA record after processing.",
+        "Complete the listed PAN and TAN amendments within the package scope.",
+        "Plan GST, bank, licence and other record updates separately."
+      ]
+    },
+    {
+      "page": "company-name-change.html",
+      "slug": "Company-Name-Change",
+      "idPrefix": "company-name-checklist",
+      "shortName": "Company Name Change",
+      "headerLabel": "ALL-INDIA MCA COMPANY NAME CHANGE",
+      "kicker": "PAN-INDIA PRIVATE COMPANY NAME CHANGE",
+      "title": "Company Name Change Checklist",
+      "positioning": "Instant Professionals supports name availability, corporate approval, constitutional-document and MCA filing work for a company name change across India. Name availability and approval are not guaranteed.",
+      "whoNeeds": "Companies use this list when planning a legal name change. Start with the current company records and the reasons for the proposed name. Name reservation is an initial step, not evidence that the legal name has changed.",
+      "rules": [
+        "The INC-24 instructions describe the name-change application and checks for RUN name reservation and MGT-14 records. Confirm current requirements before filing.",
+        "The applicable company approvals, constitutional amendments and name-change application must be completed after reservation.",
+        "Provide any existing RUN, MGT-14 or INC-24 application references and pending queries so the work starts from the correct stage.",
+        "Unusual names, regulated activities, filing defaults or disputed rights may require additional review.",
+        "Bank records, licences, contracts, domains and other business records may need separate follow-up and should not be assumed to be included."
+      ],
+      "rulesNote": "Review the resulting certificate and MCA record before coordinating updates elsewhere. Processing time and authority acceptance cannot be guaranteed.",
+      "documents": [
+        "Company CIN, current certificate, MCA master data, memorandum and articles",
+        "Proposed names, reasons for the change and relevant business-object details",
+        "Existing name-reservation acknowledgement and validity, if already obtained",
+        "Board and member approvals, resolution dates and any MGT-14 acknowledgement",
+        "Filing status, pending applications or queries",
+        "Signatory DSC details",
+        "Registrations that will need updates after the new name is approved"
+      ],
+      "steps": [
+        "Share current company records, proposed names and the reason for the change.",
+        "Review name availability, existing reservations and any pending MCA queries.",
+        "Complete the applicable approvals, constitutional amendments and name-change application.",
+        "Check the revised certificate and MCA record after approval.",
+        "Coordinate the listed PAN/TAN updates, and GST or MSME updates only if the selected package includes them."
+      ],
+      "pitfalls": [
+        "Treating name reservation as completion of the legal name change.",
+        "Starting a fresh application without disclosing an existing RUN, MGT-14 or INC-24 reference.",
+        "Assuming bank, licence, contract or domain updates are included.",
+        "Selecting Extended without confirming GST and MSME modification needs.",
+        "Sending passwords, DSC PINs or OTPs in an enquiry."
+      ],
+      "fee": {
+        "starting": "₹13,500",
+        "note": "Published Focused professional fee for the listed private-company name-change work, including document drafting, name approval, the name-change application, MOA/AOA changes and PAN/TAN modifications. Extended is ₹25,200 and also lists GST and MSME modifications. Government fees, taxes, stamp duty and third-party charges remain additional unless expressly included."
+      },
+      "cardTitle": "Company Name Change Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering name-change records, RUN, MGT-14 and INC-24 notes, and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the company name-change checklist PDF",
+      "downloadLabel": "Download Instant Professionals Company Name Change Checklist PDF",
+      "glance": {
+        "applicability": "Private companies preparing a legal name change after current records and proposed names are identified.",
+        "portal": "Ministry of Corporate Affairs: mca.gov.in",
+        "form": "RUN name reservation, MGT-14 where required, and INC-24 for the name-change application."
+      },
+      "documentNotes": [
+        "The INC-24 instructions describe the name-change application and checks for RUN name reservation and MGT-14 records.",
+        "Share documents through the agreed route. Do not include passwords, DSC PINs or OTPs in an enquiry."
+      ],
+      "doubleCheck": [
+        "Any existing reservation or pending application reference is disclosed.",
+        "Board and member approvals are identified before filing.",
+        "The selected package matches the follow-up updates actually needed.",
+        "Name approval is not being treated as a guaranteed outcome."
+      ],
+      "nextSteps": [
+        "Review the revised certificate and MCA record.",
+        "Complete the listed PAN and TAN modifications.",
+        "Handle GST and MSME modifications only if Extended is selected.",
+        "Plan bank, licence, contract and domain updates separately."
+      ]
+    },
+    {
+      "page": "llp-name-change.html",
+      "slug": "LLP-Name-Change",
+      "idPrefix": "llp-name-checklist",
+      "shortName": "LLP Name Change",
+      "headerLabel": "ALL-INDIA MCA LLP NAME CHANGE",
+      "kicker": "PAN-INDIA LLP NAME CHANGE",
+      "title": "LLP Name Change Fees and Documents Checklist",
+      "positioning": "Instant Professionals supports name-reservation, partner-approval, agreement and MCA filing work for an LLP name change across India. A name reservation does not by itself complete the LLP name change.",
+      "whoNeeds": "LLPs use this list when planning a name change. Agree the proposed name, approval route and included amendments before work begins. Flag any simultaneous business-activity or partner changes before selecting a package.",
+      "rules": [
+        "Both published packages list required drafting, one RUN-LLP name approval application, the revised-certificate process, LLP agreement revision and filing, and PAN and TAN amendments.",
+        "Extended additionally lists GST registration and Udyam amendments.",
+        "One name approval application does not mean unlimited fresh applications or guaranteed approval.",
+        "Stamp duty and notary costs are not included in the Extended agreement-revision item.",
+        "Bank records, contracts, licences and other updates require an agreed responsibility and scope."
+      ],
+      "rulesNote": "The final attachment list depends on the LLP agreement, approval route and current MCA Form 5 instructions. Confirm additional applications, resubmissions and unrelated pending matters in the quotation.",
+      "documents": [
+        "LLPIN, existing incorporation certificate and current LLP details",
+        "Latest LLP agreement, amendments and the relevant name-change procedure",
+        "Proposed names and reasons for the change",
+        "Any existing RUN-LLP reservation, SRN, approval or query",
+        "Partner consent or decision records and any authority direction",
+        "Designated-partner signing details and DSC status",
+        "PAN, TAN, GST and Udyam records for the amendments selected"
+      ],
+      "steps": [
+        "Check the LLP agreement, partner approvals, proposed names and any existing reservation.",
+        "Confirm the route and quote, including any activity or partner changes.",
+        "Reserve the name through RUN-LLP, then prepare the name-change and agreement filings.",
+        "Keep acknowledgements and respond to portal queries.",
+        "Check the revised certificate, then complete only the included record amendments."
+      ],
+      "pitfalls": [
+        "Treating RUN-LLP reservation as completion of the name change.",
+        "Assuming the engagement covers simultaneous activity or partner changes.",
+        "Treating one name application as unlimited attempts.",
+        "Assuming Focused includes GST or Udyam amendments.",
+        "Sending passwords, DSC PINs or OTPs in an enquiry."
+      ],
+      "fee": {
+        "starting": "₹4,500",
+        "note": "Published Focused professional fee for drafting, one RUN-LLP application, revised certificate, agreement revision and filing, and PAN/TAN amendments. Extended is ₹8,500 and also lists GST and Udyam amendments. Government fees, stamp duty, GST and third-party costs are extra unless included in a written quote."
+      },
+      "cardTitle": "LLP Name Change Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering LLP name-change records, RUN-LLP and agreement filing notes, and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the LLP name-change checklist PDF",
+      "downloadLabel": "Download Instant Professionals LLP Name Change Checklist PDF",
+      "glance": {
+        "applicability": "LLPs preparing a name change after the agreement, approvals and proposed names are identified.",
+        "portal": "Ministry of Corporate Affairs: mca.gov.in",
+        "form": "RUN-LLP for name reservation, LLP Form 5 for the name change, and linked Form 3 for the agreement."
+      },
+      "documentNotes": [
+        "Current MCA LLP Form 5 instructions and portal requirements govern the filing.",
+        "Flag simultaneous business-activity or partner changes before selecting a package."
+      ],
+      "doubleCheck": [
+        "The LLP agreement's name-change procedure has been checked.",
+        "Any existing RUN-LLP reservation or query is disclosed.",
+        "The selected package matches the amendments actually needed.",
+        "Bank, contract and licence updates are allocated separately."
+      ],
+      "nextSteps": [
+        "Check the revised certificate and approved name.",
+        "Complete the listed PAN and TAN amendments.",
+        "Handle GST and Udyam amendments only if Extended is selected.",
+        "Plan bank, contract and licence updates separately."
+      ]
+    },
+    {
+      "page": "llp-name-change-procedure.html",
+      "slug": "LLP-Name-Change-Procedure",
+      "idPrefix": "llp-name-procedure-checklist",
+      "shortName": "LLP Name Change Procedure",
+      "headerLabel": "ALL-INDIA LLP NAME-CHANGE PROCEDURE",
+      "kicker": "PAN-INDIA RUN-LLP, FORM 5 AND FORM 3",
+      "title": "LLP Name Change Procedure Checklist",
+      "positioning": "This procedure checklist follows the Instant Professionals LLP name-change guide for filings across India. RUN-LLP reserves the proposed name; Form 5, the linked agreement filing and registrar processing still need to be completed.",
+      "whoNeeds": "LLPs use this list to plan the filing sequence. Review the LLP agreement's name-change procedure and the reason for the change. Prepare the decision or consent required by that procedure.",
+      "rules": [
+        "Where proceeding by consent of all partners, document that consent. A change directed by an authority requires its supporting order or direction.",
+        "Check the proposed name before applying, including potential trademark conflicts. MCA name reservation and trademark clearance serve different purposes.",
+        "If business activities are also changing, review that change separately because the Form 5 instructions ask for the relevant Form 3 SRN in that situation.",
+        "MCA's Form 5 instruction kit requires Form 3 as a linked form for the agreement change. Do not treat it as an optional later task.",
+        "The listed package includes one name approval application, not unlimited attempts. Registrar approval is not guaranteed."
+      ],
+      "rulesNote": "Check the current MCA Form 5 instruction kit and RUN-LLP help before filing. Packages and enquiry sit on the LLP name change service page.",
+      "documents": [
+        "LLPIN, current incorporation details, registered office information and LLP contact details",
+        "The existing LLP agreement, the applicable name-change clause and the proposed amendment",
+        "Partner consent, minutes or resolution supporting the selected approval route",
+        "An authority's direction where applicable",
+        "The approved RUN-LLP reservation SRN and the exact reserved name",
+        "Confirmation that the reservation remains valid",
+        "Valid DSCs and MCA signatory details, plus records needed for PAN, TAN and any other included amendments"
+      ],
+      "steps": [
+        "Confirm the proposed name, agreement procedure and required partner approvals.",
+        "Apply to reserve the name through RUN-LLP and review any resubmission or rejection before continuing.",
+        "Prepare LLP Form 5 using the approved reservation SRN and supporting records.",
+        "Coordinate the agreement amendment and linked LLP Form 3.",
+        "Complete signatures, uploads and fees, retain acknowledgements, then check the revised certificate after approval."
+      ],
+      "pitfalls": [
+        "Stopping after name reservation.",
+        "Treating Form 3 as an optional later task.",
+        "Using an expired reservation SRN.",
+        "Assuming Focused includes GST or Udyam amendments.",
+        "Treating MCA name reservation as trademark clearance."
+      ],
+      "fee": {
+        "starting": "₹4,500",
+        "note": "This procedure page publishes the Focused package at ₹4,500, listing required drafting, one RUN-LLP name approval application, the revised certificate process, agreement revision and filing, and PAN and TAN amendments. Extended at ₹8,500 also lists GST and Udyam amendments. Government fees, statutory charges, stamp duty, GST, notary and third-party costs are additional unless expressly included."
+      },
+      "cardTitle": "LLP Name Change Procedure Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable procedure checklist covering RUN-LLP, Form 5, linked Form 3, partner approvals and post-approval updates. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the LLP name-change procedure checklist PDF",
+      "downloadLabel": "Download Instant Professionals LLP Name Change Procedure Checklist PDF",
+      "glance": {
+        "applicability": "LLPs planning the filing sequence for a name change, including reservation, Form 5 and linked Form 3.",
+        "portal": "Ministry of Corporate Affairs: mca.gov.in",
+        "form": "RUN-LLP, LLP Form 5 and linked LLP Form 3."
+      },
+      "documentNotes": [
+        "Check that the RUN-LLP reservation remains valid and that the reserved name matches Form 5 exactly.",
+        "If business activities are also changing, the Form 5 instructions ask for the relevant Form 3 SRN."
+      ],
+      "doubleCheck": [
+        "Partner consent or the authority direction matches the agreement procedure.",
+        "The reservation SRN is approved and still valid.",
+        "Form 3 is planned as a linked filing, not a later optional task.",
+        "Post-approval bank and contract updates are not assumed to be package inclusions."
+      ],
+      "nextSteps": [
+        "Obtain and check the revised certificate.",
+        "Update relevant records using the approved name.",
+        "Complete PAN and TAN amendments listed in the package.",
+        "Agree GST, Udyam, bank and contract updates separately where they are not included."
+      ]
+    },
+    {
+      "page": "moa-aoa-amendment.html",
+      "slug": "MOA-AOA-Amendment",
+      "idPrefix": "moa-aoa-amendment-checklist",
+      "shortName": "MOA and AOA Amendment",
+      "headerLabel": "ALL-INDIA MCA CONSTITUTIONAL AMENDMENT",
+      "kicker": "PAN-INDIA MOA AND AOA AMENDMENT",
+      "title": "MOA and AOA Amendment Checklist",
+      "positioning": "Instant Professionals supports corporate approval, drafting and MCA filing work for memorandum or articles amendments across India.",
+      "whoNeeds": "Companies use this list when changing business objects or internal governance provisions. Identify the exact clauses and the intended change. The memorandum and articles serve different purposes.",
+      "rules": [
+        "Provide both the current and proposed text. Explain whether the change is to business objects or internal governance provisions.",
+        "The applicable route depends on the company and the clause. Additional regulatory approvals, historic corrections or disputed provisions need a separate scope review.",
+        "MGT-14 concerns filing resolutions and agreements. Check current instructions and any linked constitutional-document forms for the selected purpose.",
+        "The listed packages retain private-company capital limits: Focused for authorised capital up to ₹1 lakh, Extended up to ₹40 lakhs.",
+        "A company name change, registered-office change or capital increase can involve separate steps and should not be assumed to be covered by the amendment package."
+      ],
+      "rulesNote": "The quote should identify the exact clauses being amended and confirm any revised AOA or linked-form work required. No approval or fixed processing time is guaranteed.",
+      "documents": [
+        "Company CIN, MCA master data and latest memorandum and articles",
+        "Existing and proposed clause wording, with reasons for each change",
+        "Company type, authorised capital and member or share-class details",
+        "Board and member approvals, notices, explanatory statements and dates",
+        "Earlier resolution filings, pending queries and relevant orders",
+        "Signatory DSC status"
+      ],
+      "steps": [
+        "Identify the exact clauses and the intended business or governance change.",
+        "Compare the proposed wording with the latest constitutional documents and company records.",
+        "Confirm the applicable approvals, notices and explanatory statements.",
+        "Prepare the revised MOA or AOA and file MGT-14 for the special resolution where required.",
+        "Retain acknowledgements and keep the amended constitutional documents with the company records."
+      ],
+      "pitfalls": [
+        "Drafting a change without the current clause text.",
+        "Treating MOA and AOA amendments as the same exercise.",
+        "Assuming a name, office or capital change is covered by the amendment package.",
+        "Selecting a package without checking the authorised-capital band.",
+        "Sending passwords, DSC PINs or OTPs in an enquiry."
+      ],
+      "fee": {
+        "starting": "₹6,200",
+        "note": "Published Focused professional fee for the listed EGM papers, resolutions, revised MOA and MGT-14 filing, for authorised capital up to ₹1 lakh. Extended is ₹11,200 for authorised capital up to ₹40 lakhs. Government fees, stamp duty, GST and third-party charges are extra unless included."
+      },
+      "cardTitle": "MOA and AOA Amendment Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering clause-change records, approval notes, MGT-14 filing and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the MOA and AOA amendment checklist PDF",
+      "downloadLabel": "Download Instant Professionals MOA AOA Amendment Checklist PDF",
+      "glance": {
+        "applicability": "Companies preparing to amend memorandum or articles clauses after the current and proposed text are identified.",
+        "portal": "Ministry of Corporate Affairs: mca.gov.in",
+        "form": "MGT-14 for resolutions and agreements, plus any linked constitutional-document form the purpose requires."
+      },
+      "documentNotes": [
+        "The final checklist depends on the clause and company. Share documents through the agreed route.",
+        "Confirm any revised AOA or linked-form work in the quote; the listed packages emphasise the revised MOA and MGT-14 filing."
+      ],
+      "doubleCheck": [
+        "Current and proposed clause wording are both available.",
+        "Authorised capital matches the selected package band.",
+        "Board and member approval records are identified.",
+        "Name, office or capital changes are scoped separately if they are also planned."
+      ],
+      "nextSteps": [
+        "Retain MGT-14 and any linked-form acknowledgements.",
+        "Keep the revised MOA and AOA with the company records.",
+        "Track MCA status and respond to queries within the agreed scope.",
+        "Print or circulate updated constitutional documents only after the amendment is complete."
+      ]
+    },
+    {
+      "page": "moa-aoa-printing.html",
+      "slug": "MOA-AOA-Printing",
+      "idPrefix": "moa-aoa-printing-checklist",
+      "shortName": "MOA and AOA Printing",
+      "headerLabel": "ALL-INDIA MOA AND AOA PRINTING",
+      "kicker": "PAN-INDIA CONSTITUTIONAL DOCUMENT PRINTING",
+      "title": "MOA and AOA Printing Checklist",
+      "positioning": "Instant Professionals supports preparation and organised printing of updated constitutional documents and company records across India. A printing request does not itself amend the company documents or complete an MCA filing.",
+      "whoNeeds": "Companies use this list when they need printed MOA and AOA copies. Confirm the source documents and printing requirements before work begins. This is an enquiry checklist, not a statutory filing checklist.",
+      "rules": [
+        "Confirm the MOA and AOA versions supplied for printing, including any approved amendments that must appear in those files.",
+        "Agree copy quantities, paper size, binding and a print proof before production.",
+        "The Focused package lists 25 copies total across MOA and AOA combined. Confirm the split before printing.",
+        "Plus lists 50 copies of MOA and AOA. Complete lists 100 copies of MOA and AOA.",
+        "Binding, certification, special paper or courier charges are included only if the quotation confirms them. Drafting amendments, legal review, certification and MCA filings are separate unless expressly included."
+      ],
+      "rulesNote": "If the wording needs to change, discuss MOA and AOA amendment support separately before finalising the print version. Proof approval and any revisions affect the production start.",
+      "documents": [
+        "Exact company name and CIN",
+        "The MOA and AOA files to be printed, with their version or date",
+        "Any approved amendments that need to be reflected in the supplied documents",
+        "Number of copies, paper size and preferred binding or format",
+        "Whether separate documents or combined sets are required",
+        "Requested delivery date and delivery location",
+        "The recipient for the printed copies"
+      ],
+      "steps": [
+        "Share the company name, document files, version dates and printing brief.",
+        "Confirm the split between MOA and AOA, format, binding and delivery requirements.",
+        "Review a print proof for company name, page order, missing pages and legibility.",
+        "Approve production only after the proof and quotation are confirmed.",
+        "Receive the agreed copies and keep the approved source files with the company records."
+      ],
+      "pitfalls": [
+        "Printing an outdated MOA or AOA version.",
+        "Assuming Focused 25 copies means 25 of each document.",
+        "Treating printing as an amendment or MCA filing.",
+        "Approving production before checking the proof.",
+        "Assuming courier, binding or certification charges are included."
+      ],
+      "fee": {
+        "starting": "₹3,200",
+        "note": "Published Focused professional fee for 25 copies total across MOA and AOA combined, with the split confirmed before printing. Plus is ₹5,200 for 50 copies of MOA and AOA. Complete is ₹8,200 for 100 copies of MOA and AOA. Printing or delivery charges beyond the listed package are confirmed in the quotation."
+      },
+      "cardTitle": "MOA and AOA Printing Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering source files, copy counts, proof checks and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the MOA and AOA printing checklist PDF",
+      "downloadLabel": "Download Instant Professionals MOA AOA Printing Checklist PDF",
+      "glance": {
+        "applicability": "Companies that need printed copies of an agreed MOA and AOA version.",
+        "portal": "Ministry of Corporate Affairs remains the source for the underlying company record: mca.gov.in",
+        "form": "No MCA filing is included. Printing uses the agreed source files."
+      },
+      "documentNotes": [
+        "This is an enquiry checklist, not a statutory filing checklist. Confirm document version, output format and charges before proceeding.",
+        "If the document version is uncertain, resolve that before approving the print proof."
+      ],
+      "doubleCheck": [
+        "The supplied files are the final intended versions.",
+        "Copy counts and the MOA/AOA split are confirmed.",
+        "The proof has been checked for name, page order and missing pages.",
+        "Delivery location, schedule and extra charges are agreed."
+      ],
+      "nextSteps": [
+        "Keep the approved source files and proof.",
+        "Check the delivered copies against the approved proof.",
+        "Store printed sets with the company records.",
+        "Use amendment support separately if the wording still needs to change."
+      ]
+    },
+    {
+      "page": "increase-authorised-capital.html",
+      "slug": "Increase-Authorised-Capital",
+      "idPrefix": "authorised-capital-checklist",
+      "shortName": "Increase Authorised Share Capital",
+      "headerLabel": "ALL-INDIA MCA AUTHORISED CAPITAL INCREASE",
+      "kicker": "PAN-INDIA AUTHORISED SHARE CAPITAL INCREASE",
+      "title": "Increase Authorised Share Capital Checklist",
+      "positioning": "Instant Professionals supports corporate approval, constitutional-document and MCA filing work for an increase in authorised capital across India. Increasing authorised capital does not itself allot shares or bring investment into the company.",
+      "whoNeeds": "Companies use this list when planning to raise the permitted capital ceiling. Confirm the existing capital ceiling and the proposed increase before planning a share issue. Provide both figures so the quote can confirm the applicable band.",
+      "rules": [
+        "Form SH-7 is the notice for alteration of share capital. Confirm current form instructions and applicable approvals before filing.",
+        "Any subsequent allotment, investor documentation or related filing needs its own scope review.",
+        "Any articles amendment, linked resolution filing or correction of historic records must be identified in the written quote.",
+        "The listed professional packages are ₹3,700, ₹4,700 and ₹5,700 for the stated capital bands. The package price is not a calculation of statutory charges.",
+        "MCA fees, stamp duty, taxes and outside charges are additional unless expressly included. Filing acceptance and processing time are not guaranteed."
+      ],
+      "rulesNote": "The final checklist depends on the company and transaction. Share records through the agreed document-sharing route. Do not put passwords, DSC PINs or OTPs in an enquiry.",
+      "documents": [
+        "Company CIN, current MCA master data and latest memorandum and articles",
+        "Existing and proposed authorised capital",
+        "Share classes, number of shares and face value",
+        "Current paid-up capital and the intended fundraising or share-issue plan",
+        "Board and member approval records, notices, resolutions and relevant dates",
+        "Earlier capital filings, acknowledgements and pending queries",
+        "Signatory DSC status"
+      ],
+      "steps": [
+        "Confirm existing and proposed authorised capital, share classes and face value.",
+        "Review the memorandum, articles and existing capital figures.",
+        "Prepare the applicable approvals and identify any articles amendment or linked filing.",
+        "File SH-7 and retain the acknowledgement.",
+        "Treat any later allotment or investor documentation as a separate scope."
+      ],
+      "pitfalls": [
+        "Treating an authorised-capital increase as a share allotment.",
+        "Selecting a package without both existing and proposed capital figures.",
+        "Assuming articles amendments or historic corrections are automatically included.",
+        "Treating the professional package price as the MCA fee.",
+        "Sending passwords, DSC PINs or OTPs in an enquiry."
+      ],
+      "fee": {
+        "starting": "₹3,700",
+        "note": "Published Focused professional fee for an increase in authorised capital of up to ₹10 lakhs. Plus is ₹4,700 for an increase of up to ₹25 lakhs. Complete is ₹5,700 for an increase of up to ₹100 lakhs. MCA fees, stamp duty, GST and outside charges are extra unless a written quote includes them."
+      },
+      "cardTitle": "Authorised Capital Increase Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering capital records, SH-7 notes, package bands and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the authorised-capital checklist PDF",
+      "downloadLabel": "Download Instant Professionals Increase Authorised Capital Checklist PDF",
+      "glance": {
+        "applicability": "Companies preparing to raise the authorised-capital ceiling before any later share issue.",
+        "portal": "Ministry of Corporate Affairs: mca.gov.in",
+        "form": "SH-7 notice for alteration of share capital."
+      },
+      "documentNotes": [
+        "Provide both the existing and proposed authorised capital so the quote can confirm the applicable band.",
+        "Increasing authorised capital changes the permitted ceiling. It does not itself allot shares."
+      ],
+      "doubleCheck": [
+        "Existing and proposed capital figures are both known.",
+        "The selected package matches the increase band.",
+        "Any articles amendment or linked filing is identified in the quote.",
+        "A later allotment is not assumed to be included."
+      ],
+      "nextSteps": [
+        "Retain the SH-7 acknowledgement.",
+        "Update the memorandum and company capital records.",
+        "Track MCA status within the agreed scope.",
+        "Scope any subsequent allotment or investor documentation separately."
+      ]
+    },
+    {
+      "page": "share-transfer-transmission.html",
+      "slug": "Share-Transfer-Transmission",
+      "idPrefix": "share-transfer-checklist",
+      "shortName": "Share Transfer and Transmission",
+      "headerLabel": "ALL-INDIA SHARE TRANSFER AND TRANSMISSION",
+      "kicker": "PAN-INDIA COMPANY SHARE OWNERSHIP CHANGE",
+      "title": "Share Transfer and Transmission Checklist",
+      "positioning": "Instant Professionals supports instrument, approval, register and certificate work for transfer or transmission of company shares across India.",
+      "whoNeeds": "Companies and shareholders use this list when ownership of shares is changing. Identify the ownership change and how the shares are held before preparing documents. Also identify restrictions, pledges, disputes and pending requests.",
+      "rules": [
+        "Section 56 distinguishes transfer from transmission by operation of law. Confirm the current rules and the company or depository process before execution.",
+        "SH-4 is a securities-transfer instrument for the applicable physical-share route. It should not be treated as a universal transmission form.",
+        "Check whether a depository process or dematerialisation requirement applies before using physical-transfer documents.",
+        "SH-4 work applies only where the transfer route requires it. The quote confirms the documents for a transmission or demat case.",
+        "Valuation, tax advice, foreign-exchange review or reporting, depository work and any additional approvals are confirmed separately rather than assumed to be included."
+      ],
+      "rulesNote": "The final evidence depends on the route. Share private documents through the agreed route and never include account passwords or OTPs in an enquiry. No acceptance or fixed completion time is guaranteed.",
+      "documents": [
+        "Company CIN, current articles, register of members and shareholder agreements",
+        "Share class, quantity, certificate or demat details and current holder",
+        "Transferor and transferee details, authorisations and residency where relevant",
+        "Transfer consideration, dates and any existing transfer instrument",
+        "Transmission event and entitlement records, such as death or succession papers",
+        "Restrictions, pledges, disputes, missing certificates or pending requests"
+      ],
+      "steps": [
+        "Identify whether the change is a transfer or a transmission, and whether the shares are physical or demat.",
+        "Review articles, agreements, restrictions and the proposed ownership change.",
+        "Confirm the documents for the route, including SH-4 only where the physical-transfer route requires it.",
+        "Complete the agreed drafting, execution and register or certificate updates.",
+        "Keep the updated register, instrument and supporting evidence with the company records."
+      ],
+      "pitfalls": [
+        "Using SH-4 as a universal transmission form.",
+        "Preparing physical-transfer papers when a depository process applies.",
+        "Leaving restrictions, pledges or disputes undisclosed.",
+        "Assuming valuation, tax or foreign-exchange work is included.",
+        "Selecting Complete without confirming a foreign-national or foreign-company party."
+      ],
+      "fee": {
+        "starting": "₹4,200",
+        "note": "Published Focused professional fee for required document drafting, SH-4 execution where the transfer route requires it, and share transfer or transmission support. Plus is ₹6,200 for the listed corporate-party transfer scope. Complete is ₹9,200 for the listed foreign-national or foreign-company transfer scope. Stamp duty, taxes and third-party charges are extra unless a written quote includes them."
+      },
+      "cardTitle": "Share Transfer and Transmission Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering transfer and transmission records, SH-4 notes and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the share transfer checklist PDF",
+      "downloadLabel": "Download Instant Professionals Share Transfer Transmission Checklist PDF",
+      "glance": {
+        "applicability": "Companies and shareholders preparing a voluntary transfer or a transmission by operation of law.",
+        "portal": "Ministry of Corporate Affairs: mca.gov.in, plus any applicable depository process",
+        "form": "SH-4 for the applicable physical-share transfer route; transmission uses entitlement evidence, not SH-4 as a universal form."
+      },
+      "documentNotes": [
+        "Section 56 distinguishes transfer from transmission by operation of law.",
+        "Disputed ownership, missing certificates and incomplete historic records may need a separate scope review."
+      ],
+      "doubleCheck": [
+        "Transfer and transmission have been distinguished.",
+        "Physical versus demat holding is known before documents are prepared.",
+        "Articles and shareholder-agreement restrictions have been reviewed.",
+        "The selected package matches the parties involved."
+      ],
+      "nextSteps": [
+        "Update the register of members and share certificates or demat records.",
+        "Keep the executed instrument and entitlement evidence.",
+        "Confirm any stamp-duty or depository follow-up identified in the quote.",
+        "Scope valuation, tax or foreign-exchange work separately if needed."
+      ]
+    },
+    {
+      "page": "change-llp-agreement.html",
+      "slug": "Change-LLP-Agreement",
+      "idPrefix": "llp-agreement-checklist",
+      "shortName": "Change in LLP Agreement",
+      "headerLabel": "ALL-INDIA MCA LLP AGREEMENT AMENDMENT",
+      "kicker": "PAN-INDIA LLP AGREEMENT CHANGE",
+      "title": "LLP Agreement Amendment Checklist",
+      "positioning": "Instant Professionals supports drafting, partner approval and filing work for amendments to an LLP agreement across India. Signing a deed does not itself confirm that the public record has been updated.",
+      "whoNeeds": "LLPs use this list when changing agreement terms. Identify the clauses to change and the intended effective date before drafting. Changes to contribution, profit-sharing, business activities or partner rights need precise instructions.",
+      "rules": [
+        "LLP Form 3 concerns the agreement and its changes. Check current instructions and any linked forms before filing.",
+        "Drafting a supplementary deed and submitting an MCA form are distinct steps.",
+        "The ₹4,000 Focused package retains the listed supplementary-deed preparation and agreement-change support.",
+        "The written quote must identify execution assistance, Form 3 submission, linked forms and follow-up included for the facts.",
+        "Disputed terms, multiple historic amendments, overdue filings and corrections require a separate scope review. No acceptance or turnaround is guaranteed."
+      ],
+      "rulesNote": "Confirm applicable stamp duty, execution arrangements and outside charges before signing. If partners are joining or leaving, review LLP partner-change support separately.",
+      "documents": [
+        "LLPIN, incorporation details, current agreement and every supplementary agreement",
+        "A clause-by-clause summary of the proposed changes and the commercial reasons",
+        "Partner approvals and signing arrangements",
+        "Proposed execution and effective dates",
+        "Existing and proposed contribution, profit-sharing or business details where affected",
+        "Previous Form 3 acknowledgements",
+        "Linked partner changes and pending MCA queries"
+      ],
+      "steps": [
+        "Identify the clauses to change and the intended effective date.",
+        "Compare the instructions with the existing agreement and MCA records.",
+        "Confirm execution assistance, Form 3 submission and any linked forms in the quote.",
+        "Prepare and execute the supplementary deed, then file the agreed MCA forms.",
+        "Retain acknowledgements and check that the public record reflects the agreed change."
+      ],
+      "pitfalls": [
+        "Treating a signed deed as an updated MCA record.",
+        "Assuming every related filing or correction is included in the package label.",
+        "Leaving historic amendments or overdue filings undisclosed.",
+        "Using an agreement-only engagement when partners are also joining or leaving.",
+        "Sending passwords, DSC PINs or OTPs in an enquiry."
+      ],
+      "fee": {
+        "starting": "₹4,000",
+        "note": "Published Focused professional fee for preparation of a supplementary deed and change in the LLP agreement. Professional fees were updated on 4 October 2026. The written quote confirms execution assistance, Form 3 submission, linked forms and follow-up. Government fees, stamp duty, GST and third-party costs are extra unless a written quote includes them."
+      },
+      "cardTitle": "LLP Agreement Amendment Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering agreement-change records, Form 3 notes and the published starting fee. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the LLP agreement checklist PDF",
+      "downloadLabel": "Download Instant Professionals Change LLP Agreement Checklist PDF",
+      "glance": {
+        "applicability": "LLPs preparing to amend agreement clauses after the proposed changes and effective date are identified.",
+        "portal": "Ministry of Corporate Affairs: mca.gov.in",
+        "form": "LLP Form 3 for the agreement and its changes, plus any linked form the event requires."
+      },
+      "documentNotes": [
+        "The final evidence depends on the amendment. Share signed agreements through the agreed document-sharing route.",
+        "Confirm stamp duty and execution arrangements before signing."
+      ],
+      "doubleCheck": [
+        "Every supplementary agreement is included in the review set.",
+        "The quote identifies Form 3 and any linked forms.",
+        "Partner joining or leaving is scoped separately if it is also planned.",
+        "Disputed terms or overdue filings have been disclosed."
+      ],
+      "nextSteps": [
+        "Retain the executed supplementary deed.",
+        "Keep Form 3 acknowledgements.",
+        "Check the MCA record after processing.",
+        "Handle partner-change filings separately if partners are also changing."
+      ]
+    },
+    {
+      "page": "add-remove-llp-partner.html",
+      "slug": "Add-Remove-LLP-Partner",
+      "idPrefix": "llp-partner-checklist",
+      "shortName": "Add or Remove an LLP Partner",
+      "headerLabel": "ALL-INDIA MCA LLP PARTNER CHANGE",
+      "kicker": "PAN-INDIA LLP PARTNER ADMISSION AND CESSATION",
+      "title": "Add or Remove an LLP Partner Checklist",
+      "positioning": "Instant Professionals supports documentation, LLP agreement update and MCA filing work for partner changes across India. Selecting a package does not itself establish a valid partner change or guarantee an MCA outcome.",
+      "whoNeeds": "LLPs use this list when a partner is joining or leaving, or when a designation is changing. Identify who is joining or leaving, their role and the proposed effective date before confirming the documents and filing scope.",
+      "rules": [
+        "Form 3 concerns the agreement and its changes. Form 4 records partner appointments, cessations and specified changes.",
+        "Focused covers supplementary-agreement drafting and execution guidance only; it excludes MCA filings.",
+        "Plus adds the listed execution, filing-document and Form 3/Form 4 work.",
+        "Complete also includes the listed incoming-partner DSC and DIN work, subject to the person's role and existing records.",
+        "A contested exit, settlement, overdue filing or correction needs a separate scope review."
+      ],
+      "rulesNote": "Tell the team whether this is admission, resignation, another cessation or a designation change, and whether more than one person or event is involved. Confirm stamp duty, signing arrangements and outside charges before execution.",
+      "documents": [
+        "LLPIN, incorporation details, current LLP agreement and all supplementary agreements",
+        "Current and proposed partner details, including designated-partner roles",
+        "Relevant DIN/DPIN and DSC status",
+        "Incoming partner identity and address records, consent and eligibility information, where applicable",
+        "Outgoing partner notices, cessation evidence, partner approvals and the proposed effective date, where applicable",
+        "Contribution and profit-sharing arrangements before and after the change",
+        "Earlier Form 3/Form 4 acknowledgements and any pending MCA queries"
+      ],
+      "steps": [
+        "Identify the event, the people involved and the proposed effective date.",
+        "Compare the change with the existing agreement and MCA records.",
+        "Choose drafting-only Focused, filing Plus, or Complete if incoming-partner DSC and DIN work is needed.",
+        "Prepare the supplementary agreement and, where the package includes it, file Form 3 and Form 4.",
+        "Retain acknowledgements and update contribution and profit-sharing records."
+      ],
+      "pitfalls": [
+        "Selecting Focused when MCA filings are also needed.",
+        "Assuming Complete includes DIN or DSC work without checking existing records.",
+        "Leaving a contested exit or overdue filing undisclosed.",
+        "Treating package selection as proof that the partner change is already valid.",
+        "Sending passwords, DSC PINs or OTPs in the enquiry."
+      ],
+      "fee": {
+        "starting": "₹1,500",
+        "note": "Published Focused professional fee for supplementary-agreement drafting and execution guidance; MCA filings are excluded. Plus is ₹2,500 and adds Form 3/Form 4 filing work. Complete is ₹4,500 and also lists incoming-partner DSC and DIN work. Government fees, stamp duty, GST and third-party costs are extra unless included."
+      },
+      "cardTitle": "LLP Partner Change Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering partner-change records, Form 3 and Form 4 notes, and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the LLP partner-change checklist PDF",
+      "downloadLabel": "Download Instant Professionals Add Remove LLP Partner Checklist PDF",
+      "glance": {
+        "applicability": "LLPs preparing an admission, resignation, other cessation or designation change.",
+        "portal": "Ministry of Corporate Affairs: mca.gov.in",
+        "form": "LLP Form 3 for the agreement change and Form 4 for partner appointments, cessations and specified changes."
+      },
+      "documentNotes": [
+        "The final checklist depends on the event and current form requirements.",
+        "Share identity and signed records through the agreed document-sharing route."
+      ],
+      "doubleCheck": [
+        "The event type and number of people involved are clear.",
+        "Focused is not selected if MCA filings are required.",
+        "Incoming-partner DIN and DSC status are known before choosing Complete.",
+        "Contribution and profit-sharing after the change are documented."
+      ],
+      "nextSteps": [
+        "Retain the executed supplementary agreement.",
+        "Keep Form 3 and Form 4 acknowledgements where those filings are in scope.",
+        "Check the MCA partner record after processing.",
+        "Handle unrelated agreement amendments as a separate engagement if needed."
+      ]
+    },
+    {
+      "page": "din-application.html",
+      "slug": "DIN-Application",
+      "idPrefix": "din-application-checklist",
+      "shortName": "DIN Application",
+      "headerLabel": "ALL-INDIA MCA DIN APPLICATION",
+      "kicker": "PAN-INDIA DIRECTOR IDENTIFICATION NUMBER",
+      "title": "DIN Application Fees, Documents and Process Checklist",
+      "positioning": "Instant Professionals supports DIN application document review and MCA filing across India. MCA decides when to allot the DIN. Priority application work is not a promise that MCA will allot a DIN within 24 hours.",
+      "whoNeeds": "People who need a Director Identification Number use this list. Check for an existing or pending DIN before starting an application. A duplicate application is not the route for updating an existing number.",
+      "rules": [
+        "For a proposed appointment in an existing company or LLP, review the applicable DIR-3 route and supporting entity details.",
+        "If a DIN is already held, identify whether DIN KYC, a change in DIN particulars or director appointment support is needed instead.",
+        "For a new incorporation, discuss the incorporation route before requesting standalone DIN work.",
+        "Focused covers the DIN application. Plus is the published priority application option. Complete includes the DIN application and one Class 3 DSC with two-year validity.",
+        "DIN allotment does not itself complete a director appointment or ongoing DIN KYC. Confirm any related work and charges separately."
+      ],
+      "rulesNote": "A mismatch in name or address, a missing signature or a request for resubmission can delay allotment. Already applied? Keep the SRN, filing date and latest MCA message ready.",
+      "documents": [
+        "Existing DIN or pending application status, if any, and the purpose of the proposed appointment",
+        "Applicant identity and current address evidence, photograph and contact details",
+        "Any differences in names or dates, flagged before filing",
+        "Company CIN or LLPIN and the proposed appointment and authorisation records",
+        "Applicant and signatory DSC status, validity and MCA association details",
+        "Any earlier SRN, rejection or resubmission communication",
+        "Overseas-document attestation and translation needs, where applicable"
+      ],
+      "steps": [
+        "Check for an existing or pending DIN and confirm the appointment route.",
+        "Review identity, address and entity records, and confirm signing requirements.",
+        "Prepare and submit the applicable MCA filing.",
+        "Coordinate digital-signature and verification steps, then retain the SRN.",
+        "Monitor MCA status and respond to any resubmission request. Allotment remains subject to MCA review."
+      ],
+      "pitfalls": [
+        "Filing a duplicate DIN application.",
+        "Treating the 24-hour priority label as a guaranteed MCA allotment deadline.",
+        "Assuming a DSC is included in every package.",
+        "Treating DIN allotment as completion of appointment or KYC.",
+        "Sending identity documents in the first enquiry instead of the agreed sharing route."
+      ],
+      "fee": {
+        "starting": "₹2,700",
+        "note": "Published Focused professional fee for a DIN application. Plus is ₹3,200 for the listed priority DIN application work. Complete is ₹4,200 and includes the DIN application and one Class 3 DSC with two-year validity. Government fees, GST and third-party costs are extra unless a written quote includes them. MCA processing time is not guaranteed."
+      },
+      "cardTitle": "DIN Application Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering DIN route checks, applicant records, filing steps and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the DIN application checklist PDF",
+      "downloadLabel": "Download Instant Professionals DIN Application Checklist PDF",
+      "glance": {
+        "applicability": "Applicants who need a first DIN for a proposed appointment, after existing or pending DIN status is checked.",
+        "portal": "Ministry of Corporate Affairs: mca.gov.in",
+        "form": "DIR-3 for a person without a DIN who is to be appointed in an existing company or LLP."
+      },
+      "documentNotes": [
+        "The final attachments and signing requirements depend on the applicable MCA form and the applicant's circumstances.",
+        "For overseas documents, confirm attestation and translation needs before arranging them."
+      ],
+      "doubleCheck": [
+        "Existing or pending DIN status has been checked.",
+        "Names, dates and identification numbers match across records and DSC.",
+        "The selected package matches whether priority work or a DSC is needed.",
+        "Appointment and KYC filings are not assumed to be included."
+      ],
+      "nextSteps": [
+        "Retain the SRN and filing date.",
+        "Track MCA status and respond to resubmission requests.",
+        "Keep the allotment communication when issued.",
+        "Confirm appointment filings and DIN KYC separately."
+      ]
+    },
+    {
+      "page": "din-application-documents-process.html",
+      "slug": "DIN-Application-Documents-Process",
+      "idPrefix": "din-process-checklist",
+      "shortName": "DIN Application Documents and Process",
+      "headerLabel": "ALL-INDIA DIN PREPARATION GUIDE",
+      "kicker": "PAN-INDIA DIN APPLICATION PREPARATION",
+      "title": "DIN Application Documents and Route Checklist",
+      "positioning": "This preparation checklist follows the Instant Professionals DIN documents and process guide for applicants across India.",
+      "whoNeeds": "Applicants use this list to choose the MCA route and gather identity and appointment records. This guide does not itself publish a starting professional fee.",
+      "rules": [
+        "DIR-3 is the MCA application for a person without a DIN who is to become a director in an existing company or a designated partner in an existing LLP.",
+        "For a new incorporation, check the relevant incorporation form and its DIN allotment facility before starting a separate application.",
+        "Do not apply for a second DIN or duplicate a pending application.",
+        "If a DIN is already held, review DIR-3 KYC, change of DIN particulars or director appointment support instead of requesting a new application.",
+        "Priority preparation does not guarantee MCA allotment within 24 hours. An allotted DIN does not by itself complete appointment filings or ongoing DIN KYC."
+      ],
+      "rulesNote": "This is a preparation checklist, not a substitute for the form-specific attachment list. Names, dates and identification numbers must match across the application, identity records and DSC.",
+      "documents": [
+        "Recent passport-size photograph and personal details required by the form",
+        "PAN for an Indian citizen and the identity attachments required",
+        "Passport for a foreign citizen, with attestation and translation confirmed first",
+        "Current residential address details and accepted address evidence",
+        "CIN or LLPIN, proposed appointment details and supporting authorisation",
+        "Valid DSC and authorised signatory details, associated on MCA before upload"
+      ],
+      "steps": [
+        "Check for an existing or pending DIN and confirm the appointment route.",
+        "Review identity, address and entity records; resolve mismatches and confirm signing requirements.",
+        "Prepare and submit the relevant MCA webform and retain the SRN.",
+        "Complete digital signatures, signed-document upload and applicable payment steps within the portal's deadlines.",
+        "Monitor acknowledgement and processing status, respond to any resubmission request, and retain the approval communication when issued."
+      ],
+      "pitfalls": [
+        "Starting a separate DIN application when incorporation already allots a DIN.",
+        "Uploading inconsistent names, dates or identification numbers.",
+        "Using address evidence that fails current form age or legibility checks.",
+        "Treating priority work as a guaranteed 24-hour allotment.",
+        "Assuming DIN allotment completes appointment or KYC filings."
+      ],
+      "fee": {
+        "starting": null,
+        "note": "This preparation guide does not publish a starting professional fee. The DIN application service page lists the packages. Scope and charges are confirmed in a written quote before work begins."
+      },
+      "cardTitle": "DIN Application Documents Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable preparation checklist covering the MCA route, identity and appointment records, and filing steps. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the DIN preparation checklist PDF",
+      "downloadLabel": "Download Instant Professionals DIN Application Documents Process Checklist PDF",
+      "glance": {
+        "applicability": "Applicants preparing a first DIN application after existing DIN status and the appointment route are checked.",
+        "portal": "Ministry of Corporate Affairs: mca.gov.in",
+        "form": "DIR-3 for an existing company or LLP appointment; incorporation forms where DIN allotment is part of a new entity."
+      },
+      "documentNotes": [
+        "Check document age and legibility before submission. Explain differences before filing rather than uploading inconsistent records.",
+        "Confirm MCA registration and association of signatures before uploading."
+      ],
+      "doubleCheck": [
+        "No existing or pending DIN is being duplicated.",
+        "The route matches an existing-entity appointment or a new incorporation.",
+        "Identity, address and DSC records are consistent.",
+        "Fees are confirmed from the DIN application service page, not assumed from this guide."
+      ],
+      "nextSteps": [
+        "Retain the SRN.",
+        "Complete signatures, upload and payment within portal deadlines.",
+        "Respond to any resubmission request.",
+        "Confirm appointment filings and DIN KYC separately after allotment."
+      ]
+    },
+    {
+      "page": "change-din-particulars.html",
+      "slug": "Change-DIN-Particulars",
+      "idPrefix": "din-particulars-checklist",
+      "shortName": "Change in DIN Particulars",
+      "headerLabel": "ALL-INDIA MCA DIN PARTICULARS UPDATE",
+      "kicker": "PAN-INDIA DIN RECORD UPDATE",
+      "title": "Change in DIN Particulars Checklist",
+      "positioning": "Instant Professionals supports document and filing work for updating permitted particulars associated with a DIN across India. This engagement concerns an existing DIN record. A quoted fee does not guarantee immediate approval.",
+      "whoNeeds": "DIN holders use this list when a permitted particular has changed. Tell the team what is changing, the old and proposed details, and the date of change. The correct route depends on the changed field, DIN status and current MCA requirements.",
+      "rules": [
+        "MCA provides DIR-6 for changes in director or designated-partner particulars. Check the specific field and current KYC process before deciding which route applies.",
+        "Do not assume every change uses the same form. Periodic KYC, changed particulars and a previous unsuccessful submission are different requests.",
+        "Focused covers the listed DIN-change work. Extended adds the listed individual Class 3 digital signature application with two-year validity.",
+        "Confirm any existing DSC, document mismatches, prior failed applications and extra work before selecting a package.",
+        "A DSC application is not a guarantee of certificate issuance or MCA approval."
+      ],
+      "rulesNote": "The final document list depends on the field, DIN status and current portal requirements. Send identity documents through the agreed secure document-sharing route.",
+      "documents": [
+        "Existing DIN/DPIN, current status and relevant company or LLP associations",
+        "Each field to change, its existing value, proposed value and date of change",
+        "Identity or address proof supporting the new particulars, with any mismatch explained",
+        "Current KYC position and registered contact access",
+        "DSC validity where relevant",
+        "Previous applications, SRNs, rejection or resubmission messages",
+        "Any stated deadline"
+      ],
+      "steps": [
+        "Share the DIN, the fields to change, the date of change and any portal message.",
+        "Compare the existing DIN record with the proposed changes and supporting documents.",
+        "Confirm the applicable form, evidence, signing and certification requirements.",
+        "Prepare the agreed submission and retain the acknowledgement.",
+        "Review status or clarification received. Extra work is confirmed separately."
+      ],
+      "pitfalls": [
+        "Treating a particulars update as the same filing as periodic KYC.",
+        "Selecting Extended without checking an existing DSC.",
+        "Sending identity documents in the first enquiry.",
+        "Assuming every field change uses the same form.",
+        "Treating the quoted fee as a guarantee of immediate approval."
+      ],
+      "fee": {
+        "starting": "₹1,700",
+        "note": "Published Focused professional fee for the listed changes in DIN. Extended is ₹3,200 and adds the listed individual Class 3 digital signature application with two-year validity. Government fees, GST and third-party costs are extra unless a written quote includes them. MCA processing and clarification requests remain outside professional control."
+      },
+      "cardTitle": "Change in DIN Particulars Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering DIN update records, DIR-6 notes and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the DIN particulars checklist PDF",
+      "downloadLabel": "Download Instant Professionals Change DIN Particulars Checklist PDF",
+      "glance": {
+        "applicability": "DIN holders updating permitted particulars on an existing DIN record.",
+        "portal": "Ministry of Corporate Affairs: mca.gov.in",
+        "form": "DIR-6 for changes in director or designated-partner particulars, unless the current KYC process requires another route."
+      },
+      "documentNotes": [
+        "Share an initial summary through the enquiry. Send identity documents through the agreed secure document-sharing route.",
+        "Do not include passwords, DSC PINs or OTPs."
+      ],
+      "doubleCheck": [
+        "The changed field, old value, new value and date of change are identified.",
+        "KYC and particulars-update routes have been distinguished.",
+        "Existing DSC validity is known before choosing Extended.",
+        "Prior failed applications or portal messages are disclosed."
+      ],
+      "nextSteps": [
+        "Retain the submission acknowledgement.",
+        "Track MCA status and respond to clarification requests.",
+        "Keep the updated DIN record with later KYC papers.",
+        "Handle a separate DSC requirement through digital-signature support if Extended is not selected."
+      ]
+    },
+    {
+      "page": "dir-3-kyc.html",
+      "slug": "DIR-3-KYC",
+      "idPrefix": "dir3-kyc-checklist",
+      "shortName": "DIR-3 KYC",
+      "headerLabel": "ALL-INDIA MCA DIN-HOLDER KYC",
+      "kicker": "PAN-INDIA DIR-3 KYC FILING",
+      "title": "DIR-3 KYC Documents and Filing Checklist",
+      "positioning": "Instant Professionals supports KYC filing for DIN holders across India, based on the applicable MCA form and verification process. A recurring annual KYC filing is not included or required merely because another year has passed.",
+      "whoNeeds": "DIN holders use this list before a KYC review. Start with the individual DIN record and previous KYC, then confirm the applicable form and evidence. This is an engagement checklist, not a universal attachment list.",
+      "rules": [
+        "MCA replaced annual director KYC with a three-year cycle effective 31 March 2026. Check the DIN status, last KYC and current form before confirming whether a filing, update or reactivation is needed.",
+        "Focused at ₹1,200 covers KYC intimation for one director where due. Plus at ₹1,900 covers two directors. Complete at ₹3,500 covers one director and the listed two-year Class 3 DSC application.",
+        "These are professional packages, not government filing-fee amounts.",
+        "Contact updates, reactivation, record corrections and additional filings must be identified in the written scope.",
+        "Director KYC does not replace company annual filing. The package name does not promise every related service or immediate activation."
+      ],
+      "rulesNote": "Share sensitive identity documents only through an agreed secure channel. Do not enter passwords, OTPs or DSC PINs in the enquiry form. The MCA portal and applicable law prevail.",
+      "documents": [
+        "DIN, current MCA status and any deactivation reason shown",
+        "Previous KYC acknowledgement and the date of the last completed KYC",
+        "Identity and residential-address records",
+        "Any differences from the MCA record, flagged for review",
+        "Current mobile number and email access",
+        "Details of contact or address changes",
+        "Existing DSC validity where relevant, pending applications, notices or portal errors"
+      ],
+      "steps": [
+        "Check the DIN status and last completed KYC before deciding whether action is due.",
+        "Identify whether the request concerns KYC, contact or address updates, reactivation, or another change.",
+        "Reconcile the records and confirm the current MCA form, verification steps, professional scope and charges.",
+        "Review the submission with the DIN holder and file on the MCA portal.",
+        "Retain the acknowledgement and resulting status."
+      ],
+      "pitfalls": [
+        "Filing annual KYC merely because another year has passed after the three-year cycle started.",
+        "Selecting a package without confirming how many DIN holders are due.",
+        "Treating KYC as a substitute for company annual filing.",
+        "Assuming the package includes reactivation or every related correction.",
+        "Entering passwords, OTPs or DSC PINs in the enquiry form."
+      ],
+      "fee": {
+        "starting": "₹1,200",
+        "note": "Published Focused professional fee for KYC intimation for one director, where due. Plus is ₹1,900 for two directors, where due. Complete is ₹3,500 for one director and the listed two-year Class 3 DSC application. Professional fees were updated on 4 October 2026. Government fees, GST and third-party costs are extra unless a written quote includes them."
+      },
+      "cardTitle": "DIR-3 KYC Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering DIN-holder KYC records, the three-year cycle note and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the DIR-3 KYC checklist PDF",
+      "downloadLabel": "Download Instant Professionals DIR-3 KYC Checklist PDF",
+      "glance": {
+        "applicability": "DIN holders checking whether a KYC filing, update or reactivation is due under the current MCA cycle.",
+        "portal": "Ministry of Corporate Affairs: mca.gov.in",
+        "form": "The current DIR-3 KYC form confirmed after DIN status and last KYC are reviewed."
+      },
+      "documentNotes": [
+        "MCA replaced annual director KYC with a three-year cycle effective 31 March 2026.",
+        "Share sensitive identity documents only through an agreed secure channel."
+      ],
+      "doubleCheck": [
+        "Last completed KYC date and current DIN status are known.",
+        "The request is classified as KYC, update, reactivation or another change.",
+        "The number of DIN holders matches the selected package.",
+        "Company annual filing is not being treated as included."
+      ],
+      "nextSteps": [
+        "Retain the KYC acknowledgement and resulting DIN status.",
+        "Keep identity and contact records consistent with the MCA record.",
+        "Handle contact updates or reactivation separately if they were not in scope.",
+        "Continue company annual filing as a separate engagement."
+      ]
+    },
+    {
+      "page": "din-surrender.html",
+      "slug": "DIN-Surrender",
+      "idPrefix": "din-surrender-checklist",
+      "shortName": "DIN Surrender",
+      "headerLabel": "ALL-INDIA MCA DIN SURRENDER",
+      "kicker": "PAN-INDIA DIN SURRENDER ELIGIBILITY REVIEW",
+      "title": "DIN Surrender Process and Documents Checklist",
+      "positioning": "Instant Professionals supports eligibility and documentation review for surrender or cancellation of a DIN in permitted circumstances across India. The selected package does not guarantee cancellation or approval.",
+      "whoNeeds": "Individuals use this list when considering DIN surrender. Start with the reason, the DIN record and its past use. Do not assume that resignation or a period without activity establishes eligibility.",
+      "rules": [
+        "Resignation and DIN surrender are different requests. Review the appointment and filing history before proceeding.",
+        "If more than one DIN record exists, share all known records, their status, association history and related correspondence.",
+        "Do not choose a number to retain based only on the service page.",
+        "The listed package is for surrender of one DIN, subject to eligibility and confirmed scope.",
+        "Multiple DINs, disputed records, additional applications or separate compliance work need review before a quotation is confirmed. A DIN surrender enquiry does not include company closure or resignation filings unless expressly agreed."
+      ],
+      "rulesNote": "The evidence depends on the reason for the request. Start with a factual summary. Send supporting records through the agreed document-sharing route. An application does not itself confirm surrender.",
+      "documents": [
+        "DIN/DPIN, current status and any other DIN records linked to the individual",
+        "Reason for surrender, relevant dates and any supporting authority correspondence",
+        "Past and present company or LLP associations",
+        "Appointment history and use of the DIN in filings",
+        "Identity and address records",
+        "The proposed signatory or representative's authority, where relevant",
+        "Previous applications, SRNs, notices, orders and clarification or rejection messages"
+      ],
+      "steps": [
+        "Share the reason for surrender, DIN history and association record.",
+        "Review current DIN status and past use before confirming whether an application is appropriate.",
+        "Confirm the applicable route, supporting evidence, declarations and signing requirements.",
+        "Prepare the agreed submission and retain its acknowledgement.",
+        "Review status or clarification. MCA processing remains outside professional control."
+      ],
+      "pitfalls": [
+        "Assuming resignation alone establishes surrender eligibility.",
+        "Disclosing only one DIN when more than one record exists.",
+        "Treating the ₹3,200 package as covering multiple DINs.",
+        "Expecting surrender to include company closure or resignation filings.",
+        "Sending passwords, DSC PINs or OTPs."
+      ],
+      "fee": {
+        "starting": "₹3,200",
+        "note": "Published Focused professional fee for surrender of one DIN, subject to eligibility and confirmed scope. Multiple DINs, disputed records, additional applications or separate compliance work need review before a quotation is confirmed. Government fees, GST and third-party costs are extra unless a written quote includes them."
+      },
+      "cardTitle": "DIN Surrender Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering DIN surrender eligibility records, history checks and the published starting fee. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the DIN surrender checklist PDF",
+      "downloadLabel": "Download Instant Professionals DIN Surrender Checklist PDF",
+      "glance": {
+        "applicability": "Individuals seeking a permitted DIN surrender or cancellation review after the DIN history is assembled.",
+        "portal": "Ministry of Corporate Affairs: mca.gov.in",
+        "form": "The current DIN-related form confirmed after eligibility and authority requirements are reviewed."
+      },
+      "documentNotes": [
+        "Do not assume that resignation or a period without activity establishes eligibility.",
+        "Send an initial summary through the enquiry and supporting records through the agreed document-sharing route."
+      ],
+      "doubleCheck": [
+        "All known DIN records have been disclosed.",
+        "Appointment and filing history are complete enough for an eligibility review.",
+        "The package is understood to cover one DIN, subject to eligibility.",
+        "Resignation, KYC or closure work is not assumed to be included."
+      ],
+      "nextSteps": [
+        "Retain the application acknowledgement.",
+        "Track MCA status and respond to clarification requests.",
+        "Keep the authority outcome with the individual's records.",
+        "Handle resignation, KYC or particulars updates as separate services if still needed."
+      ]
+    },
+    {
+      "page": "appointment-of-auditor.html",
+      "slug": "Appointment-of-Auditor",
+      "idPrefix": "auditor-appointment-checklist",
+      "shortName": "Appointment of Auditor",
+      "headerLabel": "ALL-INDIA MCA AUDITOR APPOINTMENT",
+      "kicker": "PAN-INDIA COMPANY AUDITOR APPOINTMENT",
+      "title": "Appointment of Auditor Checklist",
+      "positioning": "Instant Professionals supports documentation and MCA filing for appointment, reappointment or change of a company auditor across India.",
+      "whoNeeds": "Companies use this list for a first appointment, reappointment, casual vacancy or resignation. The approvals, documents and filing responsibilities depend on that event. First appointments, reappointments and vacancies should not be treated as identical cases.",
+      "rules": [
+        "ADT-1 concerns the company's notice of auditor appointment. ADT-3 concerns the auditor's notice of resignation.",
+        "A resignation and the appointment of a replacement can involve separate steps and responsibilities. One filing should not be assumed to complete both.",
+        "Confirm the applicable deadline from the actual event and current requirements rather than using a generic date calculation as legal advice.",
+        "The ₹3,200 Focused package retains the listed document drafting and appointment or resignation support.",
+        "A combined resignation and replacement appointment, additional filings, late fees and audit work are not automatically included. Portal acceptance does not replace proper approvals or the underlying records."
+      ],
+      "rulesNote": "Share the event and relevant dates first. Send signed documents through an agreed document-sharing route. Do not put DSC PINs, passwords or OTPs in the enquiry message.",
+      "documents": [
+        "Company name, CIN, incorporation records and current company details",
+        "Proposed auditor or audit firm details and registration information",
+        "Consent and eligibility documents",
+        "Board or member approvals, meeting dates and appointment period",
+        "Previous appointment records, MCA references and pending queries",
+        "Outgoing auditor's letter, effective date and correspondence, if resigning"
+      ],
+      "steps": [
+        "Identify whether the event is a first appointment, reappointment, casual vacancy or resignation.",
+        "Review the appointment history and available records.",
+        "Identify the applicable approvals and documents, and agree the work covered.",
+        "Coordinate the relevant ADT-1 or ADT-3 filing and retain the acknowledgement.",
+        "Keep signed consent, eligibility documents, approvals and the filing acknowledgement with the company's records."
+      ],
+      "pitfalls": [
+        "Treating first appointment, reappointment and vacancy as identical cases.",
+        "Assuming one filing completes both resignation and replacement.",
+        "Using a generic deadline instead of the actual event and current requirements.",
+        "Treating appointment filing support as statutory audit work.",
+        "Putting DSC PINs, passwords or OTPs in the enquiry message."
+      ],
+      "fee": {
+        "starting": "₹3,200",
+        "note": "Published Focused professional fee for required document drafting and appointment or resignation of auditor support. Confirm which event, company, documents and filings are covered in the written quote. A combined resignation and replacement, additional filings, late fees and audit work are not automatically included. Government fees, GST and third-party costs are extra unless a written quote includes them."
+      },
+      "cardTitle": "Appointment of Auditor Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering auditor appointment records, ADT-1 and ADT-3 notes, and the published starting fee. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the auditor appointment checklist PDF",
+      "downloadLabel": "Download Instant Professionals Appointment of Auditor Checklist PDF",
+      "glance": {
+        "applicability": "Companies preparing a first appointment, reappointment, casual vacancy or auditor resignation filing.",
+        "portal": "Ministry of Corporate Affairs: mca.gov.in",
+        "form": "ADT-1 for the company's notice of auditor appointment; ADT-3 for the auditor's notice of resignation."
+      },
+      "documentNotes": [
+        "Use the current MCA forms and instruction kits for the applicable event.",
+        "Keep signed consent, eligibility documents and approvals with the filing acknowledgement."
+      ],
+      "doubleCheck": [
+        "The event type and relevant dates are identified.",
+        "ADT-1 and ADT-3 responsibilities are not being conflated.",
+        "Consent and eligibility documents are ready.",
+        "Audit work and the auditor's fee are not assumed to be included."
+      ],
+      "nextSteps": [
+        "Retain the ADT-1 or ADT-3 acknowledgement.",
+        "Keep approvals and consent with the company records.",
+        "Track MCA status within the agreed scope.",
+        "Handle statutory audit work as a separate engagement unless expressly agreed."
+      ]
+    },
+    {
+      "page": "commencement-of-business.html",
+      "slug": "Commencement-of-Business",
+      "idPrefix": "inc20a-checklist",
+      "shortName": "Commencement of Business Filing",
+      "headerLabel": "ALL-INDIA MCA INC-20A FILING",
+      "kicker": "PAN-INDIA COMMENCEMENT OF BUSINESS DECLARATION",
+      "title": "INC-20A Commencement of Business Checklist",
+      "positioning": "Instant Professionals supports the INC-20A declaration and records required before an eligible company commences business or borrowing, across India.",
+      "whoNeeds": "Companies use this list when checking whether INC-20A applies. Start with the company's incorporation date and share-capital details. Confirm that the declaration applies before choosing a filing package.",
+      "rules": [
+        "INC-20A is the declaration of commencement of business for companies to which the requirement applies.",
+        "The MCA instruction kit gives a normal filing period of 180 days from incorporation. Confirm eligibility, applicable dates and any relevant exceptions before relying on that period.",
+        "The general deadline planner is only arithmetic, not an applicability decision.",
+        "The listed packages retain INC-20A filing support at ₹2,200 for capital up to ₹1 lakh, ₹3,200 up to ₹25 lakh and ₹4,200 up to ₹50 lakh. These are professional-service package bands, not the MCA government-fee schedule.",
+        "Higher-capital, overdue or corrective cases need a confirmed quote. Submitting a form should not be assumed to resolve every past default."
+      ],
+      "rulesNote": "Tell the team about any missed date, unpaid subscription, earlier filing or portal query at the start. Portal processing and the result of any authority review are outside professional control.",
+      "documents": [
+        "Certificate of incorporation, CIN, memorandum and subscriber details",
+        "Share amounts agreed by each subscriber and payment evidence",
+        "Company bank records supporting those receipts",
+        "Registered-office verification status and relevant company records",
+        "Authorised director and DSC details",
+        "Regulatory approval if relevant, and previous INC-20A or query references"
+      ],
+      "steps": [
+        "Confirm incorporation date, share-capital details and whether the declaration applies.",
+        "Review subscriber-payment evidence and company bank records.",
+        "Identify missing information and confirm the capital band and package.",
+        "Prepare and file INC-20A, then retain the acknowledgement.",
+        "Preserve supporting records. Late, incomplete or previously filed cases need a separate assessment."
+      ],
+      "pitfalls": [
+        "Choosing a package before confirming that INC-20A applies.",
+        "Treating the 180-day planner as an applicability decision.",
+        "Filing without subscriber-payment evidence.",
+        "Treating professional-fee payment as a substitute for subscriber capital.",
+        "Including bank account numbers, DSC PINs, passwords or OTPs in the enquiry message."
+      ],
+      "fee": {
+        "starting": "₹2,200",
+        "note": "Published Focused professional fee for filing INC-20A for capital up to ₹1 lakh. Plus is ₹3,200 for capital up to ₹25 lakh. Complete is ₹4,200 for capital up to ₹50 lakh. These are professional-service package bands, not the MCA government-fee schedule. Higher-capital, overdue or corrective cases need a confirmed quote. Government fees and additional charges are extra unless a written quote includes them."
+      },
+      "cardTitle": "INC-20A Commencement Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering INC-20A records, subscriber-payment checks and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the INC-20A checklist PDF",
+      "downloadLabel": "Download Instant Professionals Commencement of Business Checklist PDF",
+      "glance": {
+        "applicability": "Eligible companies preparing the commencement-of-business declaration after incorporation date and capital are confirmed.",
+        "portal": "Ministry of Corporate Affairs: mca.gov.in",
+        "form": "INC-20A declaration of commencement of business."
+      },
+      "documentNotes": [
+        "Share basic company details and dates in the initial enquiry. Send bank statements and signed records through an agreed document-sharing route.",
+        "Do not include bank account numbers, DSC PINs, passwords or OTPs in the enquiry message."
+      ],
+      "doubleCheck": [
+        "Applicability has been confirmed, not assumed from the 180-day arithmetic alone.",
+        "Subscriber payments and bank receipts have been reconciled.",
+        "The capital figure matches the selected package band.",
+        "Any missed date, earlier filing or portal query has been disclosed."
+      ],
+      "nextSteps": [
+        "Retain the INC-20A acknowledgement and supporting payment records.",
+        "Track portal status within the agreed scope.",
+        "Keep registered-office verification records with the filing file.",
+        "Handle auditor appointment or annual filing as separate engagements unless expressly included."
+      ]
+    },
+    {
+      "page": "mca-name-reservation-search-approval.html",
+      "slug": "MCA-Name-Reservation",
+      "idPrefix": "mca-name-checklist",
+      "shortName": "MCA Name Reservation",
+      "headerLabel": "ALL-INDIA MCA NAME RESERVATION",
+      "kicker": "PAN-INDIA COMPANY AND LLP NAME SEARCH",
+      "title": "MCA Name Reservation and Search Checklist",
+      "positioning": "Instant Professionals supports pre-filing review and coordinated MCA name-reservation filing for a proposed company or LLP name across India.",
+      "whoNeeds": "Founders planning a company or LLP, and businesses considering a name change, can use this list. Share proposed names, activity and entity type before the route is selected.",
+      "rules": [
+        "Name reservation is one step in the relevant MCA process. It does not by itself incorporate the entity or provide trademark registration.",
+        "MCA/company-name and trademark records serve different purposes. Trademark registration, clearance opinions, opposition work and litigation are separate specialist scopes unless expressly agreed.",
+        "The fee shown is a starting point for the extensive review described on the service page, not a government filing fee.",
+        "Company name-change and LLP name-change packages have their own inclusions and prices. This standalone review is not automatically an extra charge within either package.",
+        "Incorporation, trademark registration and specialist clearance opinions remain separate unless expressly included. No approval can be guaranteed."
+      ],
+      "rulesNote": "Confirm the number of names, search coverage, written deliverable and response work in the quotation. The current MCA portal, applicable rules and the Registrar's decision prevail.",
+      "documents": [
+        "Entity type and purpose: new company, new LLP or existing-entity name change",
+        "Preferred names in priority order, meaning, spellings or abbreviations",
+        "Proposed activities, products or services and intended markets",
+        "Existing CIN or LLPIN, earlier applications, queries or refusals",
+        "Brand ownership, trademark details and any consent already held",
+        "Target launch date and branding commitments already made"
+      ],
+      "steps": [
+        "Brief the intended business, proposed entity and proposed names.",
+        "Screen MCA name indicators and practical trademark conflict signals.",
+        "Review distinctiveness and naming rules, including regulated words.",
+        "Prepare a ranked shortlist with written observations.",
+        "Coordinate the MCA name-reservation application after scope approval."
+      ],
+      "pitfalls": [
+        "Treating an availability indication as approval.",
+        "Committing to branding before screening is complete.",
+        "Assuming name reservation incorporates the entity or registers a trademark.",
+        "Using this standalone review as if it were a full company or LLP name-change package.",
+        "Relying on an earlier approval without checking its conditions and validity."
+      ],
+      "fee": {
+        "starting": "₹25,000",
+        "note": "Published professional fee starting from ₹25,000 for the extensive name reservation review described on the service page. Government fees, GST, trademark filings, objections, hearings, incorporation work and third-party charges are extra unless a written quote includes them."
+      },
+      "cardTitle": "MCA Name Reservation Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering name-search briefs, MCA and trademark screening notes, and the published starting fee. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the MCA name-reservation checklist PDF",
+      "downloadLabel": "Download Instant Professionals MCA Name Reservation Checklist PDF",
+      "glance": {
+        "applicability": "Founders and existing entities preparing a company or LLP name review before filing.",
+        "portal": "Ministry of Corporate Affairs: mca.gov.in",
+        "form": "The applicable MCA name-reservation application for a new company, new LLP or existing-entity name change."
+      },
+      "documentNotes": [
+        "Distinguish a new incorporation, an existing-entity name change and a standalone screening assignment.",
+        "Do not treat an initial availability indication as approval or commit to an assumed outcome."
+      ],
+      "doubleCheck": [
+        "Entity type, activity and preferred names are complete.",
+        "Earlier applications, queries or refusals are disclosed.",
+        "Trademark screening is not being treated as trademark registration.",
+        "The quotation confirms names, search coverage and response work."
+      ],
+      "nextSteps": [
+        "Review the written shortlist observations.",
+        "File the MCA name-reservation application only after scope approval.",
+        "Check approval conditions and validity if a name is reserved.",
+        "Handle incorporation, trademark filing or a full name-change package as separate next steps."
+      ]
+    },
+    {
+      "page": "company-strike-off.html",
+      "slug": "Company-Strike-Off",
+      "idPrefix": "company-strikeoff-checklist",
+      "shortName": "Company Strike Off",
+      "headerLabel": "ALL-INDIA MCA COMPANY STRIKE OFF",
+      "kicker": "PAN-INDIA VOLUNTARY COMPANY CLOSURE",
+      "title": "Company Strike Off Checklist",
+      "positioning": "Instant Professionals supports eligibility review, closure documentation and MCA filing for striking off an eligible company across India.",
+      "whoNeeds": "Companies use this list when considering voluntary strike-off. Start with the company's activity and financial history. A company with no transactions still needs an eligibility and records review before an application is prepared.",
+      "rules": [
+        "This page concerns voluntary company strike-off through the applicable MCA process. Strike-off and winding up are different legal routes.",
+        "The package wording about winding up should be read as closure support for an eligible company, not a liquidation or insolvency engagement.",
+        "The STK-2 instructions cover an application to remove a company's name and require liabilities to be extinguished before a voluntary application.",
+        "Unpaid creditors, unresolved charges, disputes or regulatory matters require review and may prevent an application.",
+        "An application acknowledgement is not confirmation of completed strike-off. KYC, commencement and GST work must be checked for applicability."
+      ],
+      "rulesNote": "The written quote should identify STK-2 submission and follow-up included, any overdue filings or corrections, and the evidence required. No acceptance or fixed processing time is guaranteed.",
+      "documents": [
+        "Company CIN, incorporation certificate, MCA status and constitutional documents",
+        "Commencement or cessation details, transaction history and latest accounts",
+        "Bank records, assets, liabilities, charges and settlement evidence",
+        "Annual filing, tax and GST records, employee dues and pending proceedings",
+        "Director and member details, approvals, DSC/KYC status",
+        "Any earlier strike-off application"
+      ],
+      "steps": [
+        "Review business history, liabilities, filings, restrictions and pending matters.",
+        "Confirm whether voluntary strike-off is a suitable route.",
+        "Prepare the listed accounts, indemnity bond, affidavits and supporting documents.",
+        "Submit STK-2 where eligibility is confirmed, and retain the acknowledgement.",
+        "Review the official outcome and any remaining obligations before treating the closure as complete."
+      ],
+      "pitfalls": [
+        "Treating strike-off as winding up, liquidation or insolvency.",
+        "Assuming no transactions since incorporation establishes eligibility.",
+        "Filing while liabilities, charges or disputes remain unresolved.",
+        "Treating an acknowledgement as completed strike-off.",
+        "Assuming every package filing is necessary for every company."
+      ],
+      "fee": {
+        "starting": "₹16,200",
+        "note": "Published Focused professional fee for listed accounts, indemnity-bond, affidavit and document preparation where there have been no transactions since incorporation. Plus is ₹19,200. Complete is ₹25,200 and adds listed KYC, INC-20A, DSC and GST work. Government fees, GST and third-party costs are extra unless included."
+      },
+      "cardTitle": "Company Strike Off Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering strike-off eligibility records, STK-2 notes and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the company strike-off checklist PDF",
+      "downloadLabel": "Download Instant Professionals Company Strike Off Checklist PDF",
+      "glance": {
+        "applicability": "Eligible companies considering voluntary MCA strike-off after activity, liabilities and filings are reviewed.",
+        "portal": "Ministry of Corporate Affairs: mca.gov.in",
+        "form": "STK-2 application to remove a company's name, after liabilities are extinguished."
+      },
+      "documentNotes": [
+        "The STK-2 instructions require liabilities to be extinguished before a voluntary application.",
+        "Share records through the agreed route. Never include passwords, DSC PINs or OTPs in an enquiry."
+      ],
+      "doubleCheck": [
+        "Liabilities, charges, disputes and pending proceedings have been reviewed.",
+        "The route is voluntary strike-off, not winding up or insolvency.",
+        "Package filings such as KYC, INC-20A or GST are checked for applicability.",
+        "An acknowledgement is not being treated as completed closure."
+      ],
+      "nextSteps": [
+        "Retain the STK-2 acknowledgement.",
+        "Track the official MCA outcome.",
+        "Complete any applicable KYC, commencement or GST work identified in the quote.",
+        "Review remaining obligations before treating the company as closed."
+      ]
+    },
+    {
+      "page": "llp-strike-off.html",
+      "slug": "LLP-Strike-Off",
+      "idPrefix": "llp-strikeoff-checklist",
+      "shortName": "LLP Strike Off",
+      "headerLabel": "ALL-INDIA MCA LLP STRIKE OFF",
+      "kicker": "PAN-INDIA INACTIVE LLP CLOSURE",
+      "title": "LLP Strike Off Eligibility and Form 24 Checklist",
+      "positioning": "Instant Professionals supports eligibility review, partner documentation and MCA filing for closure of an inactive LLP across India. Buying a package does not guarantee acceptance or removal of the LLP's name.",
+      "whoNeeds": "LLPs use this list when considering strike-off. Establish the LLP's business history and current financial position before preparing a closure application. No transactions since incorporation does not by itself establish eligibility.",
+      "rules": [
+        "This service concerns strike-off of an eligible inactive LLP. It is distinct from liquidation or insolvency work.",
+        "Package wording about winding up describes closure support here and should not be read as including those separate legal routes.",
+        "LLP Form 24 is the strike-off application. Review current eligibility, partner-consent requirements and restrictions before filing.",
+        "Open charges, partner disputes or pending applications can affect filing eligibility.",
+        "An application acknowledgement is not confirmation of completed strike-off. Actual records determine whether nil-return treatment and each filing are appropriate."
+      ],
+      "rulesNote": "The written quote should specify Form 24 submission, certifications and follow-up included. Additional years or corrections require a confirmed scope.",
+      "documents": [
+        "LLPIN, incorporation certificate, current MCA status, LLP agreement and amendments",
+        "Business commencement or cessation details, transaction history and latest accounts",
+        "Assets, liabilities, bank-account records, charges and settlement evidence",
+        "Partner details and consent",
+        "Designated-partner DIN/DPIN and DSC/KYC status",
+        "Form 8/Form 11 and tax filing history, GST records",
+        "Pending applications, notices and disputes"
+      ],
+      "steps": [
+        "Review inactivity history, consent of all partners, accounts, filings and pending matters.",
+        "Confirm whether strike-off is a suitable route.",
+        "Prepare the listed accounts, indemnity bond, affidavits and supporting documents.",
+        "Submit Form 24 where eligibility is confirmed, and retain the acknowledgement.",
+        "Check the official outcome and remaining obligations before treating closure as complete."
+      ],
+      "pitfalls": [
+        "Treating LLP strike-off as liquidation or insolvency.",
+        "Assuming no transactions since incorporation establishes eligibility.",
+        "Filing without consent of all partners where that consent is required.",
+        "Treating package DIR-3 KYC wording as automatically applying without checking designated partners.",
+        "Treating an acknowledgement as completed strike-off."
+      ],
+      "fee": {
+        "starting": "₹10,200",
+        "note": "Published Focused professional fee for listed accounts, indemnity-bond, affidavit and document preparation where there have been no transactions since incorporation. Plus is ₹11,200. Complete is ₹22,800 and adds listed KYC, Form 8/11, nil ITR, DSC and GST work. Government fees, GST and third-party costs are extra unless included."
+      },
+      "cardTitle": "LLP Strike Off Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering LLP closure records, Form 24 notes and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the LLP strike-off checklist PDF",
+      "downloadLabel": "Download Instant Professionals LLP Strike Off Checklist PDF",
+      "glance": {
+        "applicability": "Eligible inactive LLPs considering MCA strike-off after history, consent and pending matters are reviewed.",
+        "portal": "Ministry of Corporate Affairs: mca.gov.in",
+        "form": "LLP Form 24 strike-off application."
+      },
+      "documentNotes": [
+        "For an LLP, DIR-3 KYC support in the packages concerns designated partners, subject to applicability.",
+        "Share records through the agreed document-sharing route. Do not include passwords, DSC PINs or OTPs in an enquiry."
+      ],
+      "doubleCheck": [
+        "Partner consent, accounts and pending matters have been reviewed.",
+        "The route is strike-off, not liquidation or insolvency.",
+        "Nil-return treatment is confirmed from actual records.",
+        "An acknowledgement is not being treated as completed closure."
+      ],
+      "nextSteps": [
+        "Retain the Form 24 acknowledgement.",
+        "Track the official MCA outcome.",
+        "Complete any applicable KYC, annual filing, ITR or GST work identified in the quote.",
+        "Review remaining obligations before treating the LLP as closed."
+      ]
+    },
+    {
+      "page": "dissolution-of-firm.html",
+      "slug": "Dissolution-of-Firm",
+      "idPrefix": "firm-dissolution-checklist",
+      "shortName": "Dissolution of Firm",
+      "headerLabel": "ALL-INDIA PARTNERSHIP FIRM DISSOLUTION",
+      "kicker": "PAN-INDIA PARTNERSHIP CLOSURE",
+      "title": "Dissolution of Partnership Firm Checklist",
+      "positioning": "Instant Professionals supports documentation and closure work for partnership firms across India, subject to the partnership deed, registrations and outstanding obligations. This page covers a partnership firm. A company or LLP follows a different closure process.",
+      "whoNeeds": "Partners use this list when planning dissolution. Review the partnership deed, partner instructions, outstanding balances and registrations before confirming the work. A deed and individual registration closures are separate parts of the engagement.",
+      "rules": [
+        "The Focused package covers the listed dissolution-deed work. Plus adds PAN and TAN cancellation applications.",
+        "Complete adds the listed bookkeeping, NIL-turnover income-tax return and GST closure work, subject to applicability.",
+        "The bookkeeping limit is 20 transactions. The income-tax return inclusion is for NIL turnover.",
+        "Additional work, public notices, State registration steps and third-party charges must be confirmed in the written scope.",
+        "A deed package does not promise that all registrations are automatically closed. Review the applicable partnership law and State Registrar of Firms requirements."
+      ],
+      "rulesNote": "Tell the team about turnover, unfinished accounts, unpaid balances, overdue returns, notices or partner disagreements before selecting a package. Government processing and third-party responses are outside professional control.",
+      "documents": [
+        "Partnership deed and amendments, firm PAN, registration details and State of registration",
+        "Partner details, agreed instructions and proposed dissolution date",
+        "Any disputes",
+        "Capital and current accounts, assets, debts, loans, bank records and proposed settlements",
+        "GSTIN, TAN, other licences, return history and pending notices or applications",
+        "Employee, customer and supplier commitments",
+        "Record-custody arrangements and responsible contacts"
+      ],
+      "steps": [
+        "Review the deed, proposed dissolution date, partner agreement and unresolved obligations.",
+        "Confirm which package matches the remaining work.",
+        "Prepare the agreed deed and review execution, settlement and notice requirements.",
+        "Support only the tax and registration closure applications included in the confirmed package.",
+        "Keep the executed deed and any cancellation acknowledgements together."
+      ],
+      "pitfalls": [
+        "Using this service for a company or LLP closure.",
+        "Assuming the dissolution deed closes every registration.",
+        "Selecting Complete when turnover is not NIL or transactions exceed 20.",
+        "Leaving partner disagreements or overdue returns undisclosed.",
+        "Sending portal passwords, PINs or OTPs."
+      ],
+      "fee": {
+        "starting": "₹2,200",
+        "note": "Published Focused professional fee for drafting and execution of the dissolution deed. Plus is ₹3,200 and adds PAN and TAN cancellation applications. Complete is ₹8,200 and adds bookkeeping up to 20 transactions, an entity income-tax return for NIL turnover, GST cancellation and GSTR-10, subject to applicability. Government fees, stamp duty, GST and third-party costs are extra unless a written quote includes them."
+      },
+      "cardTitle": "Dissolution of Firm Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering partnership closure records, deed and registration notes, and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the firm dissolution checklist PDF",
+      "downloadLabel": "Download Instant Professionals Dissolution of Firm Checklist PDF",
+      "glance": {
+        "applicability": "Partnership firms preparing dissolution after the deed, balances and registrations are reviewed.",
+        "portal": "Applicable State Registrar of Firms requirements, plus tax portals for included cancellations",
+        "form": "Dissolution deed; PAN, TAN and GST closure applications only where the selected package includes them."
+      },
+      "documentNotes": [
+        "Send an initial summary in the enquiry. Share supporting records through the agreed document-sharing route.",
+        "For a company or LLP, use company strike-off or LLP strike-off instead."
+      ],
+      "doubleCheck": [
+        "The entity is a partnership firm, not a company or LLP.",
+        "Turnover, transaction volume and unfinished accounts are disclosed.",
+        "The selected package matches the remaining registration closures.",
+        "Public notices and State registration steps are confirmed separately if needed."
+      ],
+      "nextSteps": [
+        "Keep the executed dissolution deed.",
+        "Complete only the PAN, TAN or GST closures included in the package.",
+        "Settle remaining balances, licences and record-custody arrangements.",
+        "Confirm bank-account closure separately."
+      ]
+    },
+    {
+      "page": "gst-cancellation.html",
+      "slug": "GST-Cancellation",
+      "idPrefix": "gst-cancellation-checklist",
+      "shortName": "GST Registration Cancellation",
+      "headerLabel": "ALL-INDIA GST CANCELLATION",
+      "kicker": "PAN-INDIA GST REGISTRATION CANCELLATION",
+      "title": "GST Cancellation Checklist",
+      "positioning": "Instant Professionals supports GST cancellation applications, pending-compliance review and final-return requirements across India, where applicable.",
+      "whoNeeds": "Registered taxpayers use this list when GST registration is no longer required. Start with the GSTIN, cancellation reason and intended effective date.",
+      "rules": [
+        "Check the current REG-16 cancellation process and applicable GSTR-10 requirements before filing.",
+        "Cancellation application and final return are separate steps. Confirm final-return applicability, records and the filing sequence before engagement.",
+        "Pending returns, dues, stock and input-tax-credit implications need review. Cancellation does not erase earlier tax liabilities or compliance obligations.",
+        "The Focused package retains GST Cancellation Application and Filing of GSTR-10 (Final Return) as listed. The price is a professional fee, not a statement that outstanding tax, interest or other statutory amounts are included.",
+        "Revocation seeks restoration of a cancelled registration and is different from a voluntary cancellation request. Overdue returns, notice replies, disputes and revocation need a separately confirmed scope."
+      ],
+      "rulesNote": "Confirm the portal sequence for the case. No approval or fixed processing time is guaranteed.",
+      "documents": [
+        "GSTIN, registration certificate, taxpayer type and authorised-signatory details",
+        "Cancellation reason, proposed effective date and supporting records",
+        "Return history, reconciliations, demands, notices and payment records",
+        "Stock, inputs, capital goods and input-tax-credit records",
+        "Any earlier cancellation application, order or portal status",
+        "GSTR-10 filing details, where the final return applies"
+      ],
+      "steps": [
+        "Review why the GST registration is no longer required, the proposed cancellation date and the available records.",
+        "Check pending returns, dues, stock and input-tax-credit implications.",
+        "Confirm whether GSTR-10 applies and the filing sequence for the case.",
+        "Prepare and file the cancellation application, then the final return where applicable.",
+        "Retain the application reference, official communications, cancellation order and final-return acknowledgement."
+      ],
+      "pitfalls": [
+        "Treating an application acknowledgement as a cancellation order.",
+        "Assuming cancellation erases earlier tax liabilities.",
+        "Filing without reviewing pending returns, dues or input-tax credit.",
+        "Using cancellation when the business only needs an address or contact update.",
+        "Sending portal passwords, OTPs or DSC PINs in an enquiry."
+      ],
+      "fee": {
+        "starting": "₹2,500",
+        "note": "Published Focused professional fee for GST Cancellation Application and Filing of GSTR-10 (Final Return) as listed. Fees were updated on 4 October 2026. Outstanding tax, interest, overdue returns, notices, disputes and revocation are not included."
+      },
+      "cardTitle": "GST Cancellation Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering GST cancellation records, REG-16 and GSTR-10 notes, and the published starting fee. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the GST cancellation checklist PDF",
+      "downloadLabel": "Download Instant Professionals GST Cancellation Checklist PDF",
+      "glance": {
+        "applicability": "Registered taxpayers preparing a voluntary GST cancellation after the reason and effective date are identified.",
+        "portal": "GST Portal: gst.gov.in",
+        "form": "REG-16 cancellation application and GSTR-10 final return where applicable."
+      },
+      "documentNotes": [
+        "Share documents through the agreed route. Do not send portal passwords, OTPs or DSC PINs in an enquiry.",
+        "GST cancellation and closure of the legal entity are separate processes."
+      ],
+      "doubleCheck": [
+        "The cancellation reason and proposed effective date are clear.",
+        "Pending returns, dues, stock and input-tax credit have been reviewed.",
+        "GSTR-10 applicability and filing sequence are confirmed.",
+        "Revocation or a registration amendment is not being confused with voluntary cancellation."
+      ],
+      "nextSteps": [
+        "Retain the application reference and supporting records.",
+        "Keep official communications and the cancellation order.",
+        "Retain the GSTR-10 acknowledgement where the final return applies.",
+        "Review any remaining obligations before treating GST closure work as complete."
+      ]
     }
   ]
 }

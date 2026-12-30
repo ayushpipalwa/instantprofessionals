@@ -77,6 +77,9 @@ def insert_card(html: str, card: str, page: str) -> str:
         'id="consultation-checklist"',
         'id="service-preparation"',
         "PREPARATION",
+        'id="documents"',
+        "Documents and details checklist",
+        "Documents and information to prepare",
     ]
     start = -1
     for marker in markers:
@@ -91,7 +94,8 @@ def insert_card(html: str, card: str, page: str) -> str:
         raise SystemExit(f"{page}: documents section is not closed")
     close = html.rfind("</div>", start, section_end)
     if close == -1:
-        raise SystemExit(f"{page}: documents section has no inner container close")
+        # Guide pages keep the documents list in a section without an inner container.
+        return html[:section_end] + "\n" + card + "\n" + html[section_end:]
     return html[:close] + "\n" + card + "\n  " + html[close:]
 
 
