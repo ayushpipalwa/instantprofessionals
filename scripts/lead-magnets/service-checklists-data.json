@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "notes": "Append Batch 2 and Batch 3 service objects to the services array, then re-run generate-service-checklists.mjs. Publish a starting fee only when that fee is already on the canonical service page.",
+  "notes": "Batches 2 and 3 are appended to the services array. Re-run generate-service-checklists.mjs. Publish a starting fee only when that fee is already on the canonical service page.",
   "services": [
     {
       "page": "fssai-registration.html",
@@ -3097,6 +3097,1616 @@
         "Keep official communications and the cancellation order.",
         "Retain the GSTR-10 acknowledgement where the final return applies.",
         "Review any remaining obligations before treating GST closure work as complete."
+      ]
+    },
+    {
+      "page": "trademark-objection-reply.html",
+      "slug": "Trademark-Objection-Reply",
+      "idPrefix": "tm-objection-checklist",
+      "shortName": "Trademark Objection Reply",
+      "headerLabel": "ALL-INDIA TRADEMARK OBJECTION REPLY",
+      "kicker": "PAN-INDIA EXAMINATION-REPORT RESPONSE",
+      "title": "Trademark Objection Reply Checklist",
+      "positioning": "Instant Professionals supports examination-report review, legal response drafting and filing for trademark objections across India. The Trade Marks Registry decides the application.",
+      "whoNeeds": "Applicants use this list after receiving an examination report. An examination objection is raised by the Registry during application review. It is different from a third-party opposition after publication.",
+      "rules": [
+        "Share the complete report and its receipt details first so the response period and each objection can be reviewed against the application as filed.",
+        "Rule 33(4) provides that failure to respond within one month from receipt of the examination report may lead the Registrar to treat the application as abandoned.",
+        "Claims about adoption, ownership or use must be supported by the applicant's actual records. Do not create or backdate evidence to support a reply.",
+        "The ₹3,800 Focused package covers one objection, one class and a small enterprise where Instant Professionals filed the original application. Plus at ₹4,400 applies where another provider filed it.",
+        "Hearing representation, opposition, appeals, additional classes or further replies need a separately confirmed scope unless expressly included."
+      ],
+      "rulesNote": "If the period may have expired or a hearing is already listed, seek a case-specific assessment without assuming a late reply will be accepted.",
+      "documents": [
+        "Trademark application number, class, applicant details and the application as filed",
+        "Complete examination report, receipt date, current status and any hearing notice",
+        "Mark representation, goods or services specification and cited-mark details from the report",
+        "Adoption history and dated evidence supporting the actual use claimed, where relevant",
+        "Earlier replies, authorisation records and the original filing-provider details",
+        "Applicant-category evidence where a small-enterprise package depends on it"
+      ],
+      "steps": [
+        "Share the complete examination report, receipt details and the application as filed.",
+        "Review the stated grounds, cited marks, specification and available evidence.",
+        "Agree the package, applicant category, classes and who filed the original application.",
+        "Prepare and file the reply, then retain the submitted response and acknowledgement.",
+        "Monitor official communications. Further examination or a hearing may follow."
+      ],
+      "pitfalls": [
+        "Treating an examination objection as a third-party opposition after publication.",
+        "Using a standard template without reviewing the report and application file.",
+        "Creating or backdating evidence to support adoption, ownership or use claims.",
+        "Assuming a late reply will be accepted after the Rule 33 response period.",
+        "Sending portal passwords, OTPs or DSC PINs in an enquiry."
+      ],
+      "fee": {
+        "starting": "₹3,800",
+        "note": "Published Focused professional fee is ₹3,800 for one objection, one class and a small enterprise where Instant Professionals filed the original application. Plus is ₹4,400 where another provider filed it. Complete is ₹9,600. Government fees, taxes and third-party costs are extra."
+      },
+      "cardTitle": "Trademark Objection Reply Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering examination-report records, Rule 33 response timing, reply steps and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the trademark objection reply checklist PDF",
+      "downloadLabel": "Download Instant Professionals Trademark Objection Reply Checklist PDF",
+      "glance": {
+        "applicability": "Applicants who have received a Trade Marks Registry examination report.",
+        "portal": "IP India Trade Marks: ipindia.gov.in",
+        "form": "Examination-report reply for the listed objection, class and applicant category."
+      },
+      "documentNotes": [
+        "Provide records through the agreed document-sharing route. Do not include portal passwords, OTPs or DSC PINs.",
+        "Official source: IP India Trade Marks Rules, 2017. Rule 33 addresses examination reports, responses and hearings."
+      ],
+      "doubleCheck": [
+        "The complete examination report and receipt date are available.",
+        "Each objection is mapped to the application as filed and the cited marks.",
+        "Use or adoption claims are supported by actual dated records.",
+        "The selected package matches who filed the original application."
+      ],
+      "nextSteps": [
+        "Retain the submitted response and filing acknowledgement.",
+        "Monitor official communications after filing.",
+        "Treat a reply acknowledgement as a filing record, not as registration.",
+        "Agree separately any hearing, opposition, appeal or further reply."
+      ]
+    },
+    {
+      "page": "trademark-opposition.html",
+      "slug": "Trademark-Opposition",
+      "idPrefix": "tm-opposition-checklist",
+      "shortName": "Trademark Opposition",
+      "headerLabel": "ALL-INDIA TRADEMARK OPPOSITION",
+      "kicker": "PAN-INDIA OPPOSITION PROCEEDINGS",
+      "title": "Trademark Opposition Checklist",
+      "positioning": "Instant Professionals supports trademark opposition strategy, pleadings, evidence and procedural follow-up across India. Representation does not guarantee a favourable decision or a completion date.",
+      "whoNeeds": "Applicants defending a published mark, and parties opposing it, use this list. Identify whether you are the applicant or the opponent, and the current stage, before preparing records.",
+      "rules": [
+        "A third-party opposition is different from an examination objection raised by the Registry.",
+        "The three listed packages each cost ₹15,701 but cover different work: reply, evidence submission or hearing. They are not cumulative bundles.",
+        "A counterstatement, evidence and hearing are distinct procedural steps. Review the notice, prior filings and service records before deciding the next action.",
+        "Deadlines depend on the procedural stage and the relevant publication, receipt or service records. An enquiry does not extend time.",
+        "Filing a new opposition, additional hearings, appeals or settlement work requires separate scope confirmation unless expressly included."
+      ],
+      "rulesNote": "Flag approaching dates immediately. Current law, Registry records and applicable orders prevail over this checklist.",
+      "documents": [
+        "Application and opposition numbers, classes, goods or services and current Registry status",
+        "Journal publication details, notice of opposition, counterstatement and proof of receipt or service",
+        "Earlier rights, ownership records and dated evidence of use relevant to the dispute",
+        "Affidavits, exhibits and copies of evidence already filed or received",
+        "Hearing notices, orders, correspondence and any recorded deadlines",
+        "A clear statement of whether you are the applicant defending the mark or the party opposing it"
+      ],
+      "steps": [
+        "Identify the party represented, the proceeding and the current stage.",
+        "Collect the notice, publication, service records, prior filings and approaching dates.",
+        "Confirm whether the next step is a reply, evidence submission or hearing, and agree that package separately.",
+        "Prepare the listed pleading or evidence within the agreed scope and file through the applicable Registry route.",
+        "Retain acknowledgements, served copies and later orders, then agree any further stage that is not included."
+      ],
+      "pitfalls": [
+        "Treating the three ₹15,701 packages as one cumulative opposition bundle.",
+        "Confusing an opposition with an examination objection.",
+        "Missing a deadline that depends on publication, receipt or service records.",
+        "Sharing confidential case papers through an unsecured enquiry channel.",
+        "Assuming representation guarantees a favourable decision or completion date."
+      ],
+      "fee": {
+        "starting": "₹15,701",
+        "note": "Published professional fee is ₹15,701 for each listed stage package: Focused is reply to opposition, Plus is evidence submission, and Complete is hearing. Prices were reviewed in August 2026. Government fees, GST and third-party costs are extra unless expressly included."
+      },
+      "cardTitle": "Trademark Opposition Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering opposition records, stage-specific packages, deadlines and published fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the trademark opposition checklist PDF",
+      "downloadLabel": "Download Instant Professionals Trademark Opposition Checklist PDF",
+      "glance": {
+        "applicability": "Applicants defending a published mark, or parties opposing it, at the current Registry stage.",
+        "portal": "IP India Trade Marks Registry records and the Trade Marks Rules, 2017",
+        "form": "Reply to opposition, evidence submission or hearing, as confirmed for the current stage."
+      },
+      "documentNotes": [
+        "Share confidential case papers only through an agreed document-sharing route.",
+        "Official reference: Trade Marks Rules, 2017 opposition procedure."
+      ],
+      "doubleCheck": [
+        "The party represented and the current stage are identified.",
+        "Publication, receipt or service dates are recorded before any deadline is assumed.",
+        "The selected package matches reply, evidence or hearing work, not all three.",
+        "Any new opposition, appeal or settlement work is scoped separately if needed."
+      ],
+      "nextSteps": [
+        "Retain filed pleadings, evidence and acknowledgements.",
+        "Keep proof of service and later Registry orders.",
+        "Agree the next procedural stage if it is outside the selected package.",
+        "Do not treat filing as a favourable decision."
+      ]
+    },
+    {
+      "page": "trademark-renewal.html",
+      "slug": "Trademark-Renewal",
+      "idPrefix": "tm-renewal-checklist",
+      "shortName": "Trademark Renewal",
+      "headerLabel": "ALL-INDIA TRADEMARK RENEWAL",
+      "kicker": "PAN-INDIA RENEWAL AND RESTORATION REVIEW",
+      "title": "Trademark Renewal Checklist",
+      "positioning": "Instant Professionals supports renewal-status review, document preparation and filing for registered trademarks across India. Payment of a package does not guarantee restoration.",
+      "whoNeeds": "Registered proprietors use this list when a mark is approaching expiry, overdue or removed from the register. Start with the official registration status and expiry details.",
+      "rules": [
+        "Rule 57 provides for a renewal request in Form TM-R and permits filing within the year before the registration expires.",
+        "After expiry, the route depends on elapsed period and official status. Rule 59 covers surcharge renewal within six months; Rule 60 covers restoration within one year.",
+        "A passed renewal date does not by itself establish that restoration is required or available. Check the register, notices and removal status first.",
+        "Focused at ₹12,700 is renewal filing for the listed individuals, proprietorships, registered SMEs and startups. Plus is ₹13,700. Complete at ₹14,200 is restoration where eligible.",
+        "The on-page planner is indicative date arithmetic, not a filing-deadline determination. Do not use the certificate issue date without verification."
+      ],
+      "rulesNote": "Confirm the current register and applicable route before filing. Official IP India records and Trade Marks Rules 57–60 prevail.",
+      "documents": [
+        "Trademark registration number, class, mark representation and registration certificate",
+        "Current register extract, recorded expiry date and earlier renewal acknowledgements",
+        "Registered proprietor details, address for service and any ownership-change records",
+        "Registry notices, removal entries, pending proceedings and earlier correspondence",
+        "Authorisation and applicant-category records, including MSME or startup evidence where relevant",
+        "Number of marks and classes to be covered by the quote"
+      ],
+      "steps": [
+        "Check the official registration status, recorded expiry date and any removal entries.",
+        "Decide whether the matter is a renewal, a surcharge renewal or a restoration review.",
+        "Confirm the number of marks and classes, applicant category and the matching package.",
+        "Prepare and file the applicable request, then retain payment evidence and acknowledgement.",
+        "Check the official renewal or restoration outcome. Do not treat an acknowledgement as completion."
+      ],
+      "pitfalls": [
+        "Using the certificate issue date or an assumed date instead of the official expiry record.",
+        "Treating a passed renewal date as automatic proof that restoration is required or available.",
+        "Selecting restoration when the register still permits an ordinary or surcharge renewal.",
+        "Assuming package applicant-category wording establishes a statutory fee concession.",
+        "Sending passwords, OTPs or DSC PINs in an enquiry."
+      ],
+      "fee": {
+        "starting": "₹12,700",
+        "note": "Published Focused professional fee is ₹12,700 for renewal filing for individuals, proprietorships, registered SMEs and startups. Plus is ₹13,700. Complete is ₹14,200 for restoration if eligible. Government fees, surcharges and third-party costs are extra."
+      },
+      "cardTitle": "Trademark Renewal Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering registration and expiry records, renewal versus restoration, filing steps and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the trademark renewal checklist PDF",
+      "downloadLabel": "Download Instant Professionals Trademark Renewal Checklist PDF",
+      "glance": {
+        "applicability": "Registered proprietors reviewing a mark that is approaching expiry, overdue or removed from the register.",
+        "portal": "IP India Trade Marks register and filing: ipindia.gov.in",
+        "form": "Form TM-R renewal, surcharge renewal or restoration request, as confirmed from official status."
+      },
+      "documentNotes": [
+        "Share records through the agreed document-sharing route. Do not include passwords, OTPs or DSC PINs.",
+        "Ownership or address changes, disputes and other register corrections need separately confirmed work."
+      ],
+      "doubleCheck": [
+        "The official register extract and recorded expiry date have been checked.",
+        "Renewal, surcharge renewal and restoration have not been treated as the same filing.",
+        "The quote states how many marks and classes are covered.",
+        "MSME or startup evidence is ready if that package wording is selected."
+      ],
+      "nextSteps": [
+        "Retain the filed request, payment evidence and acknowledgement.",
+        "Check the official renewal or restoration outcome.",
+        "Keep later Registry notices with the registration records.",
+        "Review watch or other post-renewal work separately if needed."
+      ]
+    },
+    {
+      "page": "trademark-assignment.html",
+      "slug": "Trademark-Assignment",
+      "idPrefix": "tm-assignment-checklist",
+      "shortName": "Trademark Assignment",
+      "headerLabel": "ALL-INDIA TRADEMARK ASSIGNMENT",
+      "kicker": "PAN-INDIA OWNERSHIP TRANSFER AND RECORDAL",
+      "title": "Trademark Assignment Checklist",
+      "positioning": "Instant Professionals supports drafting and recordal of trademark ownership transfers across India. Signing, filing and successful recordal are separate stages; approval and processing time are not guaranteed.",
+      "whoNeeds": "Assignors and assignees use this list before transferring trademark ownership and associated rights. Identify the rights and the parties before drafting or requesting recordal.",
+      "rules": [
+        "For a registered trademark, Rule 75 provides for Form TM-P to record the new title. Rule 76 calls for a certified copy of the transfer instrument and a statement of case.",
+        "The Registry may seek further proof of title, and stamping must be reviewed for the instrument.",
+        "The listed package is for one assignment, one class and a small enterprise. Multiple marks, disputed ownership or cross-border arrangements need specific review.",
+        "Assignment does not replace trademark renewal or resolve an existing objection.",
+        "Tell us whether the deed is already signed and whether you need drafting, review or Registry recordal."
+      ],
+      "rulesNote": "Current law and Registry requirements prevail. Confirm the parties, marks, classes and work covered in the written quote.",
+      "documents": [
+        "Trademark application or registration numbers, current status, classes and covered goods or services",
+        "Assignor and assignee identity, constitution and signing-authority records",
+        "Existing ownership documents and the proposed or executed assignment instrument",
+        "Agreed transfer terms, including goodwill, consideration, effective date and territorial scope",
+        "Pending proceedings, licences, security interests and any earlier transfer records",
+        "A note of whether drafting, review or Registry recordal is required"
+      ],
+      "steps": [
+        "Identify the marks, classes, parties and rights being transferred.",
+        "Confirm whether the instrument is already signed and whether drafting, review or recordal is required.",
+        "Review goodwill, consideration, effective date, territorial scope and any pending proceedings or licences.",
+        "Prepare or review the instrument, then file the applicable recordal request with the supporting statement of case.",
+        "Retain the signed instrument, filing acknowledgement and later Registry communications."
+      ],
+      "pitfalls": [
+        "Treating a signed deed as completed Registry recordal.",
+        "Using the listed one-assignment, one-class package for multiple marks or disputed ownership.",
+        "Ignoring stamp-duty review for the transfer instrument.",
+        "Assuming assignment resolves an existing objection or replaces renewal.",
+        "Sharing confidential instruments through an unsecured enquiry channel."
+      ],
+      "fee": {
+        "starting": "₹15,200",
+        "note": "Published Focused professional fee for trademark assignment covering 1 assignment, 1 class and a small enterprise. Prices were reviewed in August 2026. Government fees, statutory charges, stamp duty, GST and third-party costs are extra unless a package expressly includes them."
+      },
+      "cardTitle": "Trademark Assignment Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering transfer parties, assignment terms, TM-P recordal notes and the published starting fee. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the trademark assignment checklist PDF",
+      "downloadLabel": "Download Instant Professionals Trademark Assignment Checklist PDF",
+      "glance": {
+        "applicability": "Assignors and assignees preparing a trademark ownership transfer and, where required, Registry recordal.",
+        "portal": "IP India Trade Marks Registry assignment and transmission procedure",
+        "form": "Assignment instrument plus Form TM-P recordal for a registered trademark, where applicable."
+      },
+      "documentNotes": [
+        "Share confidential instruments only through an agreed document-sharing route.",
+        "Official reference: Trade Marks Rules, 2017 assignment and transmission."
+      ],
+      "doubleCheck": [
+        "The assignor, assignee and signing authority are identified.",
+        "Goodwill, consideration, effective date and territorial scope are recorded.",
+        "The quote states whether drafting, review or recordal is included.",
+        "Pending proceedings, licences or earlier transfers have been disclosed."
+      ],
+      "nextSteps": [
+        "Keep the executed assignment instrument.",
+        "Retain the recordal filing acknowledgement.",
+        "Monitor Registry requests for further proof of title.",
+        "Review renewal, objection or other pending matters separately."
+      ]
+    },
+    {
+      "page": "trademark-rectification.html",
+      "slug": "Trademark-Rectification",
+      "idPrefix": "tm-rectification-checklist",
+      "shortName": "Trademark Rectification",
+      "headerLabel": "ALL-INDIA TRADEMARK RECTIFICATION",
+      "kicker": "PAN-INDIA REGISTER CORRECTION AND RECTIFICATION",
+      "title": "Trademark Rectification Checklist",
+      "positioning": "Instant Professionals supports rectification or cancellation work concerning the trademark register across India. Filing does not guarantee acceptance, removal of an entry or a particular completion date.",
+      "whoNeeds": "Applicants and interested parties use this list to distinguish an application correction from a contested challenge to a registered entry.",
+      "rules": [
+        "The ₹2,700 package covers only the listed filing of Form TM-M, where that form is appropriate. It is not a quote for a contested rectification or cancellation case.",
+        "The Rules distinguish correction of a pending application using TM-M from an application to the Registrar under Rule 97 to rectify or remove a registered entry using TM-O.",
+        "A disputed matter may require grounds, pleadings, evidence and hearings. Those services require a separate written scope and quote unless expressly included.",
+        "An enquiry does not extend any filing or response deadline.",
+        "For a challenge to an advertised application, use trademark opposition support. For an examination objection, use objection-response support."
+      ],
+      "rulesNote": "Confirm the requested change, applicable form, forum and work covered before selecting the package. Current law, forum requirements and applicable orders prevail.",
+      "documents": [
+        "Application or registration number, classes and current register entry",
+        "The requested correction, variation or removal and the facts supporting it",
+        "Ownership, use and other dated records relevant to the proposed grounds",
+        "Existing applications, pleadings, evidence, notices and proof of receipt or service",
+        "Connected proceedings, hearing notices, orders and approaching deadlines",
+        "A note of whether the work is an application correction or a contested challenge"
+      ],
+      "steps": [
+        "Describe the entry to be corrected or challenged and your interest in the mark.",
+        "Confirm whether TM-M correction or a contested rectification route is the appropriate starting point.",
+        "Collect the register entry, supporting facts, prior filings and any approaching deadlines.",
+        "If only the listed TM-M filing is in scope, prepare and file that form where it is appropriate.",
+        "For contested rectification, agree a separate written scope before pleadings, evidence or hearings begin."
+      ],
+      "pitfalls": [
+        "Treating the ₹2,700 TM-M package as a complete rectification or cancellation proceeding.",
+        "Using TM-M when the matter is a contested challenge to a registered entry.",
+        "Assuming an enquiry extends a filing or response deadline.",
+        "Confusing rectification with opposition to an advertised application.",
+        "Sharing confidential case papers through an unsecured enquiry channel."
+      ],
+      "fee": {
+        "starting": "₹2,700",
+        "note": "Published Focused professional fee for filing of Form TM-M, where that form is appropriate. This is not a quote for a contested rectification or cancellation case. Prices were reviewed in August 2026. Government fees, statutory charges, stamp duty, GST and third-party costs are extra."
+      },
+      "cardTitle": "Trademark Rectification Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering register entries, TM-M versus contested rectification, records to prepare and the published TM-M filing fee. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the trademark rectification checklist PDF",
+      "downloadLabel": "Download Instant Professionals Trademark Rectification Checklist PDF",
+      "glance": {
+        "applicability": "Applicants correcting a pending application, or parties reviewing a challenge to a registered trademark entry.",
+        "portal": "IP India Trade Marks correction and rectification procedure",
+        "form": "Form TM-M for an appropriate application correction; contested rectification is separately scoped."
+      },
+      "documentNotes": [
+        "Share confidential case papers through an agreed document-sharing route.",
+        "Official reference: Trade Marks Rules, 2017 correction and rectification procedure."
+      ],
+      "doubleCheck": [
+        "The requested change is identified as a correction or a contested challenge.",
+        "The current register or application entry has been checked.",
+        "Approaching deadlines are flagged immediately.",
+        "The selected package is limited to listed TM-M filing unless a wider quote is agreed."
+      ],
+      "nextSteps": [
+        "Retain the filed form and acknowledgement.",
+        "Keep notices, orders and proof of service.",
+        "Agree separately any pleadings, evidence or hearing work.",
+        "Do not treat filing as acceptance or removal of an entry."
+      ]
+    },
+    {
+      "page": "trademark-watch-service.html",
+      "slug": "Trademark-Watch-Service",
+      "idPrefix": "tm-watch-checklist",
+      "shortName": "Trademark Watch Service",
+      "headerLabel": "ALL-INDIA TRADEMARK APPLICATION WATCH",
+      "kicker": "PAN-INDIA APPLICATION-STATUS FOLLOW-UP",
+      "title": "Trademark Watch Service Checklist",
+      "positioning": "Instant Professionals supports trademark application-status follow-up across India through the agreed stages. Broader monitoring for conflicting marks requires a separate scope and quote.",
+      "whoNeeds": "Applicants and proprietors use this list when they need follow-up of an identified trademark application. Watching is different from conflict monitoring or preparing a reply.",
+      "rules": [
+        "The published ₹2,300 Focused package watches a trademark application through its agreed stages. It is not a blanket search of all new trademarks.",
+        "Agree the covered application, checking frequency, reporting contact, update format and the stage at which the assignment ends.",
+        "Broader monitoring for conflicting marks needs a separate brief covering the marks, classes or search criteria, reporting and duration.",
+        "An update does not itself resolve an objection or stop another application. Objection reply or opposition work needs a separate quote.",
+        "If a notice already needs a response, identify that work separately. Status follow-up alone does not prepare a reply."
+      ],
+      "rulesNote": "Confirm whether any additional application needs its own quote. Official IP India records prevail when confirming the current application position.",
+      "documents": [
+        "Application number, mark, class and applicant or proprietor details",
+        "Current status, filing acknowledgement and available application documents",
+        "Earlier examination reports, notices, replies and any known pending action",
+        "Checking frequency, reporting contact, update format and the stage at which the assignment ends",
+        "Existing adviser details, authority to coordinate and who will assess or act on any update",
+        "A note of whether the need is status follow-up or separately quoted conflict monitoring"
+      ],
+      "steps": [
+        "Identify the application and confirm whether the need is status follow-up or broader conflict monitoring.",
+        "Share the application records, current status and any known pending action.",
+        "Agree checking frequency, reporting, end stage and exclusions in writing.",
+        "Follow the application status within the agreed scope and share updates for review.",
+        "If an update requires a response or separate assessment, agree that next engagement promptly."
+      ],
+      "pitfalls": [
+        "Assuming the ₹2,300 package includes searches for other applicants' conflicting marks.",
+        "Treating a status update as a reply to an objection or as opposition work.",
+        "Leaving checking frequency, reporting and the end stage unagreed.",
+        "Assuming continuous or unlimited monitoring from the package label alone.",
+        "Waiting on a status check instead of acting on a registry deadline."
+      ],
+      "fee": {
+        "starting": "₹2,300",
+        "note": "Published Focused professional fee for end-to-end watch of a trademark application till the last agreed stage. Broader conflict monitoring, examination replies, opposition and other legal action require a separate scope and quote. Professional fees were updated on 4 October 2026. Government fees, GST and third-party costs are extra."
+      },
+      "cardTitle": "Trademark Watch Service Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering application records, watch scope, reporting arrangements and the published starting fee. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the trademark watch checklist PDF",
+      "downloadLabel": "Download Instant Professionals Trademark Watch Service Checklist PDF",
+      "glance": {
+        "applicability": "Applicants or proprietors who need follow-up of an identified trademark application through agreed stages.",
+        "portal": "IP India application-status records: ipindia.gov.in",
+        "form": "Agreed application-watch assignment; conflict monitoring is a separate scope."
+      },
+      "documentNotes": [
+        "Agree the items in writing rather than assuming continuous or unlimited monitoring.",
+        "Use the trademark-watch cost guide to distinguish application follow-up from conflict monitoring."
+      ],
+      "doubleCheck": [
+        "The covered application number, mark and class are identified.",
+        "Checking frequency, reporting contact and end stage are agreed.",
+        "Conflict monitoring is not assumed to be included.",
+        "Any notice that already needs a response is identified as separate work."
+      ],
+      "nextSteps": [
+        "Keep each status update with the application file.",
+        "Ask whether a response or separate professional assessment is needed.",
+        "Agree objection, opposition or renewal work separately if required.",
+        "Do not treat a watch update as registration or as a stopped conflicting application."
+      ]
+    },
+    {
+      "page": "trademark-watch-service-cost.html",
+      "slug": "Trademark-Watch-Service-Cost",
+      "idPrefix": "tm-watch-cost-checklist",
+      "shortName": "Trademark Watch Cost Guide",
+      "headerLabel": "ALL-INDIA TRADEMARK WATCH SCOPE",
+      "kicker": "APPLICATION FOLLOW-UP VERSUS CONFLICT MONITORING",
+      "title": "Trademark Watch Cost and Scope Checklist",
+      "positioning": "This guide explains the published ₹2,300 application-watch package and how separately quoted conflict monitoring differs. Request watch support on the service page.",
+      "whoNeeds": "Applicants comparing application-status follow-up with broader conflict monitoring use this list before agreeing a quote. The two assignments are different scopes.",
+      "rules": [
+        "The published Focused package is ₹2,300 for watching a trademark application through its stages.",
+        "The published price does not specify a monthly or annual billing period, so do not assume one.",
+        "Conflict monitoring searches other applications for identical or similar marks in agreed classes and territories, and needs its own quote.",
+        "There is no published fixed fee on this page for broader conflict monitoring.",
+        "A status update or possible-conflict alert does not itself answer an objection, file an opposition or secure registration."
+      ],
+      "rulesNote": "The written quote should identify the applications covered, starting stage, final stage, checking frequency and how updates will be shared.",
+      "documents": [
+        "Application number or numbers to be watched, or the mark details if conflict monitoring is requested",
+        "Whether the need is status follow-up or broader conflict monitoring",
+        "For monitoring: word mark or logo, relevant classes, goods or services, territories and period",
+        "Whether spelling variations, similar expressions or logo comparisons should be included",
+        "Preferred checking or reporting frequency and how updates will be shared",
+        "Any examination report, opposition notice or other matter that already needs a separate response"
+      ],
+      "steps": [
+        "Share the application details and explain whether you need status follow-up or broader conflict monitoring.",
+        "Confirm the scope, frequency, reporting method, end point and exclusions in writing.",
+        "Review each update and ask whether a response or separate professional assessment is needed.",
+        "If action is required, agree the next engagement promptly.",
+        "Keep checking status distinct from any registry deadline that already applies."
+      ],
+      "pitfalls": [
+        "Treating the ₹2,300 package as a subscription to search all new trademarks.",
+        "Assuming a monthly or annual billing period that the published price does not state.",
+        "Using a made-up conflict-monitoring rate when no fixed fee is published.",
+        "Assuming replies, opposition, hearings or litigation are included in a watch fee.",
+        "Treating an alert as a filing that stops another application."
+      ],
+      "fee": {
+        "starting": "₹2,300",
+        "note": "Published Focused professional fee for watching a trademark application through its stages. Broader conflict monitoring has no published fixed fee on this page and requires a separately agreed scope and quote. Government fees, statutory charges, GST, subscriptions and third-party costs are additional unless expressly included."
+      },
+      "cardTitle": "Trademark Watch Cost Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering the ₹2,300 application-watch package, conflict-monitoring scope and the records to confirm in a quote. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the trademark watch cost checklist PDF",
+      "downloadLabel": "Download Instant Professionals Trademark Watch Cost Checklist PDF",
+      "glance": {
+        "applicability": "Applicants comparing application-status follow-up with separately quoted conflict monitoring.",
+        "portal": "IP India trademark application workflow and e-services",
+        "form": "Written watch or monitoring quote identifying applications, frequency, reporting and end stage."
+      },
+      "documentNotes": [
+        "This page explains cost and scope. Application-watch support is requested on the trademark watch service page.",
+        "Ask for an itemised quote showing monitoring work, follow-up advice and external charges."
+      ],
+      "doubleCheck": [
+        "Application follow-up and conflict monitoring are not being treated as the same package.",
+        "The quote identifies covered applications, frequency, reporting and the end stage.",
+        "No monthly or annual period is assumed unless the quote states it.",
+        "Objection, opposition or hearing work is excluded unless separately agreed."
+      ],
+      "nextSteps": [
+        "Use the trademark watch service page to request application-watch support.",
+        "Keep the written scope, frequency and reporting method.",
+        "Review each update before deciding whether a response is needed.",
+        "Agree any legal action as a separate engagement."
+      ]
+    },
+    {
+      "page": "trademark-withdrawal.html",
+      "slug": "Trademark-Withdrawal",
+      "idPrefix": "tm-withdrawal-checklist",
+      "shortName": "Trademark Withdrawal",
+      "headerLabel": "ALL-INDIA TRADEMARK WITHDRAWAL",
+      "kicker": "PAN-INDIA APPLICATION OR PROCEEDING WITHDRAWAL",
+      "title": "Trademark Withdrawal Checklist",
+      "positioning": "Instant Professionals supports status review and filing for withdrawal of an eligible trademark application or proceeding across India. Filing and the Registry recording the outcome are separate steps.",
+      "whoNeeds": "Applicants and parties use this list before requesting withdrawal. Identify the exact application or proceeding and the party giving instructions before preparing a request.",
+      "rules": [
+        "The ₹3,200 package lists online and written applications to the Trademark Registry. Confirm the exact matter, request and deliverables in the written quote.",
+        "Do not assume that withdrawal preserves a filing date, refunds government fees or can be reversed.",
+        "The Rules provide a specific withdrawal-and-fee-repayment route in Rule 35. It is not a general refund entitlement for every withdrawal.",
+        "Withdrawal of your application is different from withdrawal of acceptance by the Registrar.",
+        "Settlement negotiation, contested hearings, appeals and fresh applications are not automatically included. An enquiry does not extend a deadline."
+      ],
+      "rulesNote": "Review the effect on the particular application or proceeding before approving the request. The route depends on the proceeding and current status.",
+      "documents": [
+        "Application or proceeding number, classes and current Registry status",
+        "Applicant or party details and authority of the person signing the instructions",
+        "A clear description of what is to be withdrawn and the reason for the request",
+        "Relevant notices, pleadings, orders and any settlement terms affecting withdrawal",
+        "Pending hearings, response dates and records of earlier withdrawal requests",
+        "A note of whether the matter is an application, an opposition or another proceeding"
+      ],
+      "steps": [
+        "Identify the exact application or proceeding and the party giving instructions.",
+        "Review current status, pending dates and the consequences of withdrawal.",
+        "Confirm whether the request is an online or written Registry application within the listed package.",
+        "Prepare and file the withdrawal request, then retain the submitted request and acknowledgement.",
+        "Check whether the Registry has recorded the outcome. Do not treat filing as completion."
+      ],
+      "pitfalls": [
+        "Assuming withdrawal preserves a filing date, refunds fees or can be reversed.",
+        "Treating Rule 35 as a general refund entitlement for every withdrawal.",
+        "Confusing withdrawal of an application with withdrawal of acceptance by the Registrar.",
+        "Sending a withdrawal instruction through an enquiry without reviewing pending dates.",
+        "Sharing confidential papers through an unsecured enquiry channel."
+      ],
+      "fee": {
+        "starting": "₹3,200",
+        "note": "Published Focused professional fee is ₹3,200 for the listed online and written withdrawal applications to the Trademark Registry. Government fees, GST and third-party costs are extra. Hearings, appeals and fresh applications are not automatically included."
+      },
+      "cardTitle": "Trademark Withdrawal Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering withdrawal records, consequence checks, Registry filing steps and the published starting fee. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the trademark withdrawal checklist PDF",
+      "downloadLabel": "Download Instant Professionals Trademark Withdrawal Checklist PDF",
+      "glance": {
+        "applicability": "Applicants or parties considering withdrawal of an eligible trademark application or proceeding.",
+        "portal": "IP India Trade Marks Registry",
+        "form": "Online or written withdrawal application to the Trademark Registry, as confirmed for the matter."
+      },
+      "documentNotes": [
+        "Tell the team whether this concerns your application, an opposition or another proceeding.",
+        "Share confidential papers only through an agreed document-sharing route."
+      ],
+      "doubleCheck": [
+        "The exact application or proceeding and the instructing party are identified.",
+        "Pending hearings and response dates have been reviewed.",
+        "The consequences for filing date, fees and reversibility have been considered.",
+        "The quote states whether the request is online, written, or both."
+      ],
+      "nextSteps": [
+        "Retain the withdrawal request and filing acknowledgement.",
+        "Check whether the Registry has recorded the outcome.",
+        "Keep any settlement terms that affected the request.",
+        "Agree separately any fresh application, hearing or appeal work."
+      ]
+    },
+    {
+      "page": "international-trademark-registration.html",
+      "slug": "International-Trademark-Registration",
+      "idPrefix": "intl-tm-checklist",
+      "shortName": "International Trademark Registration",
+      "headerLabel": "INTERNATIONAL TRADEMARK FILING FROM INDIA",
+      "kicker": "TARGET-MARKET FILING COORDINATION",
+      "title": "International Trademark Registration Checklist",
+      "positioning": "Instant Professionals coordinates international trademark filing from the applicant’s filing position, target jurisdictions and strategy. WIPO registration does not guarantee protection in every market.",
+      "whoNeeds": "Applicants seeking protection abroad use this list after identifying target markets and goods or services. Madrid and direct national filings can need different reviews.",
+      "rules": [
+        "The ₹35,700 package covers the listed one-class application for one country. It is not worldwide protection or an all-country fee.",
+        "The Madrid route requires an eligible Office of origin and a basic application or registration. The international specification cannot exceed the basic mark.",
+        "Each designated office applies its own law. Extra countries or classes, foreign counsel, translations and refusal responses are not automatically included.",
+        "Flag time-sensitive priority claims and any mismatch in the owner, mark or specification.",
+        "If the basic mark faces an examination issue, or ownership has changed, confirm the effect on the proposed international filing."
+      ],
+      "rulesNote": "Confirm the destination, class, filing route, professional work and additional charges in the written quote.",
+      "documents": [
+        "Applicant identity, ownership and relevant nationality, domicile or business connection",
+        "Clear mark representation and the proposed goods or services and classes",
+        "Home application or registration details, status and ownership, where relevant to the route",
+        "Target countries or regions, business priorities and intended filing scope",
+        "Earlier filing dates, priority documents, searches, notices and existing overseas filings",
+        "A note of any examination issue or ownership change affecting the basic mark"
+      ],
+      "steps": [
+        "Identify the applicant, mark, goods or services and target markets.",
+        "Confirm whether a Madrid filing or a direct national or regional route is proposed.",
+        "Check the home application or registration, priority claims and any mismatch in owner, mark or specification.",
+        "Agree the one-country, one-class package or any wider scope, then prepare and coordinate the filing.",
+        "Retain filing records and agree separately any refusal response, extra country or extra class."
+      ],
+      "pitfalls": [
+        "Treating the listed package as worldwide or all-country protection.",
+        "Using an international specification that exceeds the basic mark.",
+        "Missing a time-sensitive priority claim.",
+        "Assuming WIPO registration guarantees protection in every designated market.",
+        "Sharing confidential documents through an unsecured enquiry channel."
+      ],
+      "fee": {
+        "starting": "₹35,700",
+        "note": "Published Focused professional fee for one class application for one country. Prices were reviewed in August 2026. This is not worldwide protection. Government fees, statutory charges, stamp duty, GST, foreign counsel, translations and third-party costs are extra unless a package expressly includes them."
+      },
+      "cardTitle": "International Trademark Registration Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering target markets, Madrid or national-route records, filing steps and the published one-country starting fee. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the international trademark checklist PDF",
+      "downloadLabel": "Download Instant Professionals International Trademark Registration Checklist PDF",
+      "glance": {
+        "applicability": "Applicants seeking trademark protection in identified overseas markets after the filing position is reviewed.",
+        "portal": "WIPO Madrid application requirements and destination-office rules",
+        "form": "One-class application for one country under the agreed Madrid or national route."
+      },
+      "documentNotes": [
+        "Share confidential documents through an agreed route. An enquiry does not preserve a filing deadline.",
+        "Official guidance: WIPO Madrid application requirements and WIPO fees and payments."
+      ],
+      "doubleCheck": [
+        "Target countries, classes and the filing route are confirmed.",
+        "The international specification does not exceed the basic mark.",
+        "Priority claims and home-application status have been checked.",
+        "The quote is not being treated as worldwide protection."
+      ],
+      "nextSteps": [
+        "Retain the filing acknowledgement and destination records.",
+        "Monitor designated-office communications.",
+        "Agree separately any refusal response, extra country or extra class.",
+        "Do not treat international filing as protection in every market."
+      ]
+    },
+    {
+      "page": "copyright-application.html",
+      "slug": "Copyright-Application",
+      "idPrefix": "copyright-checklist",
+      "shortName": "Copyright Application",
+      "headerLabel": "ALL-INDIA COPYRIGHT APPLICATION",
+      "kicker": "PAN-INDIA COPYRIGHT FILING SUPPORT",
+      "title": "Copyright Application Checklist",
+      "positioning": "Instant Professionals supports copyright applications for eligible literary, artistic, software and other protected works across India. Registration does not protect an unprotected idea.",
+      "whoNeeds": "Authors, owners and applicants use this list after identifying the particular work and the rights being claimed. The final documents depend on the work, ownership and publication history.",
+      "rules": [
+        "Copyright in an eligible original work can arise without registration. Registration can support evidence of ownership.",
+        "Applications use Form XIV, with a separate application for each work.",
+        "A diary number is an application reference, not a registration certificate. Examination and any objections can affect timing.",
+        "For artwork used with goods or services, review the Rule 70 Trade Marks Registry certificate requirement. Software needs a category-specific review.",
+        "Focused is ₹12,200 for a literary-work application. Plus is ₹14,700 for artistic works. Complete is ₹18,700 and lists both categories."
+      ],
+      "rulesNote": "Confirm the specific works, number of applications and deliverables in the written quote. A brand or invention may need trademark or patent review.",
+      "documents": [
+        "Title, category and a clear copy or description of the work",
+        "Applicant and author details, including whether they are different people or entities",
+        "Publication status and first-publication details where applicable",
+        "Ownership, assignment, employment or commissioning records and any required author consent",
+        "Existing application or registration references, objections and relevant correspondence",
+        "Rule 70 Trade Marks Registry certificate papers where artwork is used with goods or services"
+      ],
+      "steps": [
+        "Identify the particular work, category, applicant and author.",
+        "Review ownership, publication history and any Rule 70 or software-specific requirement.",
+        "Agree the package, number of works and filing scope.",
+        "Prepare Form XIV for each work and coordinate filing within that scope.",
+        "Retain the diary number and follow examination or objection communications."
+      ],
+      "pitfalls": [
+        "Treating a diary number as a registration certificate.",
+        "Combining multiple works into a single statutory application.",
+        "Assuming the general literary-work package covers every software requirement.",
+        "Ignoring Rule 70 where artwork is used with goods or services.",
+        "Sending unpublished manuscripts, source code or identity documents in the initial enquiry."
+      ],
+      "fee": {
+        "starting": "₹12,200",
+        "note": "Published Focused professional fee for a copyright registration application for literary works. Plus is ₹14,700 for artistic works. Complete is ₹18,700 and lists both categories. Prices were reviewed in August 2026. Government fees, any Trade Marks Registry certificate work and contested proceedings are extra unless expressly agreed."
+      },
+      "cardTitle": "Copyright Application Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering work and ownership records, Form XIV filing notes, package categories and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the copyright application checklist PDF",
+      "downloadLabel": "Download Instant Professionals Copyright Application Checklist PDF",
+      "glance": {
+        "applicability": "Applicants preparing a copyright application for an identified eligible work.",
+        "portal": "IP India copyright filing guidance and Copyright Rules",
+        "form": "Form XIV, with a separate application for each work."
+      },
+      "documentNotes": [
+        "Describe the work in the enquiry. Share manuscripts, source code and identity documents only through an agreed route.",
+        "Official guidance: IP India copyright FAQs and Copyright Rules, Rule 70."
+      ],
+      "doubleCheck": [
+        "The work, category, applicant and author are identified.",
+        "Each work will have its own application.",
+        "Rule 70 or software-specific requirements have been reviewed where relevant.",
+        "The selected package matches literary, artistic or combined listed categories."
+      ],
+      "nextSteps": [
+        "Retain the diary number as an application reference.",
+        "Follow examination or objection communications.",
+        "Keep ownership and publication records with the application file.",
+        "Review trademark or patent questions separately if the subject is a brand or invention."
+      ]
+    },
+    {
+      "page": "patent-registration.html",
+      "slug": "Patent-Registration",
+      "idPrefix": "patent-checklist",
+      "shortName": "Patent Application Support",
+      "headerLabel": "ALL-INDIA PATENT FILING SUPPORT",
+      "kicker": "PAN-INDIA PATENT APPLICATION PREPARATION",
+      "title": "Patent Filing Preparation Checklist",
+      "positioning": "Instant Professionals coordinates patent filing support with an appropriate patent professional across India. Filing does not grant a patent or guarantee patentability.",
+      "whoNeeds": "Inventors and applicants use this list to prepare invention records for a patent-filing review. Begin with a non-confidential summary of the technical field and the help required.",
+      "rules": [
+        "An Indian application may start with a provisional or complete specification. After a provisional filing, the complete specification must follow within 12 months.",
+        "Publication, a request for examination, examination and any required responses are separate stages.",
+        "All three listed packages support complete-specification filing for one invention in India. “Complete” is a package name, not every step through grant.",
+        "The labels “design-led” and “medical” describe listed package scope. They do not establish that a subject is patentable.",
+        "This is a preparation checklist, not a finding of patentability. Confirm drafting, examination and overseas work before engagement."
+      ],
+      "rulesNote": "Agree a confidential document-sharing route before sending detailed invention material. Official IP India guidance and Section 9 prevail.",
+      "documents": [
+        "Inventor and applicant details, with ownership or assignment records where they differ",
+        "A technical description of the problem, proposed solution and how it works",
+        "Known related technology, search results and the features believed to distinguish the invention",
+        "Dates of any publication, demonstration, sale or other disclosure, and any planned disclosure",
+        "Earlier provisional, complete, foreign or international application references and deadlines",
+        "A non-confidential summary of the technical field for the initial enquiry"
+      ],
+      "steps": [
+        "Share a non-confidential summary of the technical field and the help required.",
+        "Agree a confidential sharing route, then provide invention, ownership and disclosure records.",
+        "Confirm whether the route starts with a provisional or complete specification.",
+        "Agree the covered tasks, then coordinate complete-specification filing for one invention.",
+        "Retain filing records and agree separately any examination, hearing or overseas work."
+      ],
+      "pitfalls": [
+        "Sending confidential drawings, unpublished specifications or credentials in the initial enquiry.",
+        "Missing the 12-month complete-specification deadline after a provisional filing.",
+        "Treating filing as grant, or treating the Complete package name as every step through grant.",
+        "Assuming the design-led or medical package labels establish patentability.",
+        "Leaving examination, hearings or overseas filings unscoped after the Indian filing."
+      ],
+      "fee": {
+        "starting": "₹30,100",
+        "note": "Published Focused professional fee is ₹30,100 for complete-specification filing support for one device or engineering invention in India. Plus is ₹40,090. Complete is ₹50,090. Government fees, examination, contested proceedings and overseas work are extra unless agreed."
+      },
+      "cardTitle": "Patent Filing Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering invention records, provisional and complete specification timing, filing stages and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the patent filing checklist PDF",
+      "downloadLabel": "Download Instant Professionals Patent Registration Checklist PDF",
+      "glance": {
+        "applicability": "Inventors and applicants preparing records for patent-filing review of one invention in India.",
+        "portal": "IP India patent filing process",
+        "form": "Provisional or complete specification, as confirmed with the patent professional handling the matter."
+      },
+      "documentNotes": [
+        "Keep confidential drawings, unpublished specifications and credentials out of the initial enquiry message.",
+        "Official guidance: IP India patent filing process and Section 9 provisional and complete specifications."
+      ],
+      "doubleCheck": [
+        "Inventor, applicant and any assignment records are identified.",
+        "Disclosure dates and planned disclosures are listed.",
+        "The provisional or complete route and Section 9 dates are confirmed.",
+        "The quote states which drafting, filing and follow-up tasks are included."
+      ],
+      "nextSteps": [
+        "Retain the filing acknowledgement and specification as filed.",
+        "Diary any complete-specification deadline after a provisional filing.",
+        "Agree separately any examination request, response or hearing.",
+        "Do not treat filing as a granted patent."
+      ]
+    },
+    {
+      "page": "accounting-bookkeeping.html",
+      "slug": "Accounting-Bookkeeping",
+      "idPrefix": "accounting-checklist",
+      "shortName": "Accounting and Bookkeeping",
+      "headerLabel": "ALL-INDIA ACCOUNTING AND BOOKKEEPING",
+      "kicker": "PAN-INDIA MONTHLY BOOKS AND CLOSE",
+      "title": "Accounting and Bookkeeping Checklist",
+      "positioning": "Instant Professionals supports monthly books, reconciliations and management reports across India. Tax filings, audit and certification are separate unless expressly included.",
+      "whoNeeds": "Businesses use this list when establishing a monthly close, cleaning up a backlog or preparing books for later tax and annual filings.",
+      "rules": [
+        "Bookkeeping is most useful when documents arrive on time, entries follow an agreed chart of accounts, balances are reconciled and open items are reviewed.",
+        "Focused at ₹4,400 covers one month up to 100 entries; Plus at ₹10,000 covers one month up to 300 entries; Complete at ₹12,500 covers one month up to 700 entries.",
+        "Confirm how entries are counted and the reports, reconciliations and close dates included in the written scope.",
+        "Accounting does not automatically include every tax return, payroll activity, audit or certification. Each connected workstream is stated separately.",
+        "Earlier-period clean-up, software subscriptions, migration, tax filings, audit and certification are separate unless expressly included."
+      ],
+      "rulesNote": "The scope menu on the service page describes work to agree, not an automatic inclusion in every package. Professional fees were updated on 4 October 2026.",
+      "documents": [
+        "Entity details, accounting software and periods to be reviewed",
+        "Opening balances, earlier books and unresolved reconciliation items",
+        "Sales and purchase invoices, expense evidence and bank statements",
+        "Customer and supplier balances, inventory records and payroll summaries where relevant",
+        "Available tax filings, payment records and a list of missing documents",
+        "Monthly volume, number of bank accounts, locations, currencies and inventory systems"
+      ],
+      "steps": [
+        "Agree the source records, ownership, cut-off dates and secure transfer method.",
+        "Post and classify transactions under the agreed chart and accounting approach.",
+        "Match banks and material balances; list exceptions and missing support.",
+        "Close the period, issue agreed reports and carry forward only explained items.",
+        "Coordinate separately scoped GST, income-tax or annual-filing work where those filings are needed."
+      ],
+      "pitfalls": [
+        "Assuming a monthly package includes tax returns, audit or certification.",
+        "Choosing a package from turnover instead of entry volume and record condition.",
+        "Carrying unreconciled balances forward without an exception list.",
+        "Treating backlog clean-up as included in a current-month package.",
+        "Sending passwords or one-time codes through an enquiry."
+      ],
+      "fee": {
+        "starting": "₹4,400",
+        "note": "Published Focused professional fee is ₹4,400 for one month up to 100 entries. Plus is ₹10,000 up to 300 entries. Complete is ₹12,500 up to 700 entries. Software, tax filings, audit and backlog clean-up are extra unless included."
+      },
+      "cardTitle": "Accounting and Bookkeeping Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering monthly close records, entry-volume packages, reconciliation steps and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the accounting checklist PDF",
+      "downloadLabel": "Download Instant Professionals Accounting Bookkeeping Checklist PDF",
+      "glance": {
+        "applicability": "Businesses preparing a monthly close, backlog review or compliance-ready books.",
+        "portal": "Agreed accounting software and source records; tax portals only where filings are separately scoped",
+        "form": "Monthly books, reconciliations and agreed management reports for the selected entry band."
+      },
+      "documentNotes": [
+        "Use the compliance handover checklist to assign record owners and track open questions.",
+        "Agree a secure transfer method; do not send passwords or one-time codes through an enquiry."
+      ],
+      "doubleCheck": [
+        "The period, software and entry-counting method are agreed.",
+        "Opening balances and unresolved reconciliations are listed.",
+        "The selected package matches monthly entry volume.",
+        "Tax filings and backlog work are included only if the written scope says so."
+      ],
+      "nextSteps": [
+        "Keep the closed-period reports and exception list.",
+        "Carry forward only explained items.",
+        "Use the books as inputs for separately scoped GST, TDS or return filings.",
+        "Review software migration or earlier-period clean-up as separate work if needed."
+      ]
+    },
+    {
+      "page": "virtual-cfo.html",
+      "slug": "Virtual-CFO",
+      "idPrefix": "vcfo-checklist",
+      "shortName": "Virtual CFO Services",
+      "headerLabel": "ALL-INDIA VIRTUAL CFO SUPPORT",
+      "kicker": "PAN-INDIA FINANCE OVERSIGHT",
+      "title": "Virtual CFO Review Checklist",
+      "positioning": "Instant Professionals supports a recurring finance rhythm for reporting, cash visibility and planning across India. This is not a statutory audit or a funding guarantee.",
+      "whoNeeds": "Businesses that already have accounts and compliance activity, but need a reliable close, cash visibility, performance review and a clear owner for finance actions, use this list.",
+      "rules": [
+        "Finance Essentials is ₹15,201 per month. Growth Finance is ₹40,201 per month. Strategic CFO is ₹50,201 per month, each with the cadence listed on the service page.",
+        "Confirm entities covered, reporting deadlines, access to the finance team and deliverables in the written scope.",
+        "Bookkeeping, statutory filings, audit, valuation and regulated advice are not automatically included.",
+        "Lender or investor reporting support does not guarantee funding.",
+        "The service may begin with a diagnostic month before a recurring cadence is confirmed."
+      ],
+      "rulesNote": "Regulated or attest work is separately scoped to the appropriate professional. Prices were reviewed in August 2026.",
+      "documents": [
+        "Entity structure, reporting users, internal finance responsibilities and the decisions needing support",
+        "Recent financial statements, management reports and the status of the monthly close",
+        "Bank balances, borrowing schedules and customer and supplier ageing reports",
+        "Existing budgets, cash-flow forecasts and the assumptions behind revenue and costs",
+        "Reporting deadlines, current systems, unresolved reconciliations and priority finance risks",
+        "A note of whether bookkeeping quality is sufficient for oversight or needs a separate workstream"
+      ],
+      "steps": [
+        "Map reporting, people, systems, close delays and immediate decision gaps.",
+        "Set a close calendar, ownership, review rules and minimum reliable reports.",
+        "Discuss cash, margins, working capital, forecasts and material variances.",
+        "Record decisions, owners and follow-up items for the next review cycle.",
+        "Scope bookkeeping, CMA reports or statutory filings separately where needed."
+      ],
+      "pitfalls": [
+        "Treating virtual CFO support as a statutory audit, valuation or funding guarantee.",
+        "Starting oversight when the underlying books are not sufficiently reliable.",
+        "Assuming bookkeeping or statutory filings are included in every monthly package.",
+        "Leaving reporting users, cadence and deliverables unconfirmed.",
+        "Sending passwords or one-time codes through an enquiry."
+      ],
+      "fee": {
+        "starting": "₹15,201 per month",
+        "note": "Published Finance Essentials fee is ₹15,201 per month. Growth Finance is ₹40,201 per month. Strategic CFO is ₹50,201 per month. Bookkeeping, statutory filings, audit, valuation and regulated advice are extra unless included."
+      },
+      "cardTitle": "Virtual CFO Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering finance-review records, monthly package cadence, operating rhythm and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the virtual CFO checklist PDF",
+      "downloadLabel": "Download Instant Professionals Virtual CFO Checklist PDF",
+      "glance": {
+        "applicability": "Growing businesses that need a recurring finance review after books and compliance activity are identified.",
+        "portal": "Internal finance systems and agreed reporting packs.",
+        "form": "Monthly finance-close, MIS and management-review cadence for the selected package."
+      },
+      "documentNotes": [
+        "Use the compliance handover checklist to identify record owners and gaps.",
+        "Agree a secure method for sharing financial records; do not send passwords or one-time codes through an enquiry."
+      ],
+      "doubleCheck": [
+        "Reporting users, entities covered and cadence are confirmed.",
+        "The monthly close status and unresolved reconciliations are known.",
+        "Bookkeeping or filing work is scoped separately if the records are not reliable.",
+        "Lender or investor support is not being treated as a funding guarantee."
+      ],
+      "nextSteps": [
+        "Keep the management-review pack and action tracker.",
+        "Carry forward owners and follow-up items to the next cycle.",
+        "Improve underlying records through separately scoped bookkeeping if needed.",
+        "Use CMA or project-report support only for a defined lender or project requirement."
+      ]
+    },
+    {
+      "page": "cma-project-report.html",
+      "slug": "CMA-Project-Report",
+      "idPrefix": "cma-checklist",
+      "shortName": "CMA and Project Reports",
+      "headerLabel": "ALL-INDIA CMA AND PROJECT REPORTS",
+      "kicker": "PAN-INDIA LENDER AND PROJECT REPORTING",
+      "title": "CMA Data and Project Report Checklist",
+      "positioning": "Instant Professionals prepares CMA data and project reports across India from defensible assumptions. A report does not guarantee finance.",
+      "whoNeeds": "Businesses use this list when they need to explain past performance, assumptions, funding needs and repayment capacity. A project report is not automatically the same as CMA data.",
+      "rules": [
+        "Focused is ₹7,500 for a CMA report up to a ₹25 lakh working-capital limit, with two bank-query responses. Plus is ₹12,500. Complete is ₹18,800.",
+        "Listed packages cover CMA reports for working-capital requirements. A separate project report or term-loan model needs its own quote.",
+        "The lender’s format is used when supplied and included in the agreed scope. Otherwise the schedules are confirmed first.",
+        "Assumptions must be reasonable, disclosed and approved by management. Figures are not manipulated solely to reach a target result.",
+        "Sanction, amount, interest rate, security and disbursement remain subject to the lender’s policies and discretion."
+      ],
+      "rulesNote": "Agree the lender format, reporting horizon, assumptions and delivery schedule before engagement.",
+      "documents": [
+        "Lender checklist, required format, proposed facility amount and reporting horizon",
+        "Audited or provisional statements, trial balance, tax returns and current-year performance",
+        "Products, capacity, volumes, pricing, margins, customers, suppliers and operating cycle",
+        "Existing sanctions, repayment schedules, security, proposed facility and promoter contribution",
+        "Project quotations and funding inputs where a new business has no historical accounts",
+        "A note of whether the assignment is CMA data, a project report, or both"
+      ],
+      "steps": [
+        "Confirm the facility, purpose, proposed amount, reporting period and lender requirements.",
+        "Review historical statements, current-year records, existing debt and inconsistencies.",
+        "Link revenue, capacity, costs, working capital, capital expenditure and funding assumptions.",
+        "Have management validate assumptions, then deliver the agreed schedules and notes.",
+        "Respond to listed bank queries within the package, and quote separately beyond that scope."
+      ],
+      "pitfalls": [
+        "Treating a project report as automatically included in a CMA working-capital package.",
+        "Changing projections solely to meet a desired loan amount.",
+        "Starting without the lender checklist, format or proposed facility amount.",
+        "Treating a prepared model as a substitute for lender due diligence or credit approval.",
+        "Sending passwords or one-time codes through an enquiry."
+      ],
+      "fee": {
+        "starting": "₹7,500",
+        "note": "Published Focused professional fee for preparation of a CMA report for a working-capital limit up to ₹25 lakh, with two responses to bank queries. Plus is ₹12,500 for a limit up to ₹200 lakh with up to three responses. Complete is ₹18,800 for a limit up to ₹500 lakh with up to four responses."
+      },
+      "cardTitle": "CMA and Project Report Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering lender records, CMA package limits, preparation steps and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the CMA report checklist PDF",
+      "downloadLabel": "Download Instant Professionals CMA Project Report Checklist PDF",
+      "glance": {
+        "applicability": "Businesses preparing CMA data or a project report for a lender, working-capital or feasibility decision.",
+        "portal": "Lender format and internal financial records; no single government filing portal applies to every report",
+        "form": "CMA schedules or a project report matched to the agreed facility, horizon and lender format."
+      },
+      "documentNotes": [
+        "Use the compliance handover checklist to assign record owners and flag missing information.",
+        "If a lender supplied a checklist or format, mention it when requesting scope."
+      ],
+      "doubleCheck": [
+        "The assignment is identified as CMA data, a project report, or both.",
+        "The proposed working-capital limit matches the selected package.",
+        "Management has approved the commercial assumptions.",
+        "Query-response limits in the selected package are understood."
+      ],
+      "nextSteps": [
+        "Keep the agreed schedules, notes and assumption record.",
+        "Use the output only for the agreed purpose and with the stated limitations.",
+        "Notify the team if facts or the proposed facility change during preparation.",
+        "Treat lender sanction and disbursement as outside professional control."
+      ]
+    },
+    {
+      "page": "online-ca-services.html",
+      "slug": "Online-CA-Services",
+      "idPrefix": "online-ca-checklist",
+      "shortName": "Online CA Services",
+      "headerLabel": "ALL-INDIA ONLINE COMPLIANCE SUPPORT",
+      "kicker": "PAN-INDIA ONLINE TAX, GST AND COMPLIANCE",
+      "title": "Online CA Services Preparation Checklist",
+      "positioning": "Instant Professionals coordinates online tax, GST, TDS, accounting and MCA support across India. Reserved work is assigned to an appropriately qualified professional.",
+      "whoNeeds": "Individuals and businesses use this list to prepare an online consultation. There is no single price covering every online compliance requirement.",
+      "rules": [
+        "Start with a short description of the requirement. The exact document checklist depends on the service.",
+        "Instant Professionals serves clients across India and does not represent that every service is performed by a chartered accountant.",
+        "Documents can usually be reviewed digitally. Identity verification, originals or certification are confirmed before proceeding where required.",
+        "Compare the published package for the work you need. A NIL GST return is a different scope from an annual package.",
+        "An enquiry starts a discussion and does not itself complete a filing."
+      ],
+      "rulesNote": "Ask whether reconciliation, corrections, notices, audit or certification are included. Government fees and third-party costs are extra unless included.",
+      "documents": [
+        "A short description of the requirement, service, period and any deadline",
+        "For an individual: filing year, broad income sources, filing status and any notice",
+        "For a business: entity type, services needed, periods, entry volume and record condition",
+        "For an existing matter: the filing or registration, current status and outcome needed",
+        "Income statements, transaction records, acknowledgements or notices for the agreed review",
+        "Any identity verification, original-record or certification step that may still be required"
+      ],
+      "steps": [
+        "Describe the requirement, period and deadline. An enquiry does not complete a filing.",
+        "Confirm the professional, package inclusions, exclusions, charges and timeline.",
+        "Prepare records and resolve questions using the service-specific checklist.",
+        "Review and complete the agreed work, including any required authorisation.",
+        "For filing work, retain the acknowledgement and clarify any remaining action."
+      ],
+      "pitfalls": [
+        "Treating one return-filing package as a combined accounting and GST engagement.",
+        "Assuming every online service is performed by a chartered accountant.",
+        "Putting sensitive documents, portal passwords or OTPs in an initial enquiry.",
+        "Assuming online coordination removes verification, physical-presence or certification steps.",
+        "Choosing a package before identifying the service, period and records involved."
+      ],
+      "fee": {
+        "starting": null,
+        "note": "This hub page does not publish a single starting professional fee. Compare the published package on the relevant service page, such as income-tax return filing, GST returns or bookkeeping. Scope and charges are confirmed in a written quote before work begins."
+      },
+      "cardTitle": "Online CA Services Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering online consultation records, engagement steps and how published service packages are confirmed. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the online CA services checklist PDF",
+      "downloadLabel": "Download Instant Professionals Online CA Services Checklist PDF",
+      "glance": {
+        "applicability": "Individuals and businesses preparing an online consultation for tax, GST, accounting or related compliance.",
+        "portal": "The official portal for the confirmed service, such as income-tax e-filing, GST or MCA",
+        "form": "Service-specific filing or deliverable confirmed after the initial review."
+      },
+      "documentNotes": [
+        "You do not need to put sensitive documents, portal passwords or OTPs in an initial enquiry.",
+        "Confirm the document-sharing and verification steps with the professional handling the work."
+      ],
+      "doubleCheck": [
+        "The closest service, period and deadline are identified.",
+        "The published package for that service has been compared, rather than assuming one hub price.",
+        "Any regulated, certification or physical-presence step has been flagged.",
+        "Sensitive records will be shared only through the agreed route."
+      ],
+      "nextSteps": [
+        "Confirm scope and professional involvement before engagement.",
+        "Follow the service-specific checklist for the agreed work.",
+        "Retain filing acknowledgements where the work includes a filing.",
+        "Clarify any remaining verification or certification action."
+      ]
+    },
+    {
+      "page": "roc-search-report.html",
+      "slug": "ROC-Search-Report",
+      "idPrefix": "roc-search-checklist",
+      "shortName": "ROC Search Report",
+      "headerLabel": "ALL-INDIA ROC / MCA SEARCH",
+      "kicker": "PAN-INDIA COMPANY RECORD REVIEW",
+      "title": "ROC Search Report Checklist",
+      "positioning": "Instant Professionals reviews agreed MCA company records across India. Document downloads and a written search report are different tasks.",
+      "whoNeeds": "Lenders, investors, transaction teams and businesses use this list when they need company records or a written review.",
+      "rules": [
+        "The Focused package is ₹2,700 for inspection and requisite document downloads for one company. It does not include a written report.",
+        "The Extended package is ₹5,200 and includes inspection, downloads and a search report within the agreed scope.",
+        "A recorded charge amount is not confirmation of the current loan balance.",
+        "A detailed charge review is not automatically included. Agree which records will be reviewed and whether written findings are needed.",
+        "The report is limited to the agreed scope and available records. Agree the delivery date and acceptable record age."
+      ],
+      "rulesNote": "Portal access, document availability and applicable charges are checked when the search is performed. MCA records and the agreed scope prevail.",
+      "documents": [
+        "Exact company name and CIN",
+        "Purpose of the search and intended recipient, such as a lender or transaction team",
+        "Required search period, record cut-off date and requested delivery date",
+        "Any prescribed recipient format or questions about directors, capital, charges or filings",
+        "Whether document inspection and downloads only, or a written search report, is required",
+        "Any existing report or records to be compared with the current search"
+      ],
+      "steps": [
+        "Identify the company, CIN, intended reader, search period and any checklist.",
+        "Confirm whether the deliverable is downloads only or a written report.",
+        "Inspect and download the agreed MCA records and note unavailable documents.",
+        "For the report package, organise findings, source references and limitations.",
+        "Confirm separately any recipient-specific format, signing or certification."
+      ],
+      "pitfalls": [
+        "Treating document downloads as a written search report.",
+        "Reading a recorded charge amount as today's loan balance.",
+        "Treating a missing online record as proof of non-compliance or a clean position.",
+        "Assuming a detailed charge review is included in every assignment.",
+        "Sending confidential transaction documents through an initial public enquiry."
+      ],
+      "fee": {
+        "starting": "₹2,700",
+        "note": "Published Focused professional fee is ₹2,700 for inspection and document downloads for one company. Extended is ₹5,200 and adds a written search report. Government fees, GST and third-party costs are extra."
+      },
+      "cardTitle": "ROC Search Report Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering company-search records, download versus written-report packages, charge-review limits and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the ROC search report checklist PDF",
+      "downloadLabel": "Download Instant Professionals ROC Search Report Checklist PDF",
+      "glance": {
+        "applicability": "Lenders, transaction teams and businesses needing MCA records or a written ROC report.",
+        "portal": "Ministry of Corporate Affairs: mca.gov.in",
+        "form": "Inspection and document downloads, or a written search report within the agreed scope."
+      },
+      "documentNotes": [
+        "The free editable outline is a preparation aid with placeholders, not a completed company report.",
+        "Record source: Ministry of Corporate Affairs. Availability and access conditions may limit the review."
+      ],
+      "doubleCheck": [
+        "Company name, CIN, purpose and record cut-off are confirmed.",
+        "The selected package matches downloads only or a written report.",
+        "Any charge-review questions are stated separately.",
+        "Recipient format or certification needs are confirmed before work starts."
+      ],
+      "nextSteps": [
+        "Keep the search date, downloaded records and any unavailability notes.",
+        "For a written report, retain source references and limitations.",
+        "Refresh the search if the transaction date or purpose changes.",
+        "Do not treat the report as an audit or a guarantee of legal or financial standing."
+      ]
+    },
+    {
+      "page": "roc-search-report-fees-format.html",
+      "slug": "ROC-Search-Report-Format",
+      "idPrefix": "roc-format-checklist",
+      "shortName": "ROC Search Report Format",
+      "headerLabel": "ALL-INDIA ROC REPORT FORMAT GUIDE",
+      "kicker": "ILLUSTRATIVE OUTLINE AND FEE COMPARISON",
+      "title": "ROC Search Report Format Checklist",
+      "positioning": "This guide uses the illustrative ROC search report format to organise company records, charges and limitations. The outline is not a completed company report.",
+      "whoNeeds": "Readers preparing a company-record review, or comparing document downloads with a written report, use this list. For a company-specific assignment, use the ROC search report service page.",
+      "rules": [
+        "The original outline is a preparation aid, not an MCA-prescribed form, a completed report or a certificate.",
+        "Focused is ₹2,700 for downloads for one company. Extended is ₹5,200 and includes a written search report.",
+        "The ₹2,500 difference between these published package prices is not a separately offered upgrade fee.",
+        "A targeted record search and a broader due-diligence review are different assignments.",
+        "Never imply that a missing online record proves non-compliance. State inaccessible records as limitations."
+      ],
+      "rulesNote": "Fee comparison was updated 15 November 2026. Public records are accessed through the Ministry of Corporate Affairs.",
+      "documents": [
+        "Company name and CIN, if known",
+        "Purpose, for example an internal review or a proposed transaction",
+        "The periods, filings or charge records to be examined",
+        "Any existing report or specific discrepancy to investigate",
+        "The intended recipient and required date",
+        "Any recipient-specific format or certification requirement"
+      ],
+      "steps": [
+        "Record the assignment: client, purpose, company name or CIN, search date and agreed scope.",
+        "Identify each source record, filing period, retrieval date and any unavailable document.",
+        "Summarise company particulars, directors, capital and charges only as supported by the reviewed sources.",
+        "List filing observations, apparent gaps, limitations and follow-up questions.",
+        "Identify the preparer, report date and attachments, and agree any signing or certification separately."
+      ],
+      "pitfalls": [
+        "Using the free outline as a completed or certified company report.",
+        "Treating the ₹2,500 package difference as a standalone upgrade fee.",
+        "Making unsupported conclusions about a company from incomplete records.",
+        "Treating a recorded charge amount as confirmation of today's loan balance.",
+        "Sending confidential transaction documents through an initial public enquiry."
+      ],
+      "fee": {
+        "starting": "₹2,700",
+        "note": "Published Focused professional fee for inspection and requisite document downloads for one company, without a written report. Extended is ₹5,200 and includes preparation of a search report within the agreed scope. Government charges, GST and third-party costs are additional unless expressly included in the quotation."
+      },
+      "cardTitle": "ROC Search Report Format Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering the illustrative report outline, records to send, charge-review limits and published package fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the ROC report format checklist PDF",
+      "downloadLabel": "Download Instant Professionals ROC Search Report Format Checklist PDF",
+      "glance": {
+        "applicability": "Readers organising an ROC search outline or comparing document-only and written-report fees.",
+        "portal": "Ministry of Corporate Affairs: mca.gov.in",
+        "form": "Illustrative report outline with placeholders; a company-specific report is a separate assignment."
+      },
+      "documentNotes": [
+        "Download the editable TXT outline from the format page. It contains placeholders only.",
+        "Do not send confidential transaction documents through an initial public enquiry."
+      ],
+      "doubleCheck": [
+        "The outline is not being used as a completed report.",
+        "Downloads-only and written-report packages are distinguished.",
+        "Charge-review questions are defined if a charge search is needed.",
+        "Limitations for inaccessible records are stated rather than treated as a clean result."
+      ],
+      "nextSteps": [
+        "Use the ROC search report service page for a company-specific assignment.",
+        "Keep the search date and source schedule with any later report.",
+        "Obtain missing records before relying on a conclusion.",
+        "Confirm certified copies or recipient-specific certification separately."
+      ]
+    },
+    {
+      "page": "tax-notice-response.html",
+      "slug": "Tax-Notice-Response",
+      "idPrefix": "tax-notice-checklist",
+      "shortName": "Income Tax Notice Response",
+      "headerLabel": "ALL-INDIA INCOME-TAX NOTICE RESPONSE",
+      "kicker": "PAN-INDIA NOTICE REVIEW AND RESPONSE",
+      "title": "Income Tax Notice Response Checklist",
+      "positioning": "Instant Professionals supports deadline-led review, issue-wise reconciliation and evidence-based income-tax notice responses across India. Decisions remain with the tax authority.",
+      "whoNeeds": "Taxpayers use this list after receiving a notice or intimation. The section, assessment year, issues raised and response date determine the next action.",
+      "rules": [
+        "Do not rely only on an email preview. Review the notice or order and confirm portal availability and identifiers.",
+        "An intimation, defective-return communication, demand, scrutiny, rectification or appeal may need different records and work.",
+        "The ₹5,200 package covers review of one notice or intimation, one consultation, and one standard response.",
+        "Revised returns, appeals, hearings and additional proceedings are separately scoped. The package does not guarantee closure.",
+        "If a deadline is close, send the full notice and current portal status immediately."
+      ],
+      "rulesNote": "Mask passwords and OTPs. Never send a portal password or one-time code through the website form. Prices were reviewed in August 2026.",
+      "documents": [
+        "Full notice or intimation, including annexures and response instructions",
+        "Assessment year, response date and current portal status",
+        "Filed return, acknowledgement and relevant computations",
+        "Available tax-information statements, tax-credit records and supporting transaction evidence",
+        "Earlier replies, acknowledgements and related correspondence, if any",
+        "A list of missing records and the people responsible for supplying them"
+      ],
+      "steps": [
+        "Confirm the source, document identifiers, assessment year, proceeding and response date.",
+        "Separate each issue, requested record, response format and due date.",
+        "Compare the return, AIS, TIS, Form 26AS, books and supporting evidence as applicable.",
+        "Prepare the factual explanation and annexures for review and authorised submission.",
+        "Complete authorised filing, preserve the acknowledgement and confirm any next event in scope."
+      ],
+      "pitfalls": [
+        "Sending only a screenshot that omits the section, annexure, due date or DIN.",
+        "Inferring a final penalty from a subject line without reviewing the communication.",
+        "Assuming hearings, appeals or revised returns are included in the standard package.",
+        "Delaying when a response date is close.",
+        "Sending portal passwords, OTPs or unrelated sensitive data."
+      ],
+      "fee": {
+        "starting": "₹5,200",
+        "note": "Published Notice Response fee is ₹5,200 for review of one notice or intimation, one consultation, and one standard response. Revised returns, appeals, hearings and additional proceedings are separately scoped."
+      },
+      "cardTitle": "Income Tax Notice Response Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering notice records, deadline checks, response steps and the published starting fee. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the tax notice response checklist PDF",
+      "downloadLabel": "Download Instant Professionals Tax Notice Response Checklist PDF",
+      "glance": {
+        "applicability": "Taxpayers who have received an income-tax notice or intimation and need the deadline and issues reviewed.",
+        "portal": "Income Tax e-Filing portal and the notice identifiers",
+        "form": "One standard response to one notice or intimation, within the published package."
+      },
+      "documentNotes": [
+        "Start with the complete communication, assessment year, response date and portal status.",
+        "Agree a secure transfer method after the initial enquiry. Do not send passwords or OTPs."
+      ],
+      "doubleCheck": [
+        "The complete notice PDF, assessment year and response date are available.",
+        "Each issue is mapped to records and a response format.",
+        "The package is limited to one standard response unless a wider scope is agreed.",
+        "Passwords and OTPs are not included in the enquiry."
+      ],
+      "nextSteps": [
+        "Retain the submitted response and acknowledgement.",
+        "Confirm any next event that remains in scope.",
+        "Scope revised returns, hearings or appeals separately if they arise.",
+        "Do not treat a filed response as closure of the notice."
+      ]
+    },
+    {
+      "page": "nri-property-sale-lower-tds.html",
+      "slug": "NRI-Property-Sale-Lower-TDS",
+      "idPrefix": "nri-tds-checklist",
+      "shortName": "NRI Property Sale Lower TDS",
+      "headerLabel": "NRI PROPERTY SALE • TAX YEAR 2026–27",
+      "kicker": "LOWER OR NIL TDS CERTIFICATE PREPARATION",
+      "title": "NRI Property Sale Lower TDS Checklist",
+      "positioning": "Instant Professionals supports withholding review and Form 128 preparation for NRI property sales in Tax Year 2026–27. The Assessing Officer decides any certificate.",
+      "whoNeeds": "Non-resident sellers, and buyers coordinating deduction, use this list before payment, deduction and registration.",
+      "rules": [
+        "For Tax Year 2026–27, payments to a non-resident fall within section 393(2). Treatment is fact-specific.",
+        "Under section 395(1), the payee may apply for a lower or nil deduction certificate when estimated income justifies it.",
+        "CBDT guidance identifies Form 128 as the Tax Year 2026–27 application replacing old Form 13.",
+        "Before 1 April 2026, the familiar references were section 195 and section 197 / Form 13. Check any continuing certificate’s terms.",
+        "Form 128 is an application and does not automatically guarantee a lower rate."
+      ],
+      "rulesNote": "The on-page calculator does not determine tax liability. Statute, rules, certificate terms and portal instructions prevail.",
+      "documents": [
+        "PAN, passport and residential-status facts, plus overseas address and contact details",
+        "Purchase deed, allotment and possession records, and purchase payment proofs",
+        "Improvement invoices and payment evidence",
+        "Proposed sale agreement, buyer details, buyer PAN, TAN and correspondence",
+        "Joint-owner details, stamp-duty value or circle-rate information, and transfer expenses",
+        "Earlier returns, estimated income, exemption proposal, payment schedule and any existing certificate"
+      ],
+      "steps": [
+        "Review residential status, ownership, holding period, consideration, cost and timeline.",
+        "Prepare a transaction-specific estimate of income, tax and withholding exposure.",
+        "Assemble the application data and document index, and coordinate with the buyer.",
+        "Prepare Form 128 for Tax Year 2026–27, or confirm whether an earlier certificate still applies.",
+        "Start the application before payment, deduction and registration, then answer clarifications."
+      ],
+      "pitfalls": [
+        "Treating 12.5% as always the TDS rate on an NRI property sale.",
+        "Assuming Form 128 automatically guarantees a lower rate.",
+        "Letting the buyer deduct only on an informal capital-gain estimate without a certificate.",
+        "Starting the application after tax has already been deducted or the sale has closed.",
+        "Sending portal passwords, OTPs or unredacted identity documents in the preliminary form."
+      ],
+      "fee": {
+        "starting": null,
+        "note": "This service page does not publish a starting professional fee. Scope and charges are confirmed in a written quote before work begins. The calculator on the page is an illustrative cash-flow estimate, not a fee or a tax determination."
+      },
+      "cardTitle": "NRI Property Sale Lower TDS Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering Tax Year 2026–27 Form 128 records, withholding review steps and the documents normally reviewed before application. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the NRI lower TDS checklist PDF",
+      "downloadLabel": "Download Instant Professionals NRI Property Sale Lower TDS Checklist PDF",
+      "glance": {
+        "applicability": "Non-resident sellers preparing a lower or nil TDS certificate for a Tax Year 2026–27 sale.",
+        "portal": "Income-tax application route for Form 128, with CBDT forms guidance",
+        "form": "Form 128 under section 395(1) for Tax Year 2026–27, unless an earlier valid certificate applies."
+      },
+      "documentNotes": [
+        "The Assessing Officer or portal may require additional information.",
+        "Official references: Income-tax Act, 2025, Income-tax Rules, 2026 and CBDT forms guidance."
+      ],
+      "doubleCheck": [
+        "Residential status, ownership and the proposed sale timeline are identified.",
+        "Form 128 is distinguished from pre-1 April 2026 section 197 / Form 13 references.",
+        "Buyer PAN, TAN and the expected payment schedule are available.",
+        "The application is being prepared before deduction and registration."
+      ],
+      "nextSteps": [
+        "Keep the application papers and any clarification responses.",
+        "Share a valid certificate with the buyer before deduction.",
+        "Check the certificate's terms, payee, payer, amount and validity.",
+        "Do not treat the application or the calculator as a determination of tax liability."
+      ]
+    },
+    {
+      "page": "logo-design.html",
+      "slug": "Logo-Design",
+      "idPrefix": "logo-checklist",
+      "shortName": "Professional Logo Design",
+      "headerLabel": "ALL-INDIA LOGO DESIGN SUPPORT",
+      "kicker": "BRAND BRIEF, CONCEPTS AND HANDOVER",
+      "title": "Logo Design Brief Checklist",
+      "positioning": "Instant Professionals supports brand-led logo design across India with defined concepts, revisions and file formats. Design delivery does not guarantee trademark registration.",
+      "whoNeeds": "Businesses preparing a logo brief use this list before design begins. Agree concepts, revision allowance and delivery formats before starting.",
+      "rules": [
+        "Focused includes two concepts and three iterations. Plus adds listed stationery. Complete includes four concepts, unlimited iterations on the selected logo, and listed extras.",
+        "A new brief or unrelated design work requires a scope review.",
+        "Confirm final file formats, editable-source handover, colour variants, sizes and usage before starting.",
+        "Printing, production and third-party licences should be confirmed separately from stationery design.",
+        "Only the Complete package lists one small-enterprise trademark application in one class and priority Udyam assistance."
+      ],
+      "rulesNote": "Reference designs guide the discussion; they are not instructions to copy another brand. Professional fees were updated on 4 October 2026.",
+      "documents": [
+        "Exact brand name, spelling, tagline and business activity",
+        "Target audience, brand personality and intended uses such as web, social profiles, packaging or print",
+        "Preferred colours, styles and reference examples, with an explanation of what you like or want to avoid",
+        "Existing logo files and brand assets you are authorised to share or use",
+        "Package preference, required file formats, approval contact and target schedule",
+        "Any licensed fonts, stock elements or third-party costs that need confirmation before use"
+      ],
+      "steps": [
+        "Clarify business objectives, target audience and the brand brief.",
+        "Document scope, deliverables, revision allowance and approval stages.",
+        "Review the proposed directions, select a concept and provide consolidated feedback.",
+        "Complete the agreed iterations and handover the confirmed files and stationery designs.",
+        "If Complete is selected, confirm trademark and Udyam assistance, eligibility and charges."
+      ],
+      "pitfalls": [
+        "Starting without an agreed brief, concept count or revision allowance.",
+        "Treating reference designs as instructions to copy another brand.",
+        "Assuming stationery design items include physical printing or production.",
+        "Assuming every logo package includes a trademark application.",
+        "Treating design delivery or application assistance as a guarantee of registration."
+      ],
+      "fee": {
+        "starting": "₹5,700",
+        "note": "Published Focused professional fee for logo design with 2 concepts and 3 iterations on the selected logo. Plus is ₹7,000 and adds listed stationery designs. Complete is ₹11,200 and adds 4 concepts, unlimited iterations on the selected logo, listed stationery, one small-enterprise trademark application in one class, and priority Udyam assistance."
+      },
+      "cardTitle": "Logo Design Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering the logo brief, concept and revision allowances, handover formats and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the logo design checklist PDF",
+      "downloadLabel": "Download Instant Professionals Logo Design Checklist PDF",
+      "glance": {
+        "applicability": "Businesses preparing a logo brief and comparing concept, revision and handover scope.",
+        "portal": "Agreed design handover; IP India only if trademark application assistance is included",
+        "form": "Selected logo package with confirmed concepts, iterations, formats and any listed stationery."
+      },
+      "documentNotes": [
+        "Confirm any licensed fonts, stock elements and third-party costs before use.",
+        "For content and channel support after the logo is approved, digital marketing is a separate scope."
+      ],
+      "doubleCheck": [
+        "Brand name, spelling, audience and intended uses are confirmed.",
+        "The selected package matches the required concepts, iterations and stationery.",
+        "Final formats and editable-source handover are agreed.",
+        "Trademark or Udyam assistance is included only if Complete is selected."
+      ],
+      "nextSteps": [
+        "Keep the approved logo files and listed stationery designs.",
+        "Confirm any printing or production separately.",
+        "Use trademark support only within the agreed package or a separate quote.",
+        "Treat later content or channel work as a separate marketing scope."
+      ]
+    },
+    {
+      "page": "digital-marketing.html",
+      "slug": "Digital-Marketing",
+      "idPrefix": "marketing-checklist",
+      "shortName": "Digital Marketing Support",
+      "headerLabel": "ALL-INDIA DIGITAL MARKETING SUPPORT",
+      "kicker": "CONTENT, CHANNELS AND APPROVALS",
+      "title": "Digital Marketing Brief Checklist",
+      "positioning": "Instant Professionals supports digital marketing planning, content coordination and campaign support across India. Results such as rankings or sales are not guaranteed.",
+      "whoNeeds": "Businesses use this list before starting a content or campaign package. Start with the audience, business objective and available brand assets.",
+      "rules": [
+        "Focused at ₹5,200 lists 6 posts, 1 blog, 3 platforms and 1 revision per blog. Plus at ₹8,200 lists 12 posts, 2 blogs and 5 platforms.",
+        "Complete at ₹16,200 lists 26 posts, 4 blogs, 6 platforms, a 30-second animated video and the listed revision allowances.",
+        "Complete also lists a separate ₹1,000 plus third-party charges for paid social-media promotion.",
+        "The listed price does not by itself establish a monthly subscription. Confirm period, channels and approvals in writing.",
+        "Agree useful reporting measures. An enquiry click is an expression of interest, not a completed sale."
+      ],
+      "rulesNote": "Confirm media spend, management work and third-party costs before launching a campaign. Prices were reviewed in August 2026.",
+      "documents": [
+        "Business, products or services, target audience and priority locations",
+        "Campaign objective, preferred channels and existing website or social-profile links",
+        "Approved logo, brand guidelines, product information and images you have permission to use",
+        "Content themes, offers, factual claims and examples of the tone you want",
+        "Approval contact, preferred schedule, package and any paid-promotion budget",
+        "A note of account-access needs, kept separate from the initial enquiry"
+      ],
+      "steps": [
+        "Clarify business objectives, target audience and available brand assets.",
+        "Agree content, channels, approvals, delivery schedule and the selected package quantities.",
+        "Prepare posts, blogs and any listed video within the revision allowances.",
+        "Nominate one approval contact and confirm feedback deadlines.",
+        "If paid promotion is required, confirm the ₹1,000 management amount, media spend and third-party charges before launch."
+      ],
+      "pitfalls": [
+        "Treating the listed price as an automatic monthly subscription.",
+        "Assuming paid advertising spend is included without confirming budget and third-party charges.",
+        "Expecting guaranteed rankings, reach, enquiries or sales.",
+        "Sending passwords or customer lists in the initial enquiry.",
+        "Requesting extra revisions or a changed brief without a scope review."
+      ],
+      "fee": {
+        "starting": "₹5,200",
+        "note": "Published Focused professional fee is ₹5,200 for 6 posts, 1 blog, 3 platforms and 1 revision per blog. Plus is ₹8,200. Complete is ₹16,200. Paid promotion is an additional ₹1,000 plus third-party charges."
+      },
+      "cardTitle": "Digital Marketing Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering the marketing brief, package quantities, approval steps and published starting fees. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the digital marketing checklist PDF",
+      "downloadLabel": "Download Instant Professionals Digital Marketing Checklist PDF",
+      "glance": {
+        "applicability": "Businesses preparing a content or campaign brief and comparing listed marketing packages.",
+        "portal": "Agreed website and social platforms; paid promotion only after budget confirmation",
+        "form": "Selected package quantities for posts, blogs, platforms and any listed video or promotion work."
+      },
+      "documentNotes": [
+        "Share public profile links in the initial enquiry. Do not send passwords or customer lists.",
+        "Agree any necessary account access separately."
+      ],
+      "doubleCheck": [
+        "Audience, objective, channels and approval contact are confirmed.",
+        "The selected package quantities and revision allowances are understood.",
+        "The delivery period is agreed and not assumed to be a monthly subscription.",
+        "Paid promotion budget and third-party charges are confirmed before any campaign launch."
+      ],
+      "nextSteps": [
+        "Keep approved content, publication links and revision records.",
+        "Report against the agreed measures for the delivery period.",
+        "Review extra revisions or a changed brief before further work.",
+        "Treat rankings, reach and sales as outside a guaranteed outcome."
+      ]
+    },
+    {
+      "page": "ai-business-automation.html",
+      "slug": "AI-Business-Automation",
+      "idPrefix": "ai-automation-checklist",
+      "shortName": "AI-Assisted Compliance Automation",
+      "headerLabel": "ALL-INDIA COMPLIANCE INTAKE AND AUTOMATION",
+      "kicker": "BUSINESS-READINESS CHECK AND HUMAN REVIEW",
+      "title": "AI-Assisted Compliance Automation Checklist",
+      "positioning": "Instant Professionals uses structured intake, service matching and professional review so businesses across India can identify a next step. Final legal or tax conclusions need human review.",
+      "whoNeeds": "Businesses use this list before the readiness check or an automation discussion. The questionnaire is a preliminary routing tool, not legal or tax advice.",
+      "rules": [
+        "Choose the requirement closest to the situation: business setup, GST/tax, trademark/IP, accounting, workflow automation or an initial consultation.",
+        "Share business type, industry, timeline and a short description of the issue. Agree any confidential document collection separately.",
+        "The page suggests a service route and a prepared WhatsApp message. Check the message before choosing to send it.",
+        "Human review remains mandatory for final legal, tax and statutory conclusions. No approval, registration, tax outcome or income is guaranteed.",
+        "Confirm availability, deliverables and professional fees in a written scope before engagement. Government fees and third-party charges remain separate unless expressly stated."
+      ],
+      "rulesNote": "Do not submit Aadhaar, PAN, passwords, OTPs or confidential files in the preliminary form. Budget bands are not published fees.",
+      "documents": [
+        "Name, WhatsApp or phone, business type and industry",
+        "Primary need: incorporation, GST or tax, trademark or IP, accounting, automation or consultation",
+        "Timeline and a short description of what you are trying to achieve",
+        "Whether human review is needed, or the enquiry is exploratory",
+        "Any already agreed service scope and total, if payment of a quote is the next step",
+        "A note of confidential records that should be collected later through an agreed route"
+      ],
+      "steps": [
+        "Identify the requirement closest to the current situation.",
+        "Complete the business-readiness questionnaire with business type, industry, timeline and a short issue description.",
+        "Review the suggested service page and prepared WhatsApp message before sending.",
+        "Confirm availability, deliverables and professional fees in a written scope.",
+        "Keep human review in place for any legal, tax or statutory conclusion."
+      ],
+      "pitfalls": [
+        "Treating the questionnaire as legal or tax advice.",
+        "Assuming automation can give a final statutory conclusion without human review.",
+        "Submitting Aadhaar, PAN, passwords, OTPs or confidential files in the preliminary form.",
+        "Treating questionnaire budget bands as published professional fees.",
+        "Assuming registration, approval, tax treatment or processing time is guaranteed."
+      ],
+      "fee": {
+        "starting": null,
+        "note": "This page does not publish a starting professional fee. The questionnaire budget bands are indicative only. Confirm availability, deliverables and professional fees in a written scope before engagement. Government fees, statutory charges, payment-gateway fees and third-party costs are separate unless expressly included."
+      },
+      "cardTitle": "AI-Assisted Compliance Automation Checklist (PDF)",
+      "cardBlurb": "Get the two-page printable checklist covering the readiness-check records, human-review limits, product options and how fees are confirmed. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the automation readiness checklist PDF",
+      "downloadLabel": "Download Instant Professionals AI Business Automation Checklist PDF",
+      "glance": {
+        "applicability": "Startups, MSMEs and professionals preparing a readiness check or automation discussion.",
+        "portal": "On-page business-readiness questionnaire, then the suggested service route",
+        "form": "Preliminary routing questionnaire; professional work starts only after a written scope."
+      },
+      "documentNotes": [
+        "Privacy note on the page: the preliminary form records contact and business context for follow-up.",
+        "If a service scope and total are already agreed, payment of that quote is a separate step."
+      ],
+      "doubleCheck": [
+        "The primary need and timeline are identified.",
+        "The suggested route has been reviewed before any WhatsApp message is sent.",
+        "No confidential identity documents or credentials are placed in the preliminary form.",
+        "Professional fees are confirmed in writing rather than inferred from budget bands."
+      ],
+      "nextSteps": [
+        "Open the suggested service page and confirm the next professional step.",
+        "Agree confidential document collection separately.",
+        "Keep human review for legal, tax and statutory conclusions.",
+        "Pay only an already agreed quote, or request a quotation after the readiness check."
+      ]
+    },
+    {
+      "page": "compliance-handover-checklist.html",
+      "slug": "Compliance-Handover",
+      "idPrefix": "handover-checklist",
+      "shortName": "Compliance Handover Checklist",
+      "headerLabel": "FREE PROFESSIONAL RESOURCE • INDIA",
+      "kicker": "SCOPE, EVIDENCE, OWNERS AND OPEN QUESTIONS",
+      "title": "Compliance Handover Working Checklist",
+      "positioning": "This printable companion follows the free handover template for finance teams and advisers across India. It is a coordination aid, not a statutory form.",
+      "whoNeeds": "Finance teams and advisers use this list before an assignment changes hands. Make one copy per assignment and period so the receiving person can distinguish it from earlier drafts.",
+      "rules": [
+        "Agree the work being transferred. Record what is included, what is excluded and who reviews and approves the deliverable.",
+        "Link to the evidence. Use the agreed document workspace, identify the relevant version and check that the receiving team has appropriate access.",
+        "Give each unresolved item an owner and a next action before recording the handover outcome.",
+        "Keep a client delivery date separate from a statutory due date. This template supplies neither deadlines nor form-selection advice.",
+        "An internal status of complete does not by itself establish statutory compliance or government acceptance. The free template does not include a paid engagement."
+      ],
+      "rulesNote": "Keep the working copy private. The public TXT download is a blank template. Guidance on the page was updated on 28 November 2026.",
+      "documents": [
+        "Entity or client reference, service and reporting period",
+        "Purpose, intended recipient and agreed scope or exclusions",
+        "Preparer, reviewer and client approver",
+        "Agreed delivery date and any separately verified statutory deadline",
+        "Source records, reconciliations, exceptions and acknowledgements, with owner and status",
+        "Draft or final deliverable, approval evidence and unresolved questions with owners"
+      ],
+      "steps": [
+        "Make one copy per assignment and period, and name the file so later drafts can be distinguished.",
+        "Define the assignment, scope, exclusions, owners and dates.",
+        "Record what is ready, including location, version, responsible person and review status.",
+        "Resolve open issues by identifying missing information, the owner, the effect on the deliverable and the next review date.",
+        "Close the handover only when the receiving professional confirms scope, records received, unresolved items and next action."
+      ],
+      "pitfalls": [
+        "Marking the entire assignment complete when a supporting record is unavailable.",
+        "Treating an acknowledgement as approval of the underlying figures.",
+        "Putting passwords, identity records or client documents in a public copy of the template.",
+        "Using the template as a statutory form or as form-selection advice.",
+        "Confusing a client delivery date with a statutory due date."
+      ],
+      "fee": {
+        "starting": null,
+        "note": "The handover template and this checklist are free coordination resources. The page does not publish a professional fee. Any professional work and fees are agreed separately in a written scope."
+      },
+      "cardTitle": "Compliance Handover Checklist PDF",
+      "cardBlurb": "Get the two-page printable companion to the free handover template, covering assignment scope, evidence status, open issues and close-out checks. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.",
+      "buttonLabel": "Get the compliance handover checklist PDF",
+      "downloadLabel": "Download Instant Professionals Compliance Handover Checklist PDF",
+      "glance": {
+        "applicability": "Finance teams and advisers recording scope, evidence, owners and open questions before work changes hands.",
+        "portal": "Agreed internal document workspace; this resource is not a government filing",
+        "form": "Working handover brief for one assignment and period, alongside the free TXT template."
+      },
+      "documentNotes": [
+        "The public download is a blank template. Keep confidential records in the agreed secure workspace.",
+        "You may reuse and adapt the template. Attribution is appreciated but is not a condition for use."
+      ],
+      "doubleCheck": [
+        "The copy is identified to one assignment and period.",
+        "Scope, exclusions, preparer, reviewer and approver are recorded.",
+        "Each open item has an owner and a next action.",
+        "Completion is recorded only when the agreed evidence is available."
+      ],
+      "nextSteps": [
+        "Have the receiving professional confirm records received and unresolved items.",
+        "Keep the working copy private.",
+        "Use a service-specific brief for ITR, company annual filing or trademark work where relevant.",
+        "Agree any paid professional work separately from the free template."
       ]
     }
   ]

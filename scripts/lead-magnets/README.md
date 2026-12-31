@@ -13,9 +13,11 @@ node scripts/lead-magnets/generate-service-checklists.mjs
 Each service in `service-checklists-data.json` becomes
 `assets/downloads/Instant-Professionals-<Slug>-Checklist.pdf`.
 
-Batches 2 and 3 should append new objects to the `services` array and re-run the
+Batches 2 and 3 append new objects to the `services` array and re-run the
 generator. Keep each PDF to two A4 pages. Publish a starting fee only when that
-fee already appears on the canonical service page.
+fee already appears on the canonical service page. If a page publishes no
+starting fee, leave `fee.starting` empty so the PDF uses “Scope-based quote
+confirmed upfront”.
 
 ## Website cards
 

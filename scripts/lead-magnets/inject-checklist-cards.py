@@ -11,6 +11,12 @@ DATA = Path(__file__).with_name("service-checklists-data.json")
 ENDPOINT = "https://script.google.com/macros/s/AKfycbz4w4cEHShwikt7X_1cC5vA0dWllEUhcS7uG3T1Qmal4ReE47myRe9BpbK_2Q5lDPg/exec"
 GUIDES_CSS = '<link rel="stylesheet" href="assets/css/guides.css?v=20261228-checklists">'
 LEAD_JS = '<script src="assets/js/compliance-calendar-lead.js?v=20261228-checklists" defer></script>'
+STYLE_NEEDLES = (
+    '<link rel="stylesheet" href="assets/css/service-page-v3.css?v=20260820-mobile-1">',
+    '<link rel="stylesheet" href="assets/css/service-page-v3.css">',
+    '<link rel="stylesheet" href="assets/css/original-site.css?v=20260820-mobile-1">',
+    '<link href="assets/css/style.css" rel="stylesheet" />',
+)
 SKIP_PAGES = {
     "gst-registration.html",
     "company-annual-filing.html",
@@ -53,10 +59,7 @@ def card_html(service: dict) -> str:
 def ensure_assets(html: str) -> str:
     if "guides.css" not in html:
         replaced = False
-        for needle in (
-            '<link rel="stylesheet" href="assets/css/service-page-v3.css?v=20260820-mobile-1">',
-            '<link rel="stylesheet" href="assets/css/service-page-v3.css">',
-        ):
+        for needle in STYLE_NEEDLES:
             if needle in html:
                 html = html.replace(needle, needle + GUIDES_CSS, 1)
                 replaced = True
@@ -80,6 +83,13 @@ def insert_card(html: str, card: str, page: str) -> str:
         'id="documents"',
         "Documents and details checklist",
         "Documents and information to prepare",
+        'id="search-checklist"',
+        'id="prepare"',
+        'id="inputs"',
+        'id="report-preparation"',
+        'id="preparation"',
+        'id="use-template"',
+        'id="products"',
     ]
     start = -1
     for marker in markers:
