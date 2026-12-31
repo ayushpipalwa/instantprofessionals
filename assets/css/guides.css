@@ -31,8 +31,10 @@
 .ip-lead-magnet .ip-consent, .ip-fssai-checker .ip-check { display: flex; gap: 10px; align-items: flex-start; font-weight: 500; color: var(--ip-ink); }
 .ip-lead-magnet .ip-form-status, .ip-fssai-checker .ip-form-status { margin: 0; }
 .ip-lead-magnet .ip-form-status[data-state="error"], .ip-fssai-checker .ip-form-status[data-state="error"] { color: #9b1c1c; }
-.ip-lead-magnet .ip-form-status[data-state="success"] { color: var(--ip-green-dark); }
-.ip-calendar-unlock { margin-top: 16px; padding: 16px; border-radius: 12px; background: var(--ip-green-soft); }
+.ip-lead-magnet .ip-form-status[data-state="success"] { color: var(--ip-green-dark, #0f5128); }
+.ip-calendar-unlock { margin-top: 16px; padding: 16px; border-radius: 12px; background: var(--ip-green-soft, #eaf5ed); }
+.ip-lead-magnet .ip-primary-button { display: inline-flex; min-height: 46px; align-items: center; justify-content: center; gap: 8px; padding: 12px 18px; border: 0; border-radius: 9px; color: #fff; background: var(--ip-green, #176b35); text-decoration: none; font-weight: 800; cursor: pointer; }
+.ip-lead-magnet .ip-primary-button:hover { color: #fff; background: var(--ip-green-dark, #0f5128); }
 .ip-lead-magnet .ip-download-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
 .ip-lead-magnet .ip-download-actions .ip-primary-button, .ip-lead-magnet .ip-download-actions .ip-guide-secondary { min-height: 46px; }
 .ip-fssai-checker fieldset { margin: 0; padding: 0; border: 0; }

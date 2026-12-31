@@ -19,10 +19,10 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon/favicon-32x32.png?v=20261228-logo" />
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet" />
-  <link href="assets/css/style.css" rel="stylesheet" />
+  <link href="assets/css/style.css" rel="stylesheet" /><link rel="stylesheet" href="assets/css/guides.css?v=20261228-checklists">
   <script src="assets/js/analytics.js?v=20261019-enquiry" defer></script>
   <style>
-    :root{--ip-navy:#0b2341;--ip-green:#00a651;--ip-ink:#18283c;--ip-muted:#667487;--ip-soft:#f5f8fb;--ip-line:#dfe7ef}
+    :root{--ip-navy:#0b2341;--ip-green:#00a651;--ip-green-dark:#0f512c;--ip-green-soft:#eaf5ee;--ip-ink:#18283c;--ip-muted:#667487;--ip-soft:#f5f8fb;--ip-line:#dfe7ef}
     body{font-family:"Open Sans",Arial,sans-serif;color:var(--ip-ink);background:#fff}
     .ip-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.97);border-bottom:1px solid var(--ip-line);backdrop-filter:blur(12px)}
     .ip-header .inner{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
@@ -69,7 +69,27 @@
     <article class="ip-card ip-product"><strong>Compliance Reminder Plan</strong><span>Periodic reminder support for recurring compliance obligations and review checkpoints.</span><span class="ip-price">Recurring service</span></article>
     <article class="ip-card ip-product"><strong>AI Document Intake</strong><span>Structured extraction and issue-spotting support before professional review of uploaded material.</span><span class="ip-price">Human-reviewed workflow</span></article>
     <article class="ip-card ip-product"><strong>Business Automation Consultation</strong><span>Workflow mapping for lead capture, reminders, document intake, reporting and compliance operations.</span><span class="ip-price">Professional engagement</span></article>
-  </div></div></section>
+  </div>
+    <aside class="ip-lead-magnet" id="ai-automation-checklist-download">
+      <span class="ip-eyebrow">FREE DOWNLOAD</span>
+      <h2>AI-Assisted Compliance Automation Checklist (PDF)</h2>
+      <p>Get the two-page printable checklist covering the readiness-check records, human-review limits, product options and how fees are confirmed. Enter your name and a WhatsApp/mobile number or email, then confirm consent. The PDF unlocks immediately.</p>
+      <form class="ip-lead-magnet-form" data-sheet-endpoint="https://script.google.com/macros/s/AKfycbz4w4cEHShwikt7X_1cC5vA0dWllEUhcS7uG3T1Qmal4ReE47myRe9BpbK_2Q5lDPg/exec" data-service="AI-Assisted Compliance Automation Checklist PDF" data-pdf-path="assets/downloads/Instant-Professionals-AI-Business-Automation-Checklist.pdf" data-pdf-name="Instant-Professionals-AI-Business-Automation-Checklist.pdf" novalidate>
+        <div class="ip-honeypot" aria-hidden="true"><label for="ai-automation-checklist-website">Leave this field blank</label><input id="ai-automation-checklist-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+        <div><label for="ai-automation-checklist-name">Name</label><input id="ai-automation-checklist-name" name="name" type="text" autocomplete="name" required></div>
+        <div><label for="ai-automation-checklist-phone">WhatsApp / mobile</label><input id="ai-automation-checklist-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel"></div>
+        <div><label for="ai-automation-checklist-email">Email</label><input id="ai-automation-checklist-email" name="email" type="email" autocomplete="email"></div>
+        <p>Provide a WhatsApp/mobile number or an email address.</p>
+        <label class="ip-consent"><input name="consent" type="checkbox" required> <span>I agree to be contacted about this download and have read the <a href="privacy-policy.html">Privacy Policy</a>.</span></label>
+        <button class="ip-primary-button" type="submit">Get the automation readiness checklist PDF</button>
+        <p class="ip-form-status" role="status" aria-live="polite"></p>
+      </form>
+      <div class="ip-calendar-unlock" data-calendar-unlock hidden>
+        <p>Your download should start automatically. If it does not, use this link.</p>
+        <p><a data-calendar-download href="assets/downloads/Instant-Professionals-AI-Business-Automation-Checklist.pdf" download="Instant-Professionals-AI-Business-Automation-Checklist.pdf">Download Instant Professionals AI Business Automation Checklist PDF</a></p>
+      </div>
+    </aside>
+  </div></section>
 
   <section id="questionnaire" class="ip-section"><div class="container"><div class="row g-4 align-items-start"><div class="col-lg-5"><h2>Business-readiness questionnaire</h2><p class="lead">Answer a few questions. The page will classify your need and suggest a suitable first step. This is a preliminary routing tool, not legal or tax advice.</p><div class="ip-trust"><strong>Human review remains mandatory for final legal, tax and statutory conclusions.</strong><br>No approval, registration, tax outcome or income is guaranteed.</div></div><div class="col-lg-7"><form id="ipAutomationForm" class="ip-form" novalidate>
     <div class="row g-3">
@@ -225,5 +245,6 @@
   });
 })();
 </script>
+<script src="assets/js/compliance-calendar-lead.js?v=20261228-checklists" defer></script>
 </body>
 </html>
