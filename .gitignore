@@ -11,3 +11,5 @@ __pycache__/
 node_modules/
 .firecrawl/
 _site/
+scripts/lead-magnets/.generated/
+scripts/lead-magnets/.generated-summary.json
