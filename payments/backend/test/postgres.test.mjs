@@ -80,4 +80,11 @@ test('PostgreSQL concurrency, durable receipts, read-only reporting and async HT
       headers:{Origin:cfg.origin,'Content-Type':'application/json'},body:JSON.stringify({quoteToken:q.token})});
     assert.equal(r.status,200); assert.equal((await r.json()).status,'review');
   } finally { await new Promise(resolve=>server.close(resolve)); }
+  const sq=await createQuote(db,cfg,{label:'Surcharge test',scope:'Synthetic',amount:1000,expires:Date.now()+60000});
+  await beginCheckout(db,cfg,await findQuote(db,cfg,sq.token));const sr=await findQuote(db,cfg,sq.token);
+  const sm=encrypt(new URLSearchParams({order_id:sq.id,tracking_id:'987654',currency:'INR',amount:'10.24',merchant_param1:sr.nonce}).toString(),cfg.workingKey);
+  const sa=async()=>({order_no:sq.id,reference_no:'987654',order_currncy:'INR',order_amt:10.24,order_gross_amt:10,order_discount:0,order_fee_flat:0,order_fee_perc_value:0.24,order_tax:0,order_capt_amt:10.24,order_status:'Shipped'});
+  await Promise.all(Array.from({length:8},()=>acceptNotification(db,cfg,sm,sa)));
+  assert.equal((await findQuote(db,cfg,sq.token)).state,'paid');const receipts=(await db.query('SELECT amount FROM ip_payments.receipts WHERE quote_id=$1',[sq.id])).rows;
+  assert.equal(receipts.length,1);assert.equal(Number(receipts[0].amount),1000);
 });
