@@ -1,0 +1,124 @@
+/* Checklist hub and on-page document summaries. New visuals: navy #071B3F, green #25A448, white. */
+.ip-doc-checklist {
+  margin: 22px 0 8px;
+  padding: 20px 22px;
+  border: 1px solid #d7e0ea;
+  border-left: 4px solid #25A448;
+  border-radius: 14px;
+  background: #fff;
+}
+.ip-doc-checklist h2,
+.ip-doc-checklist h3 {
+  margin: 0 0 10px;
+  color: #071B3F;
+  font-size: 22px;
+  line-height: 1.25;
+}
+.ip-doc-checklist p,
+.ip-doc-checklist li {
+  color: #24344d;
+}
+.ip-doc-checklist ul {
+  margin: 10px 0 12px;
+  padding-left: 1.2rem;
+}
+.ip-doc-checklist a {
+  color: #071B3F;
+  font-weight: 750;
+}
+.ip-checklist-hero {
+  background: #071B3F;
+  color: #fff;
+}
+.ip-checklist-hero h1,
+.ip-checklist-hero .ip-lead,
+.ip-checklist-hero .ip-guide-meta {
+  color: #fff;
+}
+.ip-checklist-hero .ip-eyebrow {
+  color: #25A448;
+}
+.ip-checklist-hero .ip-lead a {
+  color: #fff;
+  text-decoration: underline;
+}
+.ip-checklist-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 18px 0 0;
+}
+.ip-checklist-jump a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: #25A448;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 14px;
+}
+.ip-checklist-jump a:hover {
+  background: #fff;
+  color: #071B3F;
+}
+.ip-checklist-feature-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+.ip-checklist-feature {
+  padding: 22px;
+  border: 1px solid #d7e0ea;
+  border-radius: 16px;
+  background: #fff;
+}
+.ip-checklist-feature h3 {
+  margin: 0 0 8px;
+  color: #071B3F;
+}
+.ip-checklist-feature p,
+.ip-checklist-feature li {
+  color: #24344d;
+}
+.ip-checklist-feature a {
+  color: #071B3F;
+  font-weight: 750;
+}
+.ip-checklist-dir {
+  display: grid;
+  gap: 10px;
+}
+.ip-checklist-dir a {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  border: 1px solid #d7e0ea;
+  border-radius: 10px;
+  background: #fff;
+  color: #071B3F;
+  text-decoration: none;
+  font-weight: 700;
+}
+.ip-checklist-dir a span {
+  color: #25A448;
+  font-weight: 800;
+}
+.ip-checklist-note {
+  margin-top: 16px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: #f4f7fb;
+  color: #071B3F;
+}
+@media (max-width: 767px) {
+  .ip-checklist-feature-grid {
+    grid-template-columns: 1fr;
+  }
+  .ip-doc-checklist {
+    padding: 16px;
+  }
+}
