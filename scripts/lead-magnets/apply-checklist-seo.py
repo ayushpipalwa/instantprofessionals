@@ -317,8 +317,10 @@ def insert_faq(page_html: str, visible: str, question: str) -> str:
     idx = page_html.find('<div class="ip-faq">')
     if idx == -1:
         return page_html
-    insert_at = idx + len('<div class="ip-faq">')
-    return page_html[:insert_at] + visible + page_html[insert_at:]
+    close = page_html.find("</div>", idx)
+    if close == -1:
+        return page_html
+    return page_html[:close] + visible + page_html[close:]
 
 
 def add_footer_link(page_html: str, href: str) -> str:
