@@ -888,8 +888,26 @@
     const container = document.querySelector(".ip-faq");
     if (!container || container.dataset.faqEnhanced === "true") return;
 
-    const firstQuestion = container.querySelector("summary");
-    if (!firstQuestion || firstQuestion.textContent.trim() !== "What determines the final scope?") return;
+    const summaries = Array.from(container.querySelectorAll("summary"));
+    const scopeQuestion = summaries.find(function (node) {
+      return node.textContent.trim() === "What determines the final scope?";
+    });
+    if (!scopeQuestion) return;
+
+    const checklistSummary = summaries.find(function (node) {
+      return /^(What documents are required for |What information is required for )/.test(node.textContent.trim());
+    });
+    let checklistItem = null;
+    if (checklistSummary) {
+      const details = checklistSummary.parentElement;
+      const answer = details ? details.querySelector("p") : null;
+      if (answer) {
+        checklistItem = {
+          question: checklistSummary.textContent.trim(),
+          answer: answer.textContent.trim()
+        };
+      }
+    }
 
     const filename = window.location.pathname.split("/").pop() || "index.html";
     const categoryElement = document.querySelector(".ip-hero .ip-eyebrow");
@@ -920,6 +938,9 @@
       false
     ));
     if (source) items.push(appendOfficialSourceFaq(container, source, false));
+    if (checklistItem) {
+      items.push(appendFaqItem(container, checklistItem.question, checklistItem.answer, false));
+    }
 
     container.dataset.faqEnhanced = "true";
     addFaqSchema(items);

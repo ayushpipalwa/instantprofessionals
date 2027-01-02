@@ -31,3 +31,15 @@ Do not add cards to `noindex` redirect stubs or to pages that already have a
 dedicated PDF (`gst-registration.html`, `company-annual-filing.html`,
 `private-limited-company-registration.html`, `llp-registration.html`,
 `opc-registration.html`, `company-registration-noida.html`).
+
+## Search visibility
+
+Crawlable HTML summaries and the hub at `guides/document-checklists.html` are
+applied with:
+
+```bash
+python3 scripts/lead-magnets/apply-checklist-seo.py
+python3 scripts/lead-magnets/set-checklist-pdf-metadata.py
+```
+
+Keep PDF downloads gated. Do not add public checklist PDF links on the hub.
